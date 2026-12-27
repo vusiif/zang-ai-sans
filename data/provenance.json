@@ -1,0 +1,111 @@
+{
+  "project": "zang-ai-sans",
+  "generated_at": "2026-12-27T07:36:09+00:00",
+  "generator": "scripts/download_data.py",
+  "sources": [
+    {
+      "id": "unihan",
+      "title": "Unicode Unihan 数据",
+      "purpose": "异体字/繁简变体、谐音(kMandarin)、字频(kHanyuPinlu)",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/Unihan.zip",
+      "version": "18.0.0（Unihan.zip 内文件另行记录摘要）",
+      "file": "data/raw/Unihan.zip",
+      "sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e",
+      "bytes": 8340649,
+      "license": "Unicode License v3",
+      "license_file": "data/licenses/unicode-license.txt",
+      "copyright": "Copyright © 1991-2024 Unicode, Inc.（以许可文本为准）",
+      "notes": "解压文件: data/raw/Unihan/Unihan_Readings.txt (9d39995b5de714e8…), data/raw/Unihan/Unihan_Variants.txt (4ccfd34b08ac7b9c…)"
+    },
+    {
+      "id": "confusables",
+      "title": "Unicode confusables.txt",
+      "purpose": "易混字符（补充源）",
+      "url": "https://www.unicode.org/Public/security/latest/confusables.txt",
+      "version": "latest（内容摘要为准）",
+      "file": "data/raw/confusables.txt",
+      "sha256": "6ed3ee967c9dfdf6677d563c9985182fbc50a2efb7d6059cd57b2e2ce18f5b92",
+      "bytes": 763128,
+      "license": "Unicode License v3",
+      "license_file": "data/licenses/unicode-license.txt",
+      "copyright": "Copyright © 1991-2024 Unicode, Inc.（以许可文本为准）",
+      "notes": ""
+    },
+    {
+      "id": "ids",
+      "title": "CHISE IDS（表意文字描述序列）",
+      "purpose": "字形结构反查（加偏旁/换偏旁）",
+      "url": "https://github.com/chise/ids.git",
+      "version": "commit 705448fa48702f98de8a23bd69349028270c9814",
+      "file": "data/ids/IDS-UCS-Basic.txt",
+      "sha256": "f3094e8aa53623966d861cdfbdbe1b192941a290f051d4b4e3b36f03977e9d39",
+      "bytes": 469383,
+      "license": "GPL-2.0-or-later",
+      "license_file": "data/licenses/chise-README.md",
+      "copyright": "CHISE 项目作者及各数据文件内声明",
+      "notes": "完整仓库克隆于 data/ids/（不入库）"
+    },
+    {
+      "id": "noto-font",
+      "title": "Noto Sans CJK SC Regular（渲染字体）",
+      "purpose": "本地字形渲染与视觉相似度计算（不分发）",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/165c01b46ea533872e002e0785ff17e44f6d97d8/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf",
+      "version": "Noto Sans CJK SC Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "file": "data/fonts/NotoSansCJKsc-Regular.otf",
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+      "bytes": 16437364,
+      "license": "SIL Open Font License 1.1",
+      "license_file": "data/licenses/OFL-1.1.txt",
+      "copyright": "",
+      "notes": "字体仅用于渲染；词库只含计算得出的字符映射，不分发字体文件或字形轮廓"
+    },
+    {
+      "id": "unicode-license",
+      "title": "Unicode License v3 文本",
+      "purpose": "Unihan/confusables 许可",
+      "url": "https://www.unicode.org/license.txt",
+      "version": "latest",
+      "file": "data/licenses/unicode-license.txt",
+      "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96",
+      "bytes": 1995,
+      "license": "Unicode License v3",
+      "license_file": "",
+      "copyright": "",
+      "notes": ""
+    },
+    {
+      "id": "gpl3",
+      "title": "GNU GPL-3.0 许可文本",
+      "purpose": "本项目 LICENSE",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.txt",
+      "version": "3.0",
+      "file": "data/licenses/gpl-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "license": "GPL-3.0-or-later",
+      "license_file": "",
+      "copyright": "",
+      "notes": ""
+    },
+    {
+      "id": "ofl",
+      "title": "SIL OFL 1.1 许可文本",
+      "purpose": "渲染字体许可",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/OFL.txt",
+      "version": "1.1",
+      "file": "data/licenses/OFL-1.1.txt",
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "bytes": 4388,
+      "license": "OFL-1.1",
+      "license_file": "",
+      "copyright": "",
+      "notes": ""
+    }
+  ],
+  "environment": {
+    "python": "3.15.2",
+    "pillow": "12.3.0",
+    "numpy": "2.5.4",
+    "fonttools": "4.69.1"
+  }
+}

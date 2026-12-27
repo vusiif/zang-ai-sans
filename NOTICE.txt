@@ -1,0 +1,75 @@
+========================================================================
+zang-ai-sans 火星文字库 — 数据来源与许可声明 (NOTICE)
+========================================================================
+本词库以 GPL-3.0-or-later 发布（许可文本见 LICENSE）。
+生成词库所用的第三方数据均从官方地址下载；文件摘要（SHA-256）记录于
+data/provenance.json，可随时复核。
+
+[1] Unicode Unihan 数据
+     用途    : 异体字/繁简变体、谐音(kMandarin)、字频(kHanyuPinlu)
+     地址    : https://www.unicode.org/Public/18.0.0/ucd/Unihan.zip
+     版本    : 18.0.0（Unihan.zip 内文件另行记录摘要）
+     文件    : data/raw/Unihan.zip
+     SHA-256 : 4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e
+     许可    : Unicode License v3（全文见 data/licenses/unicode-license.txt）
+     版权    : Copyright © 1991-2024 Unicode, Inc.（以许可文本为准）
+     备注    : 解压文件: data/raw/Unihan/Unihan_Readings.txt (9d39995b5de714e8…), data/raw/Unihan/Unihan_Variants.txt (4ccfd34b08ac7b9c…)
+[2] Unicode confusables.txt
+     用途    : 易混字符（补充源）
+     地址    : https://www.unicode.org/Public/security/latest/confusables.txt
+     版本    : latest（内容摘要为准）
+     文件    : data/raw/confusables.txt
+     SHA-256 : 6ed3ee967c9dfdf6677d563c9985182fbc50a2efb7d6059cd57b2e2ce18f5b92
+     许可    : Unicode License v3（全文见 data/licenses/unicode-license.txt）
+     版权    : Copyright © 1991-2024 Unicode, Inc.（以许可文本为准）
+[3] CHISE IDS（表意文字描述序列）
+     用途    : 字形结构反查（加偏旁/换偏旁）
+     地址    : https://github.com/chise/ids.git
+     版本    : commit 705448fa48702f98de8a23bd69349028270c9814
+     文件    : data/ids/IDS-UCS-Basic.txt
+     SHA-256 : f3094e8aa53623966d861cdfbdbe1b192941a290f051d4b4e3b36f03977e9d39
+     许可    : GPL-2.0-or-later（全文见 data/licenses/chise-README.md）
+     版权    : CHISE 项目作者及各数据文件内声明
+     备注    : 完整仓库克隆于 data/ids/（不入库）
+[4] Noto Sans CJK SC Regular（渲染字体）
+     用途    : 本地字形渲染与视觉相似度计算（不分发）
+     地址    : https://raw.githubusercontent.com/notofonts/noto-cjk/165c01b46ea533872e002e0785ff17e44f6d97d8/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf
+     版本    : Noto Sans CJK SC Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603
+     文件    : data/fonts/NotoSansCJKsc-Regular.otf
+     SHA-256 : 2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b
+     许可    : SIL Open Font License 1.1（全文见 data/licenses/OFL-1.1.txt）
+     备注    : 字体仅用于渲染；词库只含计算得出的字符映射，不分发字体文件或字形轮廓
+[5] Unicode License v3 文本
+     用途    : Unihan/confusables 许可
+     地址    : https://www.unicode.org/license.txt
+     版本    : latest
+     文件    : data/licenses/unicode-license.txt
+     SHA-256 : e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96
+     许可    : Unicode License v3
+[6] GNU GPL-3.0 许可文本
+     用途    : 本项目 LICENSE
+     地址    : https://www.gnu.org/licenses/gpl-3.0.txt
+     版本    : 3.0
+     文件    : data/licenses/gpl-3.0.txt
+     SHA-256 : 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+     许可    : GPL-3.0-or-later
+[7] SIL OFL 1.1 许可文本
+     用途    : 渲染字体许可
+     地址    : https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/OFL.txt
+     版本    : 1.1
+     文件    : data/licenses/OFL-1.1.txt
+     SHA-256 : 1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9
+     许可    : OFL-1.1
+
+------------------------------------------------------------------------
+[运行环境] 3.15.2 / Pillow 12.3.0 /
+           numpy 2.5.4 / fontTools 4.69.1
+           （字形渲染结果依赖渲染库版本，复现时请保持一致）
+
+------------------------------------------------------------------------
+来源约束声明
+- 本词库不读取、不参考、不复制任何现成火星文字表 / 词典 / 转换库
+  （禁用清单见 mars.md 第三节），不与其"交叉验证"，不凭记忆默写旧表。
+- 人工精筛只能从候选池（candidates/*.tsv）中取舍，不添加池外字符。
+- 每条映射的来源类型与数据出处记录于 own_dictionary_sources.tsv。
+========================================================================
