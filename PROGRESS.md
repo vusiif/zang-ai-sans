@@ -29,9 +29,14 @@
 ## 交付文件
 - `own_dictionary.tsv` —— 主词库（UTF-8 无 BOM，`原字<TAB>写法1 写法2`）
 - `own_dictionary_sources.tsv` —— 每条写法的来源类型 + 数据源及版本
+- `export/opencc_dict.txt` —— OpenCC 文本词典（3689 行，与主词库逐行一致，无注释）
+- `export/dictionary.json` —— JSON 映射（3689 键，UTF-8 原文不转义）
+- `export/zang_ai_sans.dict.yaml` —— Rime 输入法词典（7619 条目；拼音取原字
+  kMandarin/kHanyuPinlu，去声调、ü→v，多音字多条目；权重按推荐度降序，sort: original）
 - `NOTICE.txt` / `LICENSE` / `data/provenance.json` —— 数据溯源与许可（Unihan 18.0.0、chise/ids、Noto Sans CJK、confusables）
 - `own_batches/` —— 7 批 33 个分片（中间产物，已 gitignore）
-- 生成管线：`scripts/`（下载/字表/工作表/合并/校验）+ `pipeline/`（四维候选池 + 分配）
+- 生成管线：`scripts/`（下载/字表/工作表/合并/校验/导出）+ `pipeline/`（四维候选池 + 分配）
+- 导出由 `scripts/export_formats.py` 一键生成，三格式与主词库一致性校验 0 错误
 
 ## 任务原始要求对照
 1. ✅ GB2312 16–55 区生成 3755 一级字（gen_chars.py）
@@ -44,6 +49,5 @@
 8. ✅ 每字单独判断（7 批逐字精筛，非规则批量套写）
 
 ## 可选后续
-- git 首次提交（仓库目前 0 commit）
-- 从主词库导出 OpenCC / JSON / 输入法格式
 - 谚文候选 `candidates/visual_hangul.tsv` 单独备用（未入主词库）
+- 需要搜狗/百度等其他输入法格式时，从主词库再导（复用 export_formats.py 模式）
