@@ -17,10 +17,20 @@
 from __future__ import annotations
 
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from pipeline.rarity import (  # noqa: E402
+    SEMANTIC_INVERSION_PAIRS,
+    is_homoglyph,
+    is_nfc_stable,
+)
+
 _PPA = ((0xE000, 0xF8FF), (0xF0000, 0xFFFFD), (0x100000, 0x10FFFD))
 MAX_REUSE = 3
 
@@ -30,6 +40,25 @@ def _load_chars(name: str) -> set[str]:
     if not path.exists():
         return set()
     return {ln for ln in path.read_text(encoding="utf-8").splitlines() if ln}
+
+
+def _load_peer_dict(path: Path) -> tuple[set[str], list[tuple[str, str]]]:
+    """读取兄弟词库（如 own_dictionary_ext.tsv）的原字集与全部映射对，用于跨库互斥与复用检查。"""
+    origs: set[str] = set()
+    pairs: list[tuple[str, str]] = []
+    if not path.exists():
+        return origs, pairs
+    for ln in path.read_text(encoding="utf-8").splitlines():
+        if not ln or ln.startswith("#"):
+            continue
+        fields = ln.split("\t")
+        if len(fields) == 2:
+            o, ws = fields
+            origs.add(o)
+            for w in ws.split(" "):
+                if w:
+                    pairs.append((o, w))
+    return origs, pairs
 
 
 def main() -> int:
@@ -55,10 +84,19 @@ def main() -> int:
 
     level1 = _load_chars("chars_level1.txt")
     level2 = _load_chars("chars_level2.txt")
+    is_main_dict = dict_path.resolve() == (ROOT / "own_dictionary.tsv").resolve()
+    ext_origs, ext_pairs = (
+        _load_peer_dict(ROOT / "own_dictionary_ext.tsv")
+        if is_main_dict
+        else (set(), [])
+    )
 
     seen_at: dict[str, int] = {}
     entries: list[tuple[str, str]] = []
     owners: dict[str, list[str]] = {}
+    combined_owners: dict[str, list[str]] = {}
+    for eo, ew in ext_pairs:
+        combined_owners.setdefault(ew, []).append(f"{eo}(ext)")
     wc_dist: Counter[int] = Counter()
     n_lines = 0
 
@@ -92,18 +130,36 @@ def main() -> int:
             cp = ord(w)
             if w == orig:
                 errors.append(f"L{lineno}: 写法与原字相同: {w}")
+            if is_homoglyph(orig, w):
+                errors.append(f"L{lineno}: 写法与原字视觉同形: {orig}->{w} (U+{cp:04X})")
+            if not is_nfc_stable(w):
+                errors.append(
+                    f"L{lineno}: 写法非 NFC 规范形式: {orig}->{w} (U+{cp:04X} -> {unicodedata.normalize('NFC', w)})"
+                )
+            if (orig, w) in SEMANTIC_INVERSION_PAIRS:
+                errors.append(f"L{lineno}: 语义反转写法: {orig}->{w}")
             if 0xD800 <= cp <= 0xDFFF or any(lo <= cp <= hi for lo, hi in _PPA):
                 errors.append(f"L{lineno}: 写法为代理区/私用区: U+{cp:04X}")
             if w in level1:
                 errors.append(f"L{lineno}: 写法是一级字（方向错误）: {orig}->{w}")
+            if w in ext_origs:
+                errors.append(f"L{lineno}: 写法与扩展词库原字冲突: {orig}->{w}")
             entries.append((orig, w))
             owners.setdefault(w, []).append(orig)
+            combined_owners.setdefault(w, []).append(orig)
         wc_dist[len(ws)] += 1
 
     for w, os_ in sorted(owners.items()):
         if len(os_) > MAX_REUSE:
             errors.append(f"写法 {w} 被 {len(os_)} 个原字共用（上限 {MAX_REUSE}）: "
                           f"{''.join(os_)}")
+    if is_main_dict and ext_pairs:
+        for w, os_ in sorted(combined_owners.items()):
+            if len(os_) > MAX_REUSE and len(owners.get(w, ())) <= MAX_REUSE:
+                errors.append(
+                    f"跨库写法 {w} 在主/扩展词库合计被 {len(os_)} 个原字共用（上限 {MAX_REUSE}）: "
+                    f"{', '.join(os_)}"
+                )
 
     type_dist: Counter[str] = Counter()
     if src_path is not None:

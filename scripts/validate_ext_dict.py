@@ -13,6 +13,15 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from pipeline.rarity import (  # noqa: E402
+    SEMANTIC_INVERSION_PAIRS,
+    is_homoglyph,
+    is_nfc_stable,
+)
+
 _PPA = ((0xE000, 0xF8FF), (0xF0000, 0xFFFFD), (0x100000, 0x10FFFD))
 MAX_REUSE = 3
 
@@ -43,6 +52,18 @@ def main() -> int:
     errors: list[str] = []
     level1 = {ln.strip() for ln in (ROOT / "chars_level1.txt")
               .read_text(encoding="utf-8").splitlines() if ln.strip()}
+    main_used: Counter[str] = Counter()
+    main_origs: set[str] = set()
+    mpath = ROOT / "own_dictionary.tsv"
+    if mpath.exists():
+        for ln in mpath.read_text(encoding="utf-8").splitlines():
+            if ln and not ln.startswith("#"):
+                f = ln.split("\t")
+                if len(f) == 2:
+                    main_origs.add(f[0])
+                    for mw in f[1].split(" "):
+                        if mw:
+                            main_used[mw] += 1
 
     lines = _read(ROOT / "own_dictionary_ext.tsv", errors)
     entries: dict[str, list[str]] = {}
@@ -68,17 +89,30 @@ def main() -> int:
                 if len(w) != 1:
                     errors.append(f"L{n}: {orig}: writing not single char: {w!r}")
                     continue
-                if w == orig:
-                    errors.append(f"L{n}: {orig}: writing equals orig")
-                if w in level1:
-                    errors.append(f"L{n}: {orig}: writing {w} is in level1")
+                if w == orig or is_homoglyph(orig, w):
+                    errors.append(f"L{n}: {orig}: homoglyph or equals orig: {w}")
+                if not is_nfc_stable(w):
+                    errors.append(f"L{n}: {orig}: non-NFC writing: {w}")
+                if (orig, w) in SEMANTIC_INVERSION_PAIRS:
+                    errors.append(f"L{n}: {orig}: semantic inversion: {w}")
+                if w in level1 or w in main_origs:
+                    errors.append(f"L{n}: {orig}: writing {w} is in level1/main origs")
                 if _bad_cp(w):
                     errors.append(f"L{n}: {orig}: PUA/surrogate writing")
                 used[w] += 1
             entries[orig] = ws
+        for orig, ws in entries.items():
+            for w in ws:
+                if w in entries:
+                    errors.append(f"{orig}: writing {w} is also an ext orig")
         for w, c in used.items():
             if c > MAX_REUSE:
                 errors.append(f"writing {w} reused {c} > {MAX_REUSE}")
+            elif c + main_used[w] > MAX_REUSE:
+                errors.append(
+                    f"writing {w} combined reuse {c + main_used[w]} > {MAX_REUSE} "
+                    f"(ext={c}, main={main_used[w]})"
+                )
 
     src_lines = _read(ROOT / "own_dictionary_ext_sources.tsv", errors)
     if src_lines is not None:

@@ -48,8 +48,14 @@ def build_pool(font_cmap: set[int]) -> list[str]:
 def generate(orig: str, ctx) -> list[tuple[str, str, float, str]]:
     if ctx.visual is None:
         return []
-    return [(w, "形近", score, "Noto Sans CJK 渲染 IoU")
-            for w, score in ctx.visual.top(orig, ctx.top)]
+    out: list[tuple[str, str, float, str]] = []
+    for w, score in ctx.visual.top(orig, ctx.top + 5):
+        if score >= 0.98 or rarity.check_writing(orig, w) is None:
+            continue
+        out.append((w, "形近", score, "Noto Sans CJK 渲染 IoU"))
+        if len(out) >= ctx.top:
+            break
+    return out
 
 
 # ---- 谚文（韩文）单独交付：不做 Windows 可显示过滤 ----
