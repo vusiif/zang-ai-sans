@@ -81,7 +81,7 @@ def export_rime(mapping: dict[str, list[str]],
     header = [
         "---",
         "name: zang_ai_sans",
-        'version: "1.0"',
+        'version: "1.1"',
         "sort: original",
         "use_preset_vocabulary: false",
         "...",
