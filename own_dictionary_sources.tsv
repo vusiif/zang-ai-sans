@@ -32,7 +32,6 @@
 他	咃	加偏旁	chise/ids @705448fa
 他	彵	形近	Noto Sans CJK 渲染 IoU
 们	們	异体	Unihan 18.0.0 kTraditionalVariant
-们	門	谐音	Unihan 18.0.0 kMandarin
 们	扪	形近	Noto Sans CJK 渲染 IoU
 来	來	异体	Unihan 18.0.0 kTraditionalVariant
 来	俫	加偏旁	chise/ids @705448fa
@@ -45,13 +44,11 @@
 地	哋	加偏旁	chise/ids @705448fa
 地	忚	形近	Noto Sans CJK 渲染 IoU
 地	㢩	谐音	Unihan 18.0.0 kMandarin
-大	⽝	形近	Noto Sans CJK 渲染 IoU
 大	㕦	加偏旁	chise/ids @705448fa
 著	㒂	加偏旁	chise/ids @705448fa
 著	箸	形近	Noto Sans CJK 渲染 IoU
 著	茗	形近	Noto Sans CJK 渲染 IoU
 着	撯	加偏旁	chise/ids @705448fa
-着	㸔	换偏旁	chise/ids @705448fa
 着	㞏	谐音	Unihan 18.0.0 kMandarin
 就	噈	加偏旁	chise/ids @705448fa
 就	憱	加偏旁	chise/ids @705448fa
@@ -90,7 +87,6 @@
 得	㥂	形近	Noto Sans CJK 渲染 IoU
 得	棏	形近	Noto Sans CJK 渲染 IoU
 主	㹥	加偏旁	chise/ids @705448fa
-主	⽣	形近	Noto Sans CJK 渲染 IoU
 主	坣	形近	Noto Sans CJK 渲染 IoU
 会	會	异体	Unihan 18.0.0 kTraditionalVariant
 会	㻅	加偏旁	chise/ids @705448fa
@@ -326,10 +322,8 @@
 几	η	形近	Noto Sans CJK 渲染 IoU
 二	ニ	异体	Unicode confusables.txt
 二	弍	异体	Unihan 18.0.0 kSemanticVariant
-命	侖	形近	Noto Sans CJK 渲染 IoU
 命	㥐	加偏旁	chise/ids @705448fa
 命	掵	加偏旁	chise/ids @705448fa
-正	⽟	形近	Noto Sans CJK 渲染 IoU
 正	⽦	形近	Noto Sans CJK 渲染 IoU
 正	㫌	加偏旁	chise/ids @705448fa
 定	㱨	加偏旁	chise/ids @705448fa
@@ -342,7 +336,6 @@
 手	扌	异体	Unihan 18.0.0 kSemanticVariant
 力	カ	异体	Unicode confusables.txt
 力	ㄌ	形近	Noto Sans CJK 符号软IoU
-己	⺒	形近	Noto Sans CJK 渲染 IoU
 己	㞯	加偏旁	chise/ids @705448fa
 机	機	异体	Unihan 18.0.0 kTraditionalVariant
 机	㭂	换偏旁	chise/ids @705448fa
@@ -381,7 +374,6 @@
 边	笾	加偏旁	chise/ids @705448fa
 话	話	异体	Unihan 18.0.0 kTraditionalVariant
 话	䄆	换偏旁	chise/ids @705448fa
-话	㓉	换偏旁	chise/ids @705448fa
 候	㢿	加偏旁	chise/ids @705448fa
 候	㫗	谐音	Unihan 18.0.0 kMandarin
 候	䞀	谐音	Unihan 18.0.0 kMandarin
@@ -422,9 +414,7 @@
 罢	罜	换偏旁	chise/ids @705448fa
 罢	䙓	加偏旁	chise/ids @705448fa
 法	䦢	加偏旁	chise/ids @705448fa
-法	琺	加偏旁	chise/ids @705448fa
 法	阹	形近	Noto Sans CJK 渲染 IoU
-眼	唄	形近	Noto Sans CJK 渲染 IoU
 眼	㸧	换偏旁	chise/ids @705448fa
 情	傋	形近	Noto Sans CJK 渲染 IoU
 情	凊	形近	Noto Sans CJK 渲染 IoU
@@ -440,7 +430,6 @@
 化	吪	加偏旁	chise/ids @705448fa
 化	囮	加偏旁	chise/ids @705448fa
 化	㓰	谐音	Unihan 18.0.0 kMandarin
-革	⾞	形近	Noto Sans CJK 渲染 IoU
 革	㗆	加偏旁	chise/ids @705448fa
 才	纔	异体	Unihan 18.0.0 kTraditionalVariant
 才	オ	形近	Noto Sans CJK 渲染 IoU
@@ -475,7 +464,6 @@
 听	聽	异体	Unihan 18.0.0 kTraditionalVariant
 听	厛	加偏旁	chise/ids @705448fa
 吧	呡	形近	Noto Sans CJK 渲染 IoU
-吧	罷	谐音	Unihan 18.0.0 kMandarin
 吧	妑	换偏旁	chise/ids @705448fa
 别	別	异体	Unihan 18.0.0 kTraditionalVariant
 别	彆	异体	Unihan 18.0.0 kTraditionalVariant
@@ -484,7 +472,6 @@
 级	㚫	换偏旁	chise/ids @705448fa
 级	㠷	换偏旁	chise/ids @705448fa
 放	䢟	加偏旁	chise/ids @705448fa
-放	倣	加偏旁	chise/ids @705448fa
 放	㪇	换偏旁	chise/ids @705448fa
 妈	媽	异体	Unihan 18.0.0 kTraditionalVariant
 妈	㚦	换偏旁	chise/ids @705448fa
@@ -492,7 +479,6 @@
 无	無	异体	Unihan 18.0.0 kTraditionalVariant
 无	え	形近	Noto Sans CJK 渲染 IoU
 路	蛒	形近	Noto Sans CJK 渲染 IoU
-路	賂	形近	Noto Sans CJK 渲染 IoU
 路	璐	加偏旁	chise/ids @705448fa
 明	朙	异体	Unihan 18.0.0 kSemanticVariant
 明	眀	形近	Noto Sans CJK 渲染 IoU
@@ -586,7 +572,6 @@
 次	䨏	加偏旁	chise/ids @705448fa
 次	㢀	谐音	Unihan 18.0.0 kMandarin
 争	爭	异体	Unihan 18.0.0 kTraditionalVariant
-争	⻳	形近	Noto Sans CJK 渲染 IoU
 争	㬹	加偏旁	chise/ids @705448fa
 月	⺝	异体	Unicode confusables.txt
 月	㬳	加偏旁	chise/ids @705448fa
@@ -627,10 +612,8 @@
 思	㴓	加偏旁	chise/ids @705448fa
 思	䚡	加偏旁	chise/ids @705448fa
 由	甶	形近	Noto Sans CJK 渲染 IoU
-由	甴	形近	Noto Sans CJK 渲染 IoU
 由	㐕	加偏旁	chise/ids @705448fa
 快	佒	形近	Noto Sans CJK 渲染 IoU
-快	俠	形近	Noto Sans CJK 渲染 IoU
 快	怢	形近	Noto Sans CJK 渲染 IoU
 利	䂰	加偏旁	chise/ids @705448fa
 利	䖽	加偏旁	chise/ids @705448fa
@@ -645,14 +628,12 @@
 总	搃	加偏旁	chise/ids @705448fa
 总	縂	加偏旁	chise/ids @705448fa
 您	㤍	换偏旁	chise/ids @705448fa
-您	㤰	形近	Noto Sans CJK 渲染 IoU
 您	䋻	谐音	Unihan 18.0.0 kMandarin
 合	閤	异体	Unihan 18.0.0 kTraditionalVariant
 合	㓣	加偏旁	chise/ids @705448fa
 合	㕉	加偏旁	chise/ids @705448fa
 立	㕇	加偏旁	chise/ids @705448fa
 立	㕸	加偏旁	chise/ids @705448fa
-百	⽬	形近	Noto Sans CJK 渲染 IoU
 百	㓦	加偏旁	chise/ids @705448fa
 百	㢶	加偏旁	chise/ids @705448fa
 提	惿	形近	Noto Sans CJK 渲染 IoU
@@ -668,7 +649,6 @@
 跟	䟗	换偏旁	chise/ids @705448fa
 跟	䟓	换偏旁	chise/ids @705448fa
 领	領	异体	Unihan 18.0.0 kTraditionalVariant
-领	嶺	谐音	Unihan 18.0.0 kMandarin
 领	㑔	换偏旁	chise/ids @705448fa
 结	結	异体	Unihan 18.0.0 kTraditionalVariant
 结	詰	形近	Noto Sans CJK 渲染 IoU
@@ -724,7 +704,6 @@
 内	⽱	形近	Noto Sans CJK 渲染 IoU
 内	㕯	加偏旁	chise/ids @705448fa
 更	㪅	异体	Unihan 18.0.0 kSemanticVariant
-更	⾴	形近	Noto Sans CJK 渲染 IoU
 更	㛐	加偏旁	chise/ids @705448fa
 并	併	异体	Unihan 18.0.0 kTraditionalVariant
 并	幷	异体	Unihan 18.0.0 kSemanticVariant
@@ -744,11 +723,9 @@
 性	怞	形近	Noto Sans CJK 渲染 IoU
 性	栍	形近	Noto Sans CJK 渲染 IoU
 性	㣿	换偏旁	chise/ids @705448fa
-白	⾍	形近	Noto Sans CJK 渲染 IoU
 白	㒵	加偏旁	chise/ids @705448fa
 系	係	异体	Unihan 18.0.0 kTraditionalVariant
 系	繫	异体	Unihan 18.0.0 kTraditionalVariant
-系	孫	加偏旁	chise/ids @705448fa
 造	迼	形近	Noto Sans CJK 渲染 IoU
 造	遆	形近	Noto Sans CJK 渲染 IoU
 造	䎭	加偏旁	chise/ids @705448fa
@@ -791,7 +768,6 @@
 往	㣔	换偏旁	chise/ids @705448fa
 往	㲿	谐音	Unihan 18.0.0 kMandarin
 农	農	异体	Unihan 18.0.0 kTraditionalVariant
-农	⾐	形近	Noto Sans CJK 渲染 IoU
 农	㶶	加偏旁	chise/ids @705448fa
 线	綫	异体	Unihan 18.0.0 kTraditionalVariant
 线	纮	换偏旁	chise/ids @705448fa
@@ -799,7 +775,6 @@
 记	記	异体	Unihan 18.0.0 kTraditionalVariant
 记	忋	换偏旁	chise/ids @705448fa
 记	圮	形近	Noto Sans CJK 渲染 IoU
-日	⽈	异体	Unicode confusables.txt
 日	㒲	加偏旁	chise/ids @705448fa
 位	涖	加偏旁	chise/ids @705448fa
 位	伉	形近	Noto Sans CJK 渲染 IoU
@@ -956,7 +931,6 @@
 该	㤥	换偏旁	chise/ids @705448fa
 该	垓	形近	Noto Sans CJK 渲染 IoU
 术	術	异体	Unihan 18.0.0 kTraditionalVariant
-术	⽊	形近	Noto Sans CJK 渲染 IoU
 术	㺷	加偏旁	chise/ids @705448fa
 且	㡹	加偏旁	chise/ids @705448fa
 且	㚗	加偏旁	chise/ids @705448fa
@@ -1021,7 +995,6 @@
 料	㘰	换偏旁	chise/ids @705448fa
 料	㡻	谐音	Unihan 18.0.0 kMandarin
 感	㥻	形近	Noto Sans CJK 渲染 IoU
-感	慼	形近	Noto Sans CJK 渲染 IoU
 感	㙳	加偏旁	chise/ids @705448fa
 爸	㸗	换偏旁	chise/ids @705448fa
 爸	㸙	换偏旁	chise/ids @705448fa
@@ -1059,7 +1032,6 @@
 七	㠌	谐音	Unihan 18.0.0 kMandarin
 七	乇	加偏旁	chise/ids @705448fa
 色	䒊	加偏旁	chise/ids @705448fa
-色	⻥	形近	Noto Sans CJK 渲染 IoU
 飞	飛	异体	Unihan 18.0.0 kTraditionalVariant
 飞	㫵	谐音	Unihan 18.0.0 kMandarin
 转	轉	异体	Unihan 18.0.0 kTraditionalVariant
@@ -1087,7 +1059,6 @@
 务	㔛	换偏旁	chise/ids @705448fa
 务	㔢	换偏旁	chise/ids @705448fa
 取	㖩	加偏旁	chise/ids @705448fa
-取	馭	形近	Noto Sans CJK 渲染 IoU
 取	耵	形近	Noto Sans CJK 渲染 IoU
 场	場	异体	Unihan 18.0.0 kTraditionalVariant
 场	㘧	换偏旁	chise/ids @705448fa
@@ -1111,7 +1082,6 @@
 整	鏊	形近	Noto Sans CJK 渲染 IoU
 倒	椡	谐音	Unihan 18.0.0 kMandarin
 倒	䆃	谐音	Unihan 18.0.0 kMandarin
-倒	捯	形近	Noto Sans CJK 渲染 IoU
 基	畗	形近	Noto Sans CJK 渲染 IoU
 基	筀	形近	Noto Sans CJK 渲染 IoU
 基	䥓	加偏旁	chise/ids @705448fa
@@ -1169,7 +1139,6 @@
 习	習	异体	Unihan 18.0.0 kTraditionalVariant
 习	㔒	谐音	Unihan 18.0.0 kMandarin
 习	㠄	谐音	Unihan 18.0.0 kMandarin
-程	稈	形近	Noto Sans CJK 渲染 IoU
 程	䅠	形近	Noto Sans CJK 渲染 IoU
 程	䄇	换偏旁	chise/ids @705448fa
 青	䑶	加偏旁	chise/ids @705448fa
@@ -1182,13 +1151,11 @@
 容	㘇	谐音	Unihan 18.0.0 kMandarin
 油	伷	形近	Noto Sans CJK 渲染 IoU
 油	沺	形近	Noto Sans CJK 渲染 IoU
-油	沖	形近	Noto Sans CJK 渲染 IoU
 历	歷	异体	Unihan 18.0.0 kTraditionalVariant
 历	曆	异体	Unihan 18.0.0 kTraditionalVariant
 历	呖	加偏旁	chise/ids @705448fa
 清	蔳	加偏旁	chise/ids @705448fa
 清	凊	形近	Noto Sans CJK 渲染 IoU
-清	溝	形近	Noto Sans CJK 渲染 IoU
 求	㛏	加偏旁	chise/ids @705448fa
 求	㞗	加偏旁	chise/ids @705448fa
 求	㐜	加偏旁	chise/ids @705448fa
@@ -1218,7 +1185,6 @@
 夜	㖡	加偏旁	chise/ids @705448fa
 夜	㗼	谐音	Unihan 18.0.0 kMandarin
 较	較	异体	Unihan 18.0.0 kTraditionalVariant
-较	㬵	换偏旁	chise/ids @705448fa
 较	鲛	形近	Noto Sans CJK 渲染 IoU
 响	響	异体	Unihan 18.0.0 kTraditionalVariant
 响	㖆	形近	Noto Sans CJK 渲染 IoU
@@ -1251,7 +1217,6 @@
 买	㱩	加偏旁	chise/ids @705448fa
 买	荬	加偏旁	chise/ids @705448fa
 屋	垕	形近	Noto Sans CJK 渲染 IoU
-屋	屍	形近	Noto Sans CJK 渲染 IoU
 屋	䌂	加偏旁	chise/ids @705448fa
 深	㳭	形近	Noto Sans CJK 渲染 IoU
 深	堔	谐音	Unihan 18.0.0 kMandarin
@@ -1260,7 +1225,6 @@
 器	嚚	换偏旁	chise/ids @705448fa
 器	㞓	谐音	Unihan 18.0.0 kMandarin
 收	収	异体	Unihan 18.0.0 kSemanticVariant
-收	敗	形近	Noto Sans CJK 渲染 IoU
 收	荍	加偏旁	chise/ids @705448fa
 名	㗮	加偏旁	chise/ids @705448fa
 名	㫥	加偏旁	chise/ids @705448fa
@@ -1272,13 +1236,11 @@
 规	椝	加偏旁	chise/ids @705448fa
 规	岘	换偏旁	chise/ids @705448fa
 集	亼	异体	Unihan 18.0.0 kSemanticVariant
-集	隻	形近	Noto Sans CJK 渲染 IoU
 集	㗱	加偏旁	chise/ids @705448fa
 需	雼	形近	Noto Sans CJK 渲染 IoU
 需	䨌	形近	Noto Sans CJK 渲染 IoU
 需	㹘	加偏旁	chise/ids @705448fa
 南	㑲	加偏旁	chise/ids @705448fa
-南	崗	形近	Noto Sans CJK 渲染 IoU
 南	㓓	加偏旁	chise/ids @705448fa
 胜	勝	异体	Unihan 18.0.0 kTraditionalVariant
 胜	䏏	换偏旁	chise/ids @705448fa
@@ -1348,7 +1310,6 @@
 际	際	异体	Unihan 18.0.0 kTraditionalVariant
 际	䦹	换偏旁	chise/ids @705448fa
 际	㑧	谐音	Unihan 18.0.0 kMandarin
-母	⽏	形近	Noto Sans CJK 渲染 IoU
 母	㑄	加偏旁	chise/ids @705448fa
 坚	堅	异体	Unihan 18.0.0 kTraditionalVariant
 坚	㑠	加偏旁	chise/ids @705448fa
@@ -1361,13 +1322,11 @@
 谈	㷋	换偏旁	chise/ids @705448fa
 何	哬	加偏旁	chise/ids @705448fa
 何	抲	形近	Noto Sans CJK 渲染 IoU
-何	㕡	谐音	Unihan 18.0.0 kMandarin
 市	巿	形近	Noto Sans CJK 渲染 IoU
 市	㺻	加偏旁	chise/ids @705448fa
 市	姉	加偏旁	chise/ids @705448fa
 黑	黒	异体	Unihan 18.0.0 kZVariant
 黑	㩏	加偏旁	chise/ids @705448fa
-非	⾲	形近	Noto Sans CJK 渲染 IoU
 非	㐟	加偏旁	chise/ids @705448fa
 忙	㤃	换偏旁	chise/ids @705448fa
 忙	㤄	换偏旁	chise/ids @705448fa
@@ -1453,7 +1412,6 @@
 压	圧	谐音	Unihan 18.0.0 kMandarin
 压	㕅	换偏旁	chise/ids @705448fa
 句	匂	形近	Noto Sans CJK 渲染 IoU
-句	勻	形近	Noto Sans CJK 渲染 IoU
 句	㣘	加偏旁	chise/ids @705448fa
 急	㤩	形近	Noto Sans CJK 渲染 IoU
 急	㴔	加偏旁	chise/ids @705448fa
@@ -1473,7 +1431,6 @@
 始	姶	形近	Noto Sans CJK 渲染 IoU
 始	姞	形近	Noto Sans CJK 渲染 IoU
 始	㗠	加偏旁	chise/ids @705448fa
-帝	⻙	形近	Noto Sans CJK 渲染 IoU
 帝	䒥	形近	Noto Sans CJK 渲染 IoU
 帝	㛳	加偏旁	chise/ids @705448fa
 破	紴	形近	Noto Sans CJK 渲染 IoU
@@ -1627,12 +1584,10 @@
 钢	㧏	换偏旁	chise/ids @705448fa
 钢	锢	形近	Noto Sans CJK 渲染 IoU
 失	夬	形近	Noto Sans CJK 渲染 IoU
-失	⽮	形近	Noto Sans CJK 渲染 IoU
 失	䭿	加偏旁	chise/ids @705448fa
 愿	願	异体	Unihan 18.0.0 kTraditionalVariant
 愿	㦄	换偏旁	chise/ids @705448fa
 愿	応	换偏旁	chise/ids @705448fa
-材	財	谐音	Unihan 18.0.0 kMandarin
 材	㭌	换偏旁	chise/ids @705448fa
 材	籿	形近	Noto Sans CJK 渲染 IoU
 靠	㸆	加偏旁	chise/ids @705448fa
@@ -1652,7 +1607,6 @@
 父	㳇	加偏旁	chise/ids @705448fa
 父	䭸	加偏旁	chise/ids @705448fa
 朋	㻚	加偏旁	chise/ids @705448fa
-朋	⽻	形近	Noto Sans CJK 渲染 IoU
 朋	㥊	加偏旁	chise/ids @705448fa
 阳	陽	异体	Unihan 18.0.0 kTraditionalVariant
 阳	氜	异体	Unihan 18.0.0 kSemanticVariant
@@ -1662,7 +1616,6 @@
 即	郥	形近	Noto Sans CJK 渲染 IoU
 微	徾	形近	Noto Sans CJK 渲染 IoU
 微	㜫	加偏旁	chise/ids @705448fa
-微	徵	形近	Noto Sans CJK 渲染 IoU
 误	誤	异体	Unihan 18.0.0 kTraditionalVariant
 误	㻍	换偏旁	chise/ids @705448fa
 误	悮	换偏旁	chise/ids @705448fa
@@ -1675,10 +1628,8 @@
 划	刬	形近	Noto Sans CJK 渲染 IoU
 划	㓤	换偏旁	chise/ids @705448fa
 局	侷	加偏旁	chise/ids @705448fa
-局	⾺	形近	Noto Sans CJK 渲染 IoU
 局	䎤	加偏旁	chise/ids @705448fa
 背	䋳	加偏旁	chise/ids @705448fa
-背	⻣	形近	Noto Sans CJK 渲染 IoU
 背	㔨	加偏旁	chise/ids @705448fa
 显	顯	异体	Unihan 18.0.0 kTraditionalVariant
 显	昷	形近	Noto Sans CJK 渲染 IoU
@@ -1780,7 +1731,6 @@
 美	媄	加偏旁	chise/ids @705448fa
 美	䓺	加偏旁	chise/ids @705448fa
 雪	雫	形近	Noto Sans CJK 渲染 IoU
-雪	雲	形近	Noto Sans CJK 渲染 IoU
 雪	樰	加偏旁	chise/ids @705448fa
 修	蓚	加偏旁	chise/ids @705448fa
 修	鎀	加偏旁	chise/ids @705448fa
@@ -1883,7 +1833,6 @@
 故	㽽	谐音	Unihan 18.0.0 kMandarin
 木	㕲	加偏旁	chise/ids @705448fa
 木	㚓	加偏旁	chise/ids @705448fa
-怪	恠	异体	Unihan 18.0.0 kSemanticVariant
 怪	柽	形近	Noto Sans CJK 渲染 IoU
 钟	鍾	异体	Unihan 18.0.0 kTraditionalVariant
 钟	鐘	异体	Unihan 18.0.0 kTraditionalVariant
@@ -2000,7 +1949,6 @@
 杂	雜	异体	Unihan 18.0.0 kTraditionalVariant
 杂	㕖	换偏旁	chise/ids @705448fa
 痛	瘽	形近	Noto Sans CJK 渲染 IoU
-痛	痡	形近	Noto Sans CJK 渲染 IoU
 适	適	异体	Unihan 18.0.0 kTraditionalVariant
 适	䢔	形近	Noto Sans CJK 渲染 IoU
 歌	謌	异体	Unihan 18.0.0 kSemanticVariant
@@ -2022,7 +1970,6 @@
 奇	竒	异体	Unihan 18.0.0 kSemanticVariant
 奇	㟢	加偏旁	chise/ids @705448fa
 占	㓠	加偏旁	chise/ids @705448fa
-占	㚲	加偏旁	chise/ids @705448fa
 岸	婩	加偏旁	chise/ids @705448fa
 岸	硸	加偏旁	chise/ids @705448fa
 标	標	异体	Unihan 18.0.0 kTraditionalVariant
@@ -2041,7 +1988,6 @@
 课	惈	形近	Noto Sans CJK 渲染 IoU
 卫	衛	异体	Unihan 18.0.0 kTraditionalVariant
 卫	㠪	形近	Noto Sans CJK 渲染 IoU
-嘛	嗎	谐音	Unihan 18.0.0 kMandarin
 嘛	䌕	换偏旁	chise/ids @705448fa
 选	選	异体	Unihan 18.0.0 kTraditionalVariant
 选	䠣	谐音	Unihan 18.0.0 kMandarin
@@ -2057,7 +2003,6 @@
 检	裣	形近	Noto Sans CJK 渲染 IoU
 武	䝾	加偏旁	chise/ids @705448fa
 武	倵	加偏旁	chise/ids @705448fa
-田	㚻	加偏旁	chise/ids @705448fa
 田	㚼	加偏旁	chise/ids @705448fa
 益	㜋	加偏旁	chise/ids @705448fa
 益	㬲	加偏旁	chise/ids @705448fa
@@ -2132,7 +2077,6 @@
 攻	炇	形近	Noto Sans CJK 渲染 IoU
 攻	坆	形近	Noto Sans CJK 渲染 IoU
 忘	莣	加偏旁	chise/ids @705448fa
-忘	朢	谐音	Unihan 18.0.0 kMandarin
 践	踐	异体	Unihan 18.0.0 kTraditionalVariant
 践	䟭	形近	Noto Sans CJK 渲染 IoU
 足	㹱	加偏旁	chise/ids @705448fa
@@ -2151,7 +2095,6 @@
 伸	抻	形近	Noto Sans CJK 渲染 IoU
 言	㢇	加偏旁	chise/ids @705448fa
 言	訁	异体	Unihan 18.0.0 kSemanticVariant
-朝	廟	加偏旁	chise/ids @705448fa
 朝	謿	加偏旁	chise/ids @705448fa
 迫	廹	异体	Unihan 18.0.0 kSemanticVariant
 迫	辿	形近	Noto Sans CJK 渲染 IoU
@@ -2164,7 +2107,6 @@
 永	㫤	加偏旁	chise/ids @705448fa
 永	昶	加偏旁	chise/ids @705448fa
 哎	㶼	谐音	Unihan 18.0.0 kMandarin
-哎	噯	谐音	Unihan 18.0.0 kMandarin
 叶	葉	异体	Unihan 18.0.0 kTraditionalVariant
 叶	旪	形近	Noto Sans CJK 渲染 IoU
 减	減	异体	Unihan 18.0.0 kTraditionalVariant
@@ -2201,7 +2143,6 @@
 素	䘘	加偏旁	chise/ids @705448fa
 谢	謝	异体	Unihan 18.0.0 kTraditionalVariant
 谢	塮	换偏旁	chise/ids @705448fa
-互	仾	加偏旁	chise/ids @705448fa
 互	亙	形近	Noto Sans CJK 渲染 IoU
 察	詧	异体	Unihan 18.0.0 kSemanticVariant
 察	䕓	加偏旁	chise/ids @705448fa
@@ -2248,11 +2189,9 @@
 王	玊	形近	Noto Sans CJK 渲染 IoU
 王	⺩	异体	Unicode confusables.txt
 肉	䯐	加偏旁	chise/ids @705448fa
-肉	肏	加偏旁	chise/ids @705448fa
 讨	㵱	换偏旁	chise/ids @705448fa
 讨	䜣	换偏旁	chise/ids @705448fa
 官	䗆	加偏旁	chise/ids @705448fa
-官	宮	形近	Noto Sans CJK 渲染 IoU
 摆	擺	异体	Unihan 18.0.0 kTraditionalVariant
 摆	襬	异体	Unihan 18.0.0 kTraditionalVariant
 杀	殺	异体	Unihan 18.0.0 kTraditionalVariant
@@ -2261,7 +2200,6 @@
 逐	㯌	加偏旁	chise/ids @705448fa
 筑	築	异体	Unihan 18.0.0 kTraditionalVariant
 筑	篫	加偏旁	chise/ids @705448fa
-仿	倣	异体	Unihan 18.0.0 kSemanticVariant
 仿	㧍	谐音	Unihan 18.0.0 kMandarin
 燃	撚	形近	Noto Sans CJK 渲染 IoU
 燃	㦓	换偏旁	chise/ids @705448fa
@@ -2312,7 +2250,6 @@
 哦	誐	异体	Unihan 18.0.0 kSemanticVariant
 哦	睋	形近	Noto Sans CJK 渲染 IoU
 浪	㫰	换偏旁	chise/ids @705448fa
-浪	洩	形近	Noto Sans CJK 渲染 IoU
 端	媏	谐音	Unihan 18.0.0 kMandarin
 端	腨	形近	Noto Sans CJK 渲染 IoU
 策	茦	形近	Noto Sans CJK 渲染 IoU
@@ -2371,7 +2308,6 @@
 练	纼	换偏旁	chise/ids @705448fa
 企	㖉	加偏旁	chise/ids @705448fa
 企	峜	加偏旁	chise/ids @705448fa
-抽	怞	形近	Noto Sans CJK 渲染 IoU
 抽	柚	形近	Noto Sans CJK 渲染 IoU
 鸡	雞	异体	Unihan 18.0.0 kTraditionalVariant
 鸡	鸠	形近	Noto Sans CJK 渲染 IoU
@@ -2379,7 +2315,6 @@
 银	钷	形近	Noto Sans CJK 渲染 IoU
 朵	㛊	加偏旁	chise/ids @705448fa
 朵	哚	加偏旁	chise/ids @705448fa
-露	霧	形近	Noto Sans CJK 渲染 IoU
 露	䨑	换偏旁	chise/ids @705448fa
 馆	館	异体	Unihan 18.0.0 kTraditionalVariant
 馆	䘾	换偏旁	chise/ids @705448fa
@@ -2451,7 +2386,6 @@
 轮	㓆	换偏旁	chise/ids @705448fa
 险	險	异体	Unihan 18.0.0 kTraditionalVariant
 险	䖎	换偏旁	chise/ids @705448fa
-巴	⺒	形近	Noto Sans CJK 渲染 IoU
 巴	㞎	加偏旁	chise/ids @705448fa
 硬	礌	形近	Noto Sans CJK 渲染 IoU
 硬	㹴	换偏旁	chise/ids @705448fa
@@ -2492,7 +2426,6 @@
 户	戶	异体	Unihan 18.0.0 kTraditionalVariant
 户	戸	异体	Unihan 18.0.0 kZVariant
 伍	鿉	形近	Noto Sans CJK 渲染 IoU
-伍	㑄	谐音	Unihan 18.0.0 kMandarin
 救	慦	加偏旁	chise/ids @705448fa
 救	㪍	换偏旁	chise/ids @705448fa
 狗	狥	形近	Noto Sans CJK 渲染 IoU
@@ -2589,7 +2522,6 @@
 升	㐼	加偏旁	chise/ids @705448fa
 圆	圓	异体	Unihan 18.0.0 kTraditionalVariant
 圆	囻	形近	Noto Sans CJK 渲染 IoU
-夏	廈	加偏旁	chise/ids @705448fa
 夏	嗄	加偏旁	chise/ids @705448fa
 夺	奪	异体	Unihan 18.0.0 kTraditionalVariant
 夺	㚝	换偏旁	chise/ids @705448fa
@@ -2612,7 +2544,6 @@
 免	㡈	加偏旁	chise/ids @705448fa
 免	㻊	加偏旁	chise/ids @705448fa
 弱	䚥	加偏旁	chise/ids @705448fa
-弱	嫋	加偏旁	chise/ids @705448fa
 征	佂	谐音	Unihan 18.0.0 kMandarin
 征	徵	异体	Unihan 18.0.0 kTraditionalVariant
 遭	蹧	异体	Unihan 18.0.0 kSemanticVariant
@@ -2643,7 +2574,6 @@
 威	崴	加偏旁	chise/ids @705448fa
 帽	㡌	谐音	Unihan 18.0.0 kMandarin
 帽	蝐	形近	Noto Sans CJK 渲染 IoU
-毒	⻘	形近	Noto Sans CJK 渲染 IoU
 毒	纛	加偏旁	chise/ids @705448fa
 牲	牪	形近	Noto Sans CJK 渲染 IoU
 牲	牰	形近	Noto Sans CJK 渲染 IoU
@@ -2694,7 +2624,6 @@
 份	伀	形近	Noto Sans CJK 渲染 IoU
 份	㱵	谐音	Unihan 18.0.0 kMandarin
 纺	紡	异体	Unihan 18.0.0 kTraditionalVariant
-纺	㤃	换偏旁	chise/ids @705448fa
 胸	胷	异体	Unihan 18.0.0 kSemanticVariant
 胸	朒	形近	Noto Sans CJK 渲染 IoU
 辆	輛	异体	Unihan 18.0.0 kTraditionalVariant
@@ -2744,7 +2673,6 @@
 棵	祼	形近	Noto Sans CJK 渲染 IoU
 棵	稞	形近	Noto Sans CJK 渲染 IoU
 湿	濕	异体	Unihan 18.0.0 kTraditionalVariant
-湿	溫	形近	Noto Sans CJK 渲染 IoU
 谓	謂	异体	Unihan 18.0.0 kTraditionalVariant
 谓	谞	形近	Noto Sans CJK 渲染 IoU
 麻	䗫	加偏旁	chise/ids @705448fa
@@ -2774,13 +2702,11 @@
 咬	齩	异体	Unihan 18.0.0 kSemanticVariant
 咬	晈	形近	Noto Sans CJK 渲染 IoU
 财	財	异体	Unihan 18.0.0 kTraditionalVariant
-财	㒲	谐音	Unihan 18.0.0 kMandarin
 避	㙄	谐音	Unihan 18.0.0 kMandarin
 避	㓖	谐音	Unihan 18.0.0 kMandarin
 累	纍	异体	Unihan 18.0.0 kTraditionalVariant
 累	傫	加偏旁	chise/ids @705448fa
 辩	辯	异体	Unihan 18.0.0 kTraditionalVariant
-辩	辦	换偏旁	chise/ids @705448fa
 曲	麯	异体	Unihan 18.0.0 kTraditionalVariant
 曲	㖆	加偏旁	chise/ids @705448fa
 磨	礳	加偏旁	chise/ids @705448fa
@@ -2788,7 +2714,6 @@
 逃	迯	异体	Unihan 18.0.0 kSemanticVariant
 逃	䛌	谐音	Unihan 18.0.0 kMandarin
 饿	餓	异体	Unihan 18.0.0 kTraditionalVariant
-饿	㧴	换偏旁	chise/ids @705448fa
 承	㴍	加偏旁	chise/ids @705448fa
 承	㞼	谐音	Unihan 18.0.0 kMandarin
 疑	㘈	加偏旁	chise/ids @705448fa
@@ -2821,7 +2746,6 @@
 暖	湲	形近	Noto Sans CJK 渲染 IoU
 吨	啍	异体	Unihan 18.0.0 kSemanticVariant
 吨	噸	异体	Unihan 18.0.0 kTraditionalVariant
-阻	唨	加偏旁	chise/ids @705448fa
 阻	陉	形近	Noto Sans CJK 渲染 IoU
 介	㖋	加偏旁	chise/ids @705448fa
 介	㝏	加偏旁	chise/ids @705448fa
@@ -2888,7 +2812,6 @@
 哼	㬀	形近	Noto Sans CJK 渲染 IoU
 哼	啈	谐音	Unihan 18.0.0 kMandarin
 巧	䛒	加偏旁	chise/ids @705448fa
-巧	㤍	加偏旁	chise/ids @705448fa
 拼	栟	形近	Noto Sans CJK 渲染 IoU
 拼	恲	形近	Noto Sans CJK 渲染 IoU
 滚	滾	异体	Unihan 18.0.0 kTraditionalVariant
@@ -2947,7 +2870,6 @@
 扑	䇚	谐音	Unihan 18.0.0 kMandarin
 析	㸫	形近	Noto Sans CJK 渲染 IoU
 析	柝	形近	Noto Sans CJK 渲染 IoU
-珠	硃	形近	Noto Sans CJK 渲染 IoU
 珠	䏭	形近	Noto Sans CJK 渲染 IoU
 愈	癒	加偏旁	chise/ids @705448fa
 愈	㚜	谐音	Unihan 18.0.0 kMandarin
@@ -2964,7 +2886,6 @@
 袖	䄂	换偏旁	chise/ids @705448fa
 袖	衶	形近	Noto Sans CJK 渲染 IoU
 幕	幙	异体	Unihan 18.0.0 kSemanticVariant
-幕	冪	加偏旁	chise/ids @705448fa
 庭	塺	形近	Noto Sans CJK 渲染 IoU
 庭	㨩	加偏旁	chise/ids @705448fa
 戴	瀻	加偏旁	chise/ids @705448fa
@@ -2972,9 +2893,7 @@
 援	愋	形近	Noto Sans CJK 渲染 IoU
 援	瑗	形近	Noto Sans CJK 渲染 IoU
 航	舧	形近	Noto Sans CJK 渲染 IoU
-航	骯	形近	Noto Sans CJK 渲染 IoU
 呆	獃	异体	Unihan 18.0.0 kSemanticVariant
-呆	㳭	加偏旁	chise/ids @705448fa
 挖	捖	形近	Noto Sans CJK 渲染 IoU
 挖	䯉	谐音	Unihan 18.0.0 kMandarin
 杆	桿	异体	Unihan 18.0.0 kTraditionalVariant
@@ -2986,7 +2905,6 @@
 瓜	㼊	加偏旁	chise/ids @705448fa
 瓜	㼉	加偏旁	chise/ids @705448fa
 凡	凢	异体	Unihan 18.0.0 kSemanticVariant
-凡	⼏	形近	Noto Sans CJK 渲染 IoU
 吓	嚇	异体	Unihan 18.0.0 kTraditionalVariant
 吓	吥	形近	Noto Sans CJK 渲染 IoU
 迎	㵬	谐音	Unihan 18.0.0 kMandarin
@@ -3000,7 +2918,6 @@
 冻	凍	异体	Unihan 18.0.0 kTraditionalVariant
 冻	㢥	谐音	Unihan 18.0.0 kMandarin
 扎	紮	异体	Unihan 18.0.0 kSemanticVariant
-扎	㗬	谐音	Unihan 18.0.0 kMandarin
 操	懆	形近	Noto Sans CJK 渲染 IoU
 操	僺	形近	Noto Sans CJK 渲染 IoU
 箱	䬕	谐音	Unihan 18.0.0 kMandarin
@@ -3022,7 +2939,6 @@
 序	㢁	形近	Noto Sans CJK 渲染 IoU
 序	垿	加偏旁	chise/ids @705448fa
 恨	拫	谐音	Unihan 18.0.0 kMandarin
-恨	悵	形近	Noto Sans CJK 渲染 IoU
 抢	搶	异体	Unihan 18.0.0 kTraditionalVariant
 抢	炝	形近	Noto Sans CJK 渲染 IoU
 横	橫	异体	Unihan 18.0.0 kTraditionalVariant
@@ -3056,7 +2972,6 @@
 摄	攝	异体	Unihan 18.0.0 kTraditionalVariant
 摄	㩄	形近	Noto Sans CJK 渲染 IoU
 摔	㩙	形近	Noto Sans CJK 渲染 IoU
-摔	擰	形近	Noto Sans CJK 渲染 IoU
 瓶	缾	异体	Unihan 18.0.0 kSemanticVariant
 瓶	甁	形近	Noto Sans CJK 渲染 IoU
 悲	㽡	谐音	Unihan 18.0.0 kMandarin
@@ -3108,7 +3023,6 @@
 狠	峱	形近	Noto Sans CJK 渲染 IoU
 狠	猑	形近	Noto Sans CJK 渲染 IoU
 薄	簙	形近	Noto Sans CJK 渲染 IoU
-薄	蔳	形近	Noto Sans CJK 渲染 IoU
 释	釋	异体	Unihan 18.0.0 kTraditionalVariant
 释	釈	换偏旁	chise/ids @705448fa
 驶	駛	异体	Unihan 18.0.0 kTraditionalVariant
@@ -3234,7 +3148,6 @@
 蜜	寗	形近	Noto Sans CJK 渲染 IoU
 蜜	櫁	加偏旁	chise/ids @705448fa
 啥	唅	形近	Noto Sans CJK 渲染 IoU
-啥	捨	形近	Noto Sans CJK 渲染 IoU
 恐	㠫	换偏旁	chise/ids @705448fa
 恐	倥	谐音	Unihan 18.0.0 kMandarin
 述	迏	形近	Noto Sans CJK 渲染 IoU
@@ -3258,7 +3171,6 @@
 蹲	繜	形近	Noto Sans CJK 渲染 IoU
 蹲	譐	形近	Noto Sans CJK 渲染 IoU
 迟	遲	异体	Unihan 18.0.0 kTraditionalVariant
-迟	迉	形近	Noto Sans CJK 渲染 IoU
 乘	乗	形近	Noto Sans CJK 渲染 IoU
 乘	塖	加偏旁	chise/ids @705448fa
 伴	坢	谐音	Unihan 18.0.0 kMandarin
@@ -3292,7 +3204,6 @@
 牺	犧	异体	Unihan 18.0.0 kTraditionalVariant
 牺	恓	形近	Noto Sans CJK 渲染 IoU
 粒	粇	形近	Noto Sans CJK 渲染 IoU
-粒	柆	形近	Noto Sans CJK 渲染 IoU
 舍	捨	异体	Unihan 18.0.0 kTraditionalVariant
 舍	㖖	形近	Noto Sans CJK 渲染 IoU
 允	㽙	加偏旁	chise/ids @705448fa
@@ -3368,7 +3279,6 @@
 贡	貢	异体	Unihan 18.0.0 kTraditionalVariant
 贡	唝	加偏旁	chise/ids @705448fa
 哟	喲	异体	Unihan 18.0.0 kTraditionalVariant
-哟	啲	形近	Noto Sans CJK 渲染 IoU
 宜	䣾	加偏旁	chise/ids @705448fa
 宜	椬	加偏旁	chise/ids @705448fa
 敬	敂	形近	Noto Sans CJK 渲染 IoU
@@ -3407,7 +3317,6 @@
 归	㰪	谐音	Unihan 18.0.0 kMandarin
 焊	釬	异体	Unihan 18.0.0 kSemanticVariant
 焊	垾	形近	Noto Sans CJK 渲染 IoU
-秀	禿	形近	Noto Sans CJK 渲染 IoU
 秀	䅎	加偏旁	chise/ids @705448fa
 唤	喚	异体	Unihan 18.0.0 kTraditionalVariant
 唤	㬇	谐音	Unihan 18.0.0 kMandarin
@@ -3426,9 +3335,7 @@
 库	庫	异体	Unihan 18.0.0 kTraditionalVariant
 库	䨾	形近	Noto Sans CJK 渲染 IoU
 渠	䝣	加偏旁	chise/ids @705448fa
-渠	榘	形近	Noto Sans CJK 渲染 IoU
 爹	奓	换偏旁	chise/ids @705448fa
-爹	⻩	形近	Noto Sans CJK 符号软IoU
 祝	拀	换偏旁	chise/ids @705448fa
 祝	柷	换偏旁	chise/ids @705448fa
 贯	貫	异体	Unihan 18.0.0 kTraditionalVariant
@@ -3475,7 +3382,6 @@
 凳	焭	换偏旁	chise/ids @705448fa
 卵	㤻	加偏旁	chise/ids @705448fa
 卵	㲉	加偏旁	chise/ids @705448fa
-炕	忼	形近	Noto Sans CJK 渲染 IoU
 炕	钪	谐音	Unihan 18.0.0 kMandarin
 箭	葥	形近	Noto Sans CJK 渲染 IoU
 箭	擶	加偏旁	chise/ids @705448fa
@@ -3578,11 +3484,9 @@
 尘	坕	形近	Noto Sans CJK 渲染 IoU
 砍	㺵	形近	Noto Sans CJK 渲染 IoU
 砍	砄	形近	Noto Sans CJK 渲染 IoU
-碑	磚	形近	Noto Sans CJK 渲染 IoU
 碑	硉	形近	Noto Sans CJK 渲染 IoU
 焦	㲬	加偏旁	chise/ids @705448fa
 焦	㺘	加偏旁	chise/ids @705448fa
-衡	衝	形近	Noto Sans CJK 渲染 IoU
 衡	蘅	加偏旁	chise/ids @705448fa
 齿	齒	异体	Unihan 18.0.0 kTraditionalVariant
 齿	龁	加偏旁	chise/ids @705448fa
@@ -3598,9 +3502,7 @@
 竞	㜔	加偏旁	chise/ids @705448fa
 凶	㕳	加偏旁	chise/ids @705448fa
 凶	兇	加偏旁	chise/ids @705448fa
-售	隻	形近	Noto Sans CJK 渲染 IoU
 售	隽	形近	Noto Sans CJK 渲染 IoU
-堵	㥩	形近	Noto Sans CJK 渲染 IoU
 堵	渚	形近	Noto Sans CJK 渲染 IoU
 康	㡽	形近	Noto Sans CJK 渲染 IoU
 康	廅	形近	Noto Sans CJK 渲染 IoU
@@ -3608,7 +3510,6 @@
 拱	垬	形近	Noto Sans CJK 渲染 IoU
 漆	㯃	异体	Unihan 18.0.0 kSemanticVariant
 漆	桼	异体	Unihan 18.0.0 kSemanticVariant
-疲	㽹	换偏旁	chise/ids @705448fa
 疲	㽻	形近	Noto Sans CJK 渲染 IoU
 盒	蒀	形近	Noto Sans CJK 渲染 IoU
 盒	㿯	换偏旁	chise/ids @705448fa
@@ -3639,7 +3540,6 @@
 喘	偳	形近	Noto Sans CJK 渲染 IoU
 喘	惴	形近	Noto Sans CJK 渲染 IoU
 嘿	䁫	形近	Noto Sans CJK 渲染 IoU
-嘿	黒	谐音	Unihan 18.0.0 kMandarin
 挣	掙	异体	Unihan 18.0.0 kTraditionalVariant
 挣	棦	形近	Noto Sans CJK 渲染 IoU
 棚	掤	形近	Noto Sans CJK 渲染 IoU
@@ -3659,7 +3559,6 @@
 舱	艙	异体	Unihan 18.0.0 kTraditionalVariant
 舱	䚀	形近	Noto Sans CJK 渲染 IoU
 闷	悶	异体	Unihan 18.0.0 kTraditionalVariant
-闷	⻔	形近	Noto Sans CJK 渲染 IoU
 饼	餅	异体	Unihan 18.0.0 kTraditionalVariant
 饼	誁	形近	Noto Sans CJK 渲染 IoU
 愉	堬	形近	Noto Sans CJK 渲染 IoU
@@ -3685,7 +3584,6 @@
 炭	㨏	加偏旁	chise/ids @705448fa
 炭	湠	加偏旁	chise/ids @705448fa
 版	肵	形近	Noto Sans CJK 渲染 IoU
-版	販	形近	Noto Sans CJK 渲染 IoU
 牌	貏	形近	Noto Sans CJK 渲染 IoU
 牌	簰	加偏旁	chise/ids @705448fa
 窑	窯	异体	Unihan 18.0.0 kTraditionalVariant
@@ -3788,7 +3686,6 @@
 柱	炷	形近	Noto Sans CJK 渲染 IoU
 株	枺	形近	Noto Sans CJK 渲染 IoU
 株	袾	形近	Noto Sans CJK 渲染 IoU
-核	㧡	换偏旁	chise/ids @705448fa
 核	垓	形近	Noto Sans CJK 渲染 IoU
 润	潤	异体	Unihan 18.0.0 kTraditionalVariant
 润	㠈	谐音	Unihan 18.0.0 kMandarin
@@ -3836,10 +3733,8 @@
 鸣	䄙	谐音	Unihan 18.0.0 kMandarin
 款	欵	异体	Unihan 18.0.0 kSemanticVariant
 款	歀	谐音	Unihan 18.0.0 kMandarin
-盯	釘	谐音	Unihan 18.0.0 kMandarin
 盯	虰	谐音	Unihan 18.0.0 kMandarin
 胳	肐	异体	Unihan 18.0.0 kSemanticVariant
-胳	絡	形近	Noto Sans CJK 渲染 IoU
 偶	偊	形近	Noto Sans CJK 渲染 IoU
 偶	㥥	形近	Noto Sans CJK 渲染 IoU
 寂	漃	加偏旁	chise/ids @705448fa
@@ -3847,7 +3742,6 @@
 屈	㭾	加偏旁	chise/ids @705448fa
 屈	㻕	加偏旁	chise/ids @705448fa
 恳	懇	异体	Unihan 18.0.0 kTraditionalVariant
-恳	墾	谐音	Unihan 18.0.0 kMandarin
 晃	㨪	加偏旁	chise/ids @705448fa
 晃	䁜	加偏旁	chise/ids @705448fa
 歪	㗏	加偏旁	chise/ids @705448fa
@@ -3860,7 +3754,6 @@
 稿	稾	异体	Unihan 18.0.0 kSemanticVariant
 综	綜	异体	Unihan 18.0.0 kTraditionalVariant
 综	琮	形近	Noto Sans CJK 渲染 IoU
-踩	綵	形近	Noto Sans CJK 渲染 IoU
 踩	䐆	形近	Noto Sans CJK 渲染 IoU
 鲸	鯨	异体	Unihan 18.0.0 kTraditionalVariant
 鲸	錝	形近	Noto Sans CJK 渲染 IoU
@@ -3940,7 +3833,6 @@
 键	㰄	谐音	Unihan 18.0.0 kMandarin
 厅	廳	异体	Unihan 18.0.0 kTraditionalVariant
 厅	厍	形近	Noto Sans CJK 渲染 IoU
-吊	屌	加偏旁	chise/ids @705448fa
 吊	銱	加偏旁	chise/ids @705448fa
 拒	挋	形近	Noto Sans CJK 渲染 IoU
 拒	怇	形近	Noto Sans CJK 渲染 IoU
@@ -3979,7 +3871,6 @@
 浇	澆	异体	Unihan 18.0.0 kTraditionalVariant
 浇	䌭	谐音	Unihan 18.0.0 kMandarin
 赏	賞	异体	Unihan 18.0.0 kTraditionalVariant
-赏	嘗	换偏旁	chise/ids @705448fa
 鸦	鴉	异体	Unihan 18.0.0 kTraditionalVariant
 鸦	鸮	形近	Noto Sans CJK 渲染 IoU
 伞	傘	异体	Unihan 18.0.0 kTraditionalVariant
@@ -4075,7 +3966,6 @@
 膜	縸	形近	Noto Sans CJK 渲染 IoU
 膜	貘	形近	Noto Sans CJK 渲染 IoU
 荒	㡛	加偏旁	chise/ids @705448fa
-荒	萊	形近	Noto Sans CJK 渲染 IoU
 亭	㷚	加偏旁	chise/ids @705448fa
 亭	䁎	加偏旁	chise/ids @705448fa
 填	瑱	形近	Noto Sans CJK 渲染 IoU
@@ -4166,7 +4056,6 @@
 盏	㞡	谐音	Unihan 18.0.0 kMandarin
 肖	㲖	加偏旁	chise/ids @705448fa
 肖	㲵	加偏旁	chise/ids @705448fa
-踢	賜	形近	Noto Sans CJK 渲染 IoU
 踢	踾	形近	Noto Sans CJK 渲染 IoU
 锦	錦	异体	Unihan 18.0.0 kTraditionalVariant
 锦	锽	形近	Noto Sans CJK 渲染 IoU
@@ -4184,7 +4073,6 @@
 紫	㗪	加偏旁	chise/ids @705448fa
 罩	䈇	异体	Unihan 18.0.0 kSemanticVariant
 罩	窧	换偏旁	chise/ids @705448fa
-萄	蔔	形近	Noto Sans CJK 渲染 IoU
 萄	䓒	形近	Noto Sans CJK 渲染 IoU
 葡	㒒	谐音	Unihan 18.0.0 kMandarin
 葡	㯷	谐音	Unihan 18.0.0 kMandarin
@@ -4218,7 +4106,6 @@
 溜	蹓	谐音	Unihan 18.0.0 kMandarin
 甩	䢦	谐音	Unihan 18.0.0 kMandarin
 甩	卛	谐音	Unihan 18.0.0 kMandarin
-眠	呡	形近	Noto Sans CJK 渲染 IoU
 眠	眂	形近	Noto Sans CJK 渲染 IoU
 粥	弻	换偏旁	chise/ids @705448fa
 粥	弼	换偏旁	chise/ids @705448fa
@@ -4229,7 +4116,6 @@
 览	覽	异体	Unihan 18.0.0 kTraditionalVariant
 览	榄	加偏旁	chise/ids @705448fa
 返	迡	形近	Noto Sans CJK 渲染 IoU
-返	釩	谐音	Unihan 18.0.0 kMandarin
 阀	閥	异体	Unihan 18.0.0 kTraditionalVariant
 阀	阋	形近	Noto Sans CJK 渲染 IoU
 鞭	鯾	形近	Noto Sans CJK 渲染 IoU
@@ -4288,9 +4174,7 @@
 卧	䭆	加偏旁	chise/ids @705448fa
 矮	躷	异体	Unihan 18.0.0 kSemanticVariant
 矮	蜲	形近	Noto Sans CJK 渲染 IoU
-筒	箇	形近	Noto Sans CJK 渲染 IoU
 筒	筃	形近	Noto Sans CJK 渲染 IoU
-膊	縛	形近	Noto Sans CJK 渲染 IoU
 膊	糐	形近	Noto Sans CJK 渲染 IoU
 揉	搮	形近	Noto Sans CJK 渲染 IoU
 揉	猱	形近	Noto Sans CJK 渲染 IoU
@@ -4395,7 +4279,6 @@
 鸭	鴨	异体	Unihan 18.0.0 kTraditionalVariant
 鸭	鹀	形近	Noto Sans CJK 渲染 IoU
 予	忬	加偏旁	chise/ids @705448fa
-予	⽭	形近	Noto Sans CJK 渲染 IoU
 兼	㡘	加偏旁	chise/ids @705448fa
 兼	㺌	加偏旁	chise/ids @705448fa
 兽	獸	异体	Unihan 18.0.0 kTraditionalVariant
@@ -4412,7 +4295,6 @@
 慧	㬩	加偏旁	chise/ids @705448fa
 梯	稊	形近	Noto Sans CJK 渲染 IoU
 梯	祶	形近	Noto Sans CJK 渲染 IoU
-殿	澱	加偏旁	chise/ids @705448fa
 殿	㩔	加偏旁	chise/ids @705448fa
 氏	䉻	加偏旁	chise/ids @705448fa
 氏	氐	形近	Noto Sans CJK 渲染 IoU
@@ -4453,7 +4335,6 @@
 蝇	蠅	异体	Unihan 18.0.0 kTraditionalVariant
 蝇	蜨	形近	Noto Sans CJK 渲染 IoU
 豫	櫲	加偏旁	chise/ids @705448fa
-豫	䂊	换偏旁	chise/ids @705448fa
 蹬	鐙	形近	Noto Sans CJK 渲染 IoU
 蹬	镫	形近	Noto Sans CJK 渲染 IoU
 轴	軸	异体	Unihan 18.0.0 kTraditionalVariant
@@ -4519,7 +4400,6 @@
 灿	燦	异体	Unihan 18.0.0 kTraditionalVariant
 灿	炪	形近	Noto Sans CJK 渲染 IoU
 瓣	㦚	形近	Noto Sans CJK 渲染 IoU
-瓣	辮	换偏旁	chise/ids @705448fa
 症	癥	异体	Unihan 18.0.0 kTraditionalVariant
 症	疘	形近	Noto Sans CJK 渲染 IoU
 胶	膠	异体	Unihan 18.0.0 kTraditionalVariant
@@ -4528,7 +4408,6 @@
 豁	㪡	换偏旁	chise/ids @705448fa
 闺	閨	异体	Unihan 18.0.0 kTraditionalVariant
 闺	闱	形近	Noto Sans CJK 渲染 IoU
-隙	際	形近	Noto Sans CJK 渲染 IoU
 隙	陦	形近	Noto Sans CJK 渲染 IoU
 饥	饑	异体	Unihan 18.0.0 kTraditionalVariant
 饥	飢	异体	Unihan 18.0.0 kTraditionalVariant
@@ -4579,13 +4458,11 @@
 押	柙	形近	Noto Sans CJK 渲染 IoU
 斥	䞣	加偏旁	chise/ids @705448fa
 斥	㿭	加偏旁	chise/ids @705448fa
-框	誆	换偏旁	chise/ids @705448fa
 框	恇	换偏旁	chise/ids @705448fa
 框	哐	换偏旁	chise/ids @705448fa
 爽	奭	形近	Noto Sans CJK 渲染 IoU
 爽	㼽	加偏旁	chise/ids @705448fa
 甭	甮	换偏旁	chise/ids @705448fa
-甭	甪	换偏旁	chise/ids @705448fa
 畜	㗜	加偏旁	chise/ids @705448fa
 畜	㜅	加偏旁	chise/ids @705448fa
 癌	癎	形近	Noto Sans CJK 渲染 IoU
@@ -4602,7 +4479,6 @@
 蝴	䠒	形近	Noto Sans CJK 渲染 IoU
 蝶	緤	形近	Noto Sans CJK 渲染 IoU
 蝶	蟝	形近	Noto Sans CJK 渲染 IoU
-袍	铇	形近	Noto Sans CJK 渲染 IoU
 袍	袘	形近	Noto Sans CJK 渲染 IoU
 豪	㠙	加偏旁	chise/ids @705448fa
 豪	稁	形近	Noto Sans CJK 渲染 IoU
@@ -4639,7 +4515,6 @@
 焰	燄	异体	Unihan 18.0.0 kSemanticVariant
 焰	惂	形近	Noto Sans CJK 渲染 IoU
 瞅	矁	异体	Unihan 18.0.0 kSemanticVariant
-瞅	矇	形近	Noto Sans CJK 渲染 IoU
 缚	縛	异体	Unihan 18.0.0 kTraditionalVariant
 缚	镈	形近	Noto Sans CJK 渲染 IoU
 蛛	鼄	异体	Unihan 18.0.0 kSemanticVariant
@@ -4653,7 +4528,6 @@
 埃	㶼	谐音	Unihan 18.0.0 kMandarin
 埃	㸻	形近	Noto Sans CJK 渲染 IoU
 慨	摡	形近	Noto Sans CJK 渲染 IoU
-慨	凱	谐音	Unihan 18.0.0 kMandarin
 挫	㟇	换偏旁	chise/ids @705448fa
 挫	挃	形近	Noto Sans CJK 渲染 IoU
 淘	淗	形近	Noto Sans CJK 渲染 IoU
@@ -4676,7 +4550,6 @@
 雀	熦	加偏旁	chise/ids @705448fa
 驻	駐	异体	Unihan 18.0.0 kTraditionalVariant
 驻	㑏	谐音	Unihan 18.0.0 kMandarin
-侮	㑄	异体	Unihan 18.0.0 kSemanticVariant
 侮	挴	形近	Noto Sans CJK 渲染 IoU
 吁	籲	异体	Unihan 18.0.0 kTraditionalVariant
 吁	旴	形近	Noto Sans CJK 渲染 IoU
@@ -4686,7 +4559,6 @@
 塌	傝	形近	Noto Sans CJK 渲染 IoU
 循	偱	形近	Noto Sans CJK 渲染 IoU
 循	揗	形近	Noto Sans CJK 渲染 IoU
-怖	佈	形近	Noto Sans CJK 渲染 IoU
 怖	抪	形近	Noto Sans CJK 渲染 IoU
 扰	擾	异体	Unihan 18.0.0 kTraditionalVariant
 扰	抌	形近	Noto Sans CJK 渲染 IoU
@@ -4790,14 +4662,12 @@
 佩	偑	形近	Noto Sans CJK 渲染 IoU
 佩	珮	形近	Noto Sans CJK 渲染 IoU
 华	華	异体	Unihan 18.0.0 kTraditionalVariant
-华	⽺	形近	Noto Sans CJK 渲染 IoU
 堪	㻣	形近	Noto Sans CJK 渲染 IoU
 堪	椹	形近	Noto Sans CJK 渲染 IoU
 昼	晝	异体	Unihan 18.0.0 kTraditionalVariant
 柄	棅	异体	Unihan 18.0.0 kSemanticVariant
 柄	抦	谐音	Unihan 18.0.0 kMandarin
 橡	嶑	谐音	Unihan 18.0.0 kMandarin
-橡	䂊	形近	Noto Sans CJK 渲染 IoU
 毯	毜	形近	Noto Sans CJK 渲染 IoU
 毯	㲭	谐音	Unihan 18.0.0 kMandarin
 潭	燂	形近	Noto Sans CJK 渲染 IoU
@@ -4809,8 +4679,6 @@
 耍	䎡	形近	Noto Sans CJK 渲染 IoU
 耍	婯	形近	Noto Sans CJK 渲染 IoU
 聊	㗦	加偏旁	chise/ids @705448fa
-聊	鉚	形近	Noto Sans CJK 渲染 IoU
-膛	膣	形近	Noto Sans CJK 渲染 IoU
 膛	镗	形近	Noto Sans CJK 渲染 IoU
 茂	荗	形近	Noto Sans CJK 渲染 IoU
 茂	蒧	加偏旁	chise/ids @705448fa
@@ -4819,7 +4687,6 @@
 铲	锍	形近	Noto Sans CJK 渲染 IoU
 倦	惓	形近	Noto Sans CJK 渲染 IoU
 倦	淃	形近	Noto Sans CJK 渲染 IoU
-卡	⼗	形近	Noto Sans CJK 渲染 IoU
 卡	佧	加偏旁	chise/ids @705448fa
 卸	啣	加偏旁	chise/ids @705448fa
 卸	䣃	形近	Noto Sans CJK 渲染 IoU
@@ -4837,7 +4704,6 @@
 壕	濠	形近	Noto Sans CJK 渲染 IoU
 巢	㺐	加偏旁	chise/ids @705448fa
 巢	罺	加偏旁	chise/ids @705448fa
-氛	氣	形近	Noto Sans CJK 渲染 IoU
 氛	氡	形近	Noto Sans CJK 渲染 IoU
 沥	瀝	异体	Unihan 18.0.0 kTraditionalVariant
 沥	坜	换偏旁	chise/ids @705448fa
@@ -4921,7 +4787,6 @@
 煌	焞	形近	Noto Sans CJK 渲染 IoU
 猩	猂	形近	Noto Sans CJK 渲染 IoU
 猩	瑆	谐音	Unihan 18.0.0 kMandarin
-盔	窺	谐音	Unihan 18.0.0 kMandarin
 盔	盙	形近	Noto Sans CJK 渲染 IoU
 窟	䆣	形近	Noto Sans CJK 渲染 IoU
 窟	㵠	加偏旁	chise/ids @705448fa
@@ -4998,7 +4863,6 @@
 锡	蜴	形近	Noto Sans CJK 渲染 IoU
 阐	闡	异体	Unihan 18.0.0 kTraditionalVariant
 雇	僱	异体	Unihan 18.0.0 kSemanticVariant
-雇	顧	加偏旁	chise/ids @705448fa
 乳	㳶	加偏旁	chise/ids @705448fa
 乳	郛	形近	Noto Sans CJK 渲染 IoU
 伺	泀	形近	Noto Sans CJK 渲染 IoU
@@ -5124,7 +4988,6 @@
 艇	䱓	形近	Noto Sans CJK 渲染 IoU
 艇	䯕	形近	Noto Sans CJK 渲染 IoU
 躬	躳	异体	Unihan 18.0.0 kSemanticVariant
-躬	窮	加偏旁	chise/ids @705448fa
 辱	嗕	加偏旁	chise/ids @705448fa
 辱	媷	加偏旁	chise/ids @705448fa
 酬	醻	异体	Unihan 18.0.0 kSemanticVariant
@@ -5324,7 +5187,6 @@
 绵	婂	换偏旁	chise/ids @705448fa
 缕	縷	异体	Unihan 18.0.0 kTraditionalVariant
 缕	嵝	形近	Noto Sans CJK 渲染 IoU
-菩	箁	换偏旁	chise/ids @705448fa
 菩	䓀	形近	Noto Sans CJK 渲染 IoU
 菩	䯽	换偏旁	chise/ids @705448fa
 萤	螢	异体	Unihan 18.0.0 kTraditionalVariant
@@ -5341,7 +5203,6 @@
 咋	阼	形近	Noto Sans CJK 渲染 IoU
 啃	掯	换偏旁	chise/ids @705448fa
 啃	錹	换偏旁	chise/ids @705448fa
-啃	肎	谐音	Unihan 18.0.0 kMandarin
 屉	屜	异体	Unihan 18.0.0 kTraditionalVariant
 屉	疶	换偏旁	chise/ids @705448fa
 嵌	篏	形近	Noto Sans CJK 渲染 IoU
@@ -5352,7 +5213,6 @@
 徘	悱	形近	Noto Sans CJK 渲染 IoU
 徘	俳	谐音	Unihan 18.0.0 kMandarin
 捍	扞	异体	Unihan 18.0.0 kSemanticVariant
-捍	桿	形近	Noto Sans CJK 渲染 IoU
 撼	䎯	谐音	Unihan 18.0.0 kMandarin
 撼	澸	形近	Noto Sans CJK 渲染 IoU
 杉	涁	加偏旁	chise/ids @705448fa
@@ -5394,15 +5254,11 @@
 镶	鑲	异体	Unihan 18.0.0 kTraditionalVariant
 镶	躟	形近	Noto Sans CJK 渲染 IoU
 丁	㐉	加偏旁	chise/ids @705448fa
-丁	ㄒ	形近	Noto Sans CJK 渲染 IoU
 凄	淒	异体	Unihan 18.0.0 kSemanticVariant
 凄	捿	形近	Noto Sans CJK 渲染 IoU
 凤	鳳	异体	Unihan 18.0.0 kTraditionalVariant
-凤	㶡	换偏旁	chise/ids @705448fa
-凰	鳳	形近	Noto Sans CJK 渲染 IoU
 凰	鳯	形近	Noto Sans CJK 渲染 IoU
 叼	汈	换偏旁	chise/ids @705448fa
-叼	⽹	形近	Noto Sans CJK 渲染 IoU
 姆	䍭	形近	Noto Sans CJK 渲染 IoU
 姆	牳	谐音	Unihan 18.0.0 kMandarin
 尿	㳮	加偏旁	chise/ids @705448fa
@@ -5502,7 +5358,6 @@
 蚜	枒	形近	Noto Sans CJK 渲染 IoU
 蚜	㤉	换偏旁	chise/ids @705448fa
 褂	絓	谐音	Unihan 18.0.0 kMandarin
-褂	⾃	形近	Noto Sans CJK 渲染 IoU
 诡	詭	异体	Unihan 18.0.0 kTraditionalVariant
 诡	恑	形近	Noto Sans CJK 渲染 IoU
 豹	豿	形近	Noto Sans CJK 渲染 IoU
@@ -5563,7 +5418,6 @@
 泵	揼	加偏旁	chise/ids @705448fa
 涕	俤	形近	Noto Sans CJK 渲染 IoU
 涕	悌	形近	Noto Sans CJK 渲染 IoU
-疆	畺	异体	Unihan 18.0.0 kSemanticVariant
 疆	礓	形近	Noto Sans CJK 渲染 IoU
 硅	絓	形近	Noto Sans CJK 渲染 IoU
 硅	䂜	换偏旁	chise/ids @705448fa
@@ -5613,7 +5467,6 @@
 吉	㓤	加偏旁	chise/ids @705448fa
 吉	㸵	加偏旁	chise/ids @705448fa
 呻	眒	形近	Noto Sans CJK 渲染 IoU
-呻	㑗	谐音	Unihan 18.0.0 kMandarin
 坠	墜	异体	Unihan 18.0.0 kTraditionalVariant
 姜	葁	加偏旁	chise/ids @705448fa
 姜	薑	异体	Unihan 18.0.0 kTraditionalVariant
@@ -5685,7 +5538,6 @@
 锌	鋅	异体	Unihan 18.0.0 kTraditionalVariant
 锌	垶	换偏旁	chise/ids @705448fa
 锭	錠	异体	Unihan 18.0.0 kTraditionalVariant
-锭	綻	形近	Noto Sans CJK 渲染 IoU
 颈	頸	异体	Unihan 18.0.0 kTraditionalVariant
 颈	頚	形近	Noto Sans CJK 渲染 IoU
 鸥	鷗	异体	Unihan 18.0.0 kTraditionalVariant
@@ -5724,7 +5576,6 @@
 揣	惴	形近	Noto Sans CJK 渲染 IoU
 揩	煯	形近	Noto Sans CJK 渲染 IoU
 揩	湝	形近	Noto Sans CJK 渲染 IoU
-撂	擼	形近	Noto Sans CJK 渲染 IoU
 撂	㨼	异体	Unihan 18.0.0 kSemanticVariant
 晾	䁁	谐音	Unihan 18.0.0 kMandarin
 晾	猄	形近	Noto Sans CJK 渲染 IoU
@@ -5805,7 +5656,6 @@
 桔	恄	形近	Noto Sans CJK 渲染 IoU
 椭	橢	异体	Unihan 18.0.0 kTraditionalVariant
 椭	楕	谐音	Unihan 18.0.0 kMandarin
-沏	䀙	形近	Noto Sans CJK 渲染 IoU
 沏	䟙	换偏旁	chise/ids @705448fa
 沏	剏	形近	Noto Sans CJK 渲染 IoU
 浩	晧	形近	Noto Sans CJK 渲染 IoU
@@ -5833,7 +5683,6 @@
 芝	㝎	形近	Noto Sans CJK 渲染 IoU
 菊	荀	形近	Noto Sans CJK 渲染 IoU
 蓄	蔧	形近	Noto Sans CJK 渲染 IoU
-蛾	㧴	换偏旁	chise/ids @705448fa
 蛾	珴	形近	Noto Sans CJK 渲染 IoU
 蜗	蝸	异体	Unihan 18.0.0 kTraditionalVariant
 蜗	㶽	形近	Noto Sans CJK 渲染 IoU
@@ -5858,7 +5707,6 @@
 吭	阬	形近	Noto Sans CJK 渲染 IoU
 吭	妔	换偏旁	chise/ids @705448fa
 吻	昒	形近	Noto Sans CJK 渲染 IoU
-吻	呡	异体	Unihan 18.0.0 kSemanticVariant
 咸	鹹	异体	Unihan 18.0.0 kTraditionalVariant
 咸	㛾	加偏旁	chise/ids @705448fa
 嘘	噓	异体	Unihan 18.0.0 kTraditionalVariant
@@ -5947,12 +5795,12 @@
 箩	籮	异体	Unihan 18.0.0 kTraditionalVariant
 缎	緞	异体	Unihan 18.0.0 kTraditionalVariant
 缎	瑖	形近	Noto Sans CJK 渲染 IoU
-翔	詳	异体	Unihan 18.0.0 kSemanticVariant
+翔	祤	形近	Noto Sans CJK 渲染 IoU
+翔	絴	谐音	Unihan 18.0.0 kMandarin
 舆	輿	异体	Unihan 18.0.0 kTraditionalVariant
 茁	笜	形近	Noto Sans CJK 渲染 IoU
 茁	窋	形近	Noto Sans CJK 渲染 IoU
 葬	塟	异体	Unihan 18.0.0 kSemanticVariant
-葬	髒	加偏旁	chise/ids @705448fa
 葬	弉	谐音	Unihan 18.0.0 kMandarin
 葱	䓤	形近	Noto Sans CJK 渲染 IoU
 葱	憽	加偏旁	chise/ids @705448fa
@@ -5989,8 +5837,6 @@
 亥	㱾	加偏旁	chise/ids @705448fa
 亥	㤥	加偏旁	chise/ids @705448fa
 亨	㧸	加偏旁	chise/ids @705448fa
-亨	亯	换偏旁	chise/ids @705448fa
-京	亰	谐音	Unihan 18.0.0 kMandarin
 京	倞	加偏旁	chise/ids @705448fa
 仁	芢	加偏旁	chise/ids @705448fa
 仁	伫	形近	Noto Sans CJK 渲染 IoU
@@ -6085,7 +5931,6 @@
 冠	蒄	加偏旁	chise/ids @705448fa
 冯	馮	异体	Unihan 18.0.0 kTraditionalVariant
 凋	㓊	换偏旁	chise/ids @705448fa
-凋	琱	换偏旁	chise/ids @705448fa
 凌	淩	形近	Noto Sans CJK 渲染 IoU
 凌	蓤	加偏旁	chise/ids @705448fa
 凛	凜	异体	Unihan 18.0.0 kTraditionalVariant
@@ -6135,7 +5980,6 @@
 卉	䯵	加偏旁	chise/ids @705448fa
 卉	芔	异体	Unihan 18.0.0 kSemanticVariant
 卒	㰵	加偏旁	chise/ids @705448fa
-卒	⾟	形近	Noto Sans CJK 渲染 IoU
 卓	㪕	加偏旁	chise/ids @705448fa
 卓	㹿	加偏旁	chise/ids @705448fa
 卞	抃	加偏旁	chise/ids @705448fa
@@ -6154,8 +5998,7 @@
 叁	叄	异体	Unihan 18.0.0 kTraditionalVariant
 叁	弎	谐音	Unihan 18.0.0 kMandarin
 叉	㣾	加偏旁	chise/ids @705448fa
-叉	⼜	形近	Noto Sans CJK 渲染 IoU
-吏	㤦	加偏旁	chise/ids @705448fa
+吏	怘	形近	Noto Sans CJK 渲染 IoU
 吕	絽	加偏旁	chise/ids @705448fa
 吕	呂	异体	Unihan 18.0.0 kTraditionalVariant
 吝	麐	加偏旁	chise/ids @705448fa
@@ -6224,7 +6067,6 @@
 嚣	囂	异体	Unihan 18.0.0 kTraditionalVariant
 囊	儾	加偏旁	chise/ids @705448fa
 囊	嚢	谐音	Unihan 18.0.0 kMandarin
-囚	龱	形近	Noto Sans CJK 渲染 IoU
 囚	苬	加偏旁	chise/ids @705448fa
 囤	㘡	换偏旁	chise/ids @705448fa
 囤	庉	谐音	Unihan 18.0.0 kMandarin
@@ -6246,7 +6088,6 @@
 垛	挆	形近	Noto Sans CJK 渲染 IoU
 垢	㤧	形近	Noto Sans CJK 渲染 IoU
 垢	洉	形近	Noto Sans CJK 渲染 IoU
-垣	垻	形近	Noto Sans CJK 渲染 IoU
 垣	洹	形近	Noto Sans CJK 渲染 IoU
 埂	㹴	形近	Noto Sans CJK 渲染 IoU
 埂	峺	形近	Noto Sans CJK 渲染 IoU
@@ -6298,7 +6139,6 @@
 娄	溇	加偏旁	chise/ids @705448fa
 娄	婁	异体	Unihan 18.0.0 kTraditionalVariant
 娜	梛	形近	Noto Sans CJK 渲染 IoU
-娟	絹	形近	Noto Sans CJK 渲染 IoU
 娟	姢	形近	Noto Sans CJK 渲染 IoU
 娠	婮	形近	Noto Sans CJK 渲染 IoU
 娠	桭	形近	Noto Sans CJK 渲染 IoU
@@ -6326,7 +6166,6 @@
 孜	攼	形近	Noto Sans CJK 渲染 IoU
 孝	侾	加偏旁	chise/ids @705448fa
 孝	涍	加偏旁	chise/ids @705448fa
-孟	錳	加偏旁	chise/ids @705448fa
 孟	掹	加偏旁	chise/ids @705448fa
 孪	孿	异体	Unihan 18.0.0 kTraditionalVariant
 孪	㝈	谐音	Unihan 18.0.0 kMandarin
@@ -6382,7 +6221,6 @@
 川	巛	异体	Unihan 18.0.0 kSemanticVariant
 巫	莁	加偏旁	chise/ids @705448fa
 巫	筮	加偏旁	chise/ids @705448fa
-巳	⼰	形近	Noto Sans CJK 渲染 IoU
 巳	䇃	加偏旁	chise/ids @705448fa
 帖	㥈	加偏旁	chise/ids @705448fa
 帖	萜	加偏旁	chise/ids @705448fa
@@ -6402,11 +6240,9 @@
 庇	庛	形近	Noto Sans CJK 渲染 IoU
 庐	廬	异体	Unihan 18.0.0 kTraditionalVariant
 庐	㿖	谐音	Unihan 18.0.0 kMandarin
-庚	㗮	加偏旁	chise/ids @705448fa
 庚	庾	形近	Noto Sans CJK 渲染 IoU
 庶	㫂	加偏旁	chise/ids @705448fa
 庶	庻	形近	Noto Sans CJK 渲染 IoU
-廊	廍	形近	Noto Sans CJK 渲染 IoU
 廊	㾿	换偏旁	chise/ids @705448fa
 廖	䢧	谐音	Unihan 18.0.0 kMandarin
 廖	瘳	形近	Noto Sans CJK 渲染 IoU
@@ -6450,7 +6286,6 @@
 恤	卹	异体	Unihan 18.0.0 kSemanticVariant
 恤	烅	形近	Noto Sans CJK 渲染 IoU
 恩	煾	加偏旁	chise/ids @705448fa
-恩	⾵	形近	Noto Sans CJK 符号软IoU
 恫	㣚	换偏旁	chise/ids @705448fa
 恫	垌	形近	Noto Sans CJK 渲染 IoU
 恬	湉	加偏旁	chise/ids @705448fa
@@ -6524,7 +6359,6 @@
 拯	洆	换偏旁	chise/ids @705448fa
 拷	侤	形近	Noto Sans CJK 渲染 IoU
 拷	㛈	形近	Noto Sans CJK 渲染 IoU
-拽	洩	形近	Noto Sans CJK 渲染 IoU
 拽	跩	换偏旁	chise/ids @705448fa
 挚	摯	异体	Unihan 18.0.0 kTraditionalVariant
 挚	贽	换偏旁	chise/ids @705448fa
@@ -6536,7 +6370,6 @@
 挞	垯	形近	Noto Sans CJK 渲染 IoU
 挠	撓	异体	Unihan 18.0.0 kTraditionalVariant
 挠	桡	形近	Noto Sans CJK 渲染 IoU
-挪	㑚	换偏旁	chise/ids @705448fa
 挪	梛	形近	Noto Sans CJK 渲染 IoU
 捅	悀	形近	Noto Sans CJK 渲染 IoU
 捅	埇	形近	Noto Sans CJK 渲染 IoU
@@ -6606,7 +6439,6 @@
 斟	卙	形近	Noto Sans CJK 渲染 IoU
 斟	戡	形近	Noto Sans CJK 渲染 IoU
 斡	濣	加偏旁	chise/ids @705448fa
-斡	榦	换偏旁	chise/ids @705448fa
 斩	斬	异体	Unihan 18.0.0 kTraditionalVariant
 斩	椠	加偏旁	chise/ids @705448fa
 旨	恉	加偏旁	chise/ids @705448fa
@@ -6665,7 +6497,6 @@
 柠	檸	异体	Unihan 18.0.0 kTraditionalVariant
 柠	䘢	形近	Noto Sans CJK 渲染 IoU
 柬	媡	加偏旁	chise/ids @705448fa
-柬	東	形近	Noto Sans CJK 渲染 IoU
 柯	袔	形近	Noto Sans CJK 渲染 IoU
 柯	妸	形近	Noto Sans CJK 渲染 IoU
 柿	杮	形近	Noto Sans CJK 渲染 IoU
@@ -6707,7 +6538,6 @@
 椰	鄊	形近	Noto Sans CJK 渲染 IoU
 椽	禒	形近	Noto Sans CJK 渲染 IoU
 椽	掾	形近	Noto Sans CJK 渲染 IoU
-椿	樁	形近	Noto Sans CJK 渲染 IoU
 椿	堾	形近	Noto Sans CJK 渲染 IoU
 楔	稧	形近	Noto Sans CJK 渲染 IoU
 楔	揳	形近	Noto Sans CJK 渲染 IoU
@@ -6723,7 +6553,6 @@
 榨	醡	异体	Unihan 18.0.0 kSemanticVariant
 榷	㹊	形近	Noto Sans CJK 渲染 IoU
 榷	搉	形近	Noto Sans CJK 渲染 IoU
-樊	礬	加偏旁	chise/ids @705448fa
 樊	棥	异体	Unihan 18.0.0 kSemanticVariant
 樱	櫻	异体	Unihan 18.0.0 kTraditionalVariant
 樱	撄	形近	Noto Sans CJK 渲染 IoU
@@ -6738,7 +6567,6 @@
 檄	撽	形近	Noto Sans CJK 渲染 IoU
 檄	憿	形近	Noto Sans CJK 渲染 IoU
 檄	徼	形近	Noto Sans CJK 渲染 IoU
-檬	懞	形近	Noto Sans CJK 渲染 IoU
 檬	獴	形近	Noto Sans CJK 渲染 IoU
 歧	跂	形近	Noto Sans CJK 渲染 IoU
 歧	蚑	形近	Noto Sans CJK 渲染 IoU
@@ -6754,7 +6582,6 @@
 殴	殹	形近	Noto Sans CJK 渲染 IoU
 殷	慇	加偏旁	chise/ids @705448fa
 殷	溵	加偏旁	chise/ids @705448fa
-毋	毎	加偏旁	chise/ids @705448fa
 毋	毐	加偏旁	chise/ids @705448fa
 毖	毞	换偏旁	chise/ids @705448fa
 毖	粊	换偏旁	chise/ids @705448fa
@@ -6766,7 +6593,6 @@
 氟	氥	形近	Noto Sans CJK 渲染 IoU
 氦	妎	谐音	Unihan 18.0.0 kMandarin
 氦	氩	形近	Noto Sans CJK 渲染 IoU
-氯	綠	异体	Unihan 18.0.0 kSemanticVariant
 氯	氭	形近	Noto Sans CJK 渲染 IoU
 氰	暒	谐音	Unihan 18.0.0 kMandarin
 氰	樈	谐音	Unihan 18.0.0 kMandarin
@@ -6797,7 +6623,6 @@
 沪	滬	异体	Unihan 18.0.0 kTraditionalVariant
 沪	冱	异体	Unihan 18.0.0 kSemanticVariant
 沮	珇	形近	Noto Sans CJK 渲染 IoU
-沮	伹	形近	Noto Sans CJK 渲染 IoU
 沼	菬	加偏旁	chise/ids @705448fa
 沼	诏	形近	Noto Sans CJK 渲染 IoU
 沽	诂	形近	Noto Sans CJK 渲染 IoU
@@ -7009,7 +6834,6 @@
 瑞	煓	形近	Noto Sans CJK 渲染 IoU
 瑟	濏	加偏旁	chise/ids @705448fa
 瑟	璱	加偏旁	chise/ids @705448fa
-瑰	塊	形近	Noto Sans CJK 渲染 IoU
 瑰	㟴	换偏旁	chise/ids @705448fa
 瑶	瑤	异体	Unihan 18.0.0 kTraditionalVariant
 瑶	猺	形近	Noto Sans CJK 渲染 IoU
@@ -7083,11 +6907,9 @@
 皑	㼟	换偏旁	chise/ids @705448fa
 皑	皓	形近	Noto Sans CJK 渲染 IoU
 皖	晥	形近	Noto Sans CJK 渲染 IoU
-皖	睆	形近	Noto Sans CJK 渲染 IoU
 皿	㳑	加偏旁	chise/ids @705448fa
 皿	㭗	加偏旁	chise/ids @705448fa
 盂	䣿	加偏旁	chise/ids @705448fa
-盂	盃	形近	Noto Sans CJK 渲染 IoU
 盅	衁	形近	Noto Sans CJK 渲染 IoU
 盅	盚	形近	Noto Sans CJK 渲染 IoU
 盈	溋	加偏旁	chise/ids @705448fa
@@ -7098,7 +6920,6 @@
 眩	呟	形近	Noto Sans CJK 渲染 IoU
 眷	慻	加偏旁	chise/ids @705448fa
 眷	弮	形近	Noto Sans CJK 渲染 IoU
-睦	陸	形近	Noto Sans CJK 渲染 IoU
 睦	踛	形近	Noto Sans CJK 渲染 IoU
 睬	婇	谐音	Unihan 18.0.0 kMandarin
 睬	啋	谐音	Unihan 18.0.0 kMandarin
@@ -7125,7 +6946,6 @@
 砚	硯	异体	Unihan 18.0.0 kTraditionalVariant
 砚	砪	形近	Noto Sans CJK 渲染 IoU
 砧	砶	形近	Noto Sans CJK 渲染 IoU
-砧	㚲	换偏旁	chise/ids @705448fa
 砷	䂜	换偏旁	chise/ids @705448fa
 砷	訷	形近	Noto Sans CJK 渲染 IoU
 硒	㛉	换偏旁	chise/ids @705448fa
@@ -7249,7 +7069,6 @@
 绥	綏	异体	Unihan 18.0.0 kTraditionalVariant
 绥	桵	换偏旁	chise/ids @705448fa
 绦	縧	异体	Unihan 18.0.0 kTraditionalVariant
-绦	條	形近	Noto Sans CJK 渲染 IoU
 绰	綽	异体	Unihan 18.0.0 kTraditionalVariant
 绰	踔	形近	Noto Sans CJK 渲染 IoU
 绽	綻	异体	Unihan 18.0.0 kTraditionalVariant
@@ -7267,7 +7086,6 @@
 缮	繕	异体	Unihan 18.0.0 kTraditionalVariant
 缮	橏	换偏旁	chise/ids @705448fa
 罕	浫	加偏旁	chise/ids @705448fa
-罕	䍐	换偏旁	chise/ids @705448fa
 罗	羅	异体	Unihan 18.0.0 kTraditionalVariant
 罗	㱔	换偏旁	chise/ids @705448fa
 羌	羗	异体	Unihan 18.0.0 kSemanticVariant
@@ -7284,7 +7102,6 @@
 翟	瞿	形近	Noto Sans CJK 渲染 IoU
 翠	䕜	加偏旁	chise/ids @705448fa
 翠	濢	加偏旁	chise/ids @705448fa
-翰	幹	换偏旁	chise/ids @705448fa
 翰	㲦	形近	Noto Sans CJK 渲染 IoU
 翱	翺	异体	Unihan 18.0.0 kSemanticVariant
 翱	翶	形近	Noto Sans CJK 渲染 IoU
@@ -7292,7 +7109,6 @@
 耘	䎦	换偏旁	chise/ids @705448fa
 耙	鈀	异体	Unihan 18.0.0 kSemanticVariant
 耙	粑	形近	Noto Sans CJK 渲染 IoU
-耪	鎊	形近	Noto Sans CJK 渲染 IoU
 耪	縍	形近	Noto Sans CJK 渲染 IoU
 耶	瑘	加偏旁	chise/ids @705448fa
 耶	耴	形近	Noto Sans CJK 渲染 IoU
@@ -7303,7 +7119,6 @@
 聋	聾	异体	Unihan 18.0.0 kTraditionalVariant
 聋	聱	形近	Noto Sans CJK 渲染 IoU
 聘	聛	形近	Noto Sans CJK 渲染 IoU
-聘	騁	形近	Noto Sans CJK 渲染 IoU
 肄	銉	形近	Noto Sans CJK 渲染 IoU
 肄	硉	换偏旁	chise/ids @705448fa
 肆	蕼	加偏旁	chise/ids @705448fa
@@ -7313,7 +7128,6 @@
 肋	荕	加偏旁	chise/ids @705448fa
 肋	肑	形近	Noto Sans CJK 渲染 IoU
 肘	肍	形近	Noto Sans CJK 渲染 IoU
-肘	討	形近	Noto Sans CJK 渲染 IoU
 肛	䏏	换偏旁	chise/ids @705448fa
 肛	冮	谐音	Unihan 18.0.0 kMandarin
 肮	骯	异体	Unihan 18.0.0 kTraditionalVariant
@@ -7483,9 +7297,7 @@
 藕	蕅	谐音	Unihan 18.0.0 kMandarin
 藕	腢	谐音	Unihan 18.0.0 kMandarin
 藩	籓	谐音	Unihan 18.0.0 kMandarin
-藩	瀋	形近	Noto Sans CJK 渲染 IoU
 藻	璪	谐音	Unihan 18.0.0 kMandarin
-虐	謔	加偏旁	chise/ids @705448fa
 虐	䖈	异体	Unihan 18.0.0 kSemanticVariant
 虞	澞	加偏旁	chise/ids @705448fa
 虞	噳	加偏旁	chise/ids @705448fa
@@ -7597,7 +7409,6 @@
 谱	潽	换偏旁	chise/ids @705448fa
 豢	㹖	加偏旁	chise/ids @705448fa
 豢	弮	形近	Noto Sans CJK 渲染 IoU
-貉	駱	形近	Noto Sans CJK 渲染 IoU
 貉	辂	形近	Noto Sans CJK 渲染 IoU
 贞	貞	异体	Unihan 18.0.0 kTraditionalVariant
 贞	浈	加偏旁	chise/ids @705448fa
@@ -7732,7 +7543,6 @@
 酉	㾞	加偏旁	chise/ids @705448fa
 酉	䣦	加偏旁	chise/ids @705448fa
 酋	䤋	加偏旁	chise/ids @705448fa
-酋	⾸	形近	Noto Sans CJK 渲染 IoU
 酌	䣱	形近	Noto Sans CJK 渲染 IoU
 酌	酟	形近	Noto Sans CJK 渲染 IoU
 酗	㐨	谐音	Unihan 18.0.0 kMandarin
@@ -7799,7 +7609,6 @@
 锑	銻	异体	Unihan 18.0.0 kTraditionalVariant
 锑	祶	形近	Noto Sans CJK 渲染 IoU
 锗	鍺	异体	Unihan 18.0.0 kTraditionalVariant
-锗	緒	形近	Noto Sans CJK 渲染 IoU
 锚	錨	异体	Unihan 18.0.0 kTraditionalVariant
 锚	緢	形近	Noto Sans CJK 渲染 IoU
 锥	錐	异体	Unihan 18.0.0 kTraditionalVariant
@@ -7835,7 +7644,6 @@
 阑	闌	异体	Unihan 18.0.0 kTraditionalVariant
 阑	闬	形近	Noto Sans CJK 渲染 IoU
 阜	顊	加偏旁	chise/ids @705448fa
-阜	⾰	形近	Noto Sans CJK 渲染 IoU
 阮	盶	形近	Noto Sans CJK 渲染 IoU
 阮	阢	形近	Noto Sans CJK 渲染 IoU
 陀	陁	异体	Unihan 18.0.0 kSemanticVariant
@@ -7844,8 +7652,8 @@
 陇	昽	形近	Noto Sans CJK 渲染 IoU
 陕	陝	异体	Unihan 18.0.0 kTraditionalVariant
 陕	陜	形近	Noto Sans CJK 渲染 IoU
-陛	陸	形近	Noto Sans CJK 渲染 IoU
-陛	陞	形近	Noto Sans CJK 渲染 IoU
+陛	䧖	形近	Noto Sans CJK 渲染 IoU
+陛	狴	形近	Noto Sans CJK 渲染 IoU
 陨	隕	异体	Unihan 18.0.0 kTraditionalVariant
 陨	䧋	形近	Noto Sans CJK 渲染 IoU
 隅	䧓	形近	Noto Sans CJK 渲染 IoU
@@ -7877,7 +7685,6 @@
 靡	㠧	加偏旁	chise/ids @705448fa
 靡	縻	形近	Noto Sans CJK 渲染 IoU
 靳	龩	加偏旁	chise/ids @705448fa
-靳	斬	形近	Noto Sans CJK 渲染 IoU
 靶	靻	形近	Noto Sans CJK 渲染 IoU
 靶	鞄	形近	Noto Sans CJK 渲染 IoU
 鞍	鞌	异体	Unihan 18.0.0 kSemanticVariant
@@ -7901,7 +7708,6 @@
 颓	頹	异体	Unihan 18.0.0 kTraditionalVariant
 颓	頺	形近	Noto Sans CJK 渲染 IoU
 颧	顴	异体	Unihan 18.0.0 kTraditionalVariant
-颧	歡	换偏旁	chise/ids @705448fa
 饯	餞	异体	Unihan 18.0.0 kTraditionalVariant
 饯	㣤	谐音	Unihan 18.0.0 kMandarin
 饵	餌	异体	Unihan 18.0.0 kTraditionalVariant
@@ -7914,7 +7720,6 @@
 馏	镏	形近	Noto Sans CJK 渲染 IoU
 驭	馭	异体	Unihan 18.0.0 kTraditionalVariant
 驯	馴	异体	Unihan 18.0.0 kTraditionalVariant
-驯	訓	换偏旁	chise/ids @705448fa
 骇	駭	异体	Unihan 18.0.0 kTraditionalVariant
 骇	胲	形近	Noto Sans CJK 渲染 IoU
 骋	騁	异体	Unihan 18.0.0 kTraditionalVariant
@@ -7948,7 +7753,6 @@
 鸳	鴛	异体	Unihan 18.0.0 kTraditionalVariant
 鸳	㠾	换偏旁	chise/ids @705448fa
 鸵	鴕	异体	Unihan 18.0.0 kTraditionalVariant
-鸵	駝	形近	Noto Sans CJK 渲染 IoU
 鸿	鴻	异体	Unihan 18.0.0 kTraditionalVariant
 鸿	鹐	形近	Noto Sans CJK 渲染 IoU
 鹏	鵬	异体	Unihan 18.0.0 kTraditionalVariant
