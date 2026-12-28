@@ -1,7 +1,7 @@
 # 交接文档（HANDOVER.md）
 
 > 面向对象：接手本仓库的工程师 / AI agent
-> 更新：2026-12-28 ｜ 当前状态：main @ v1.2.0 ｜ 主词库 **3749 条** + 拆字 **2562** + 合字 **38** + 和风假名 **66** + Emoji **854**
+> 更新：2026-12-28 ｜ 当前状态：main @ v1.3.0 ｜ 共 **10 大独立风格层**
 
 ---
 
@@ -25,7 +25,7 @@
 | 生僻分级（按种类） | GB2312 区外 6447 / 二级字 868 / **一级字 0** |
 | 导出 | opencc 3749 行 ｜ json 3749 键 ｜ rime 8257 条目（v1.2） |
 | 还原性（`reversibility_report.py`） | 写法唯一还原 90.55%（歧义 9.45%）｜ 条目唯一 82.14% ｜ 字频加权首选 94.18% |
-| 独立风格扩展层（互不冲突） | 拆字 2562 ｜ 合字 38 ｜ 和风假名 66 + 叠字 `々` ｜ 象形 Emoji 854 ｜ 花纹 15 种 ｜ `export/preview.html` |
+| 独立风格扩展层（互不冲突） | 拆字 2562 ｜ 合字 38 ｜ 假名 66+`々` ｜ Emoji 854 ｜ 谐音空耳 335 ｜ 拼音缩写 80+3755 首字母 ｜ 乱序体 ｜ 英数花体 6 套 ｜ 花纹 15 种 ｜ 颜文字/网名框 ｜ `export/preview.html` |
 
 **核心交付**（入库）：
 
@@ -217,6 +217,9 @@ python scripts/check_pool.py
 14. ✅ 象形 Emoji 词库（`pipeline/build_emoji.py` 基于 Unicode CLDR `zh.xml` 官方标注 → `emoji_dictionary.tsv` 854 条：762 词组 + 92 单字，叠词如 `星星→⭐⭐`，`scripts/validate_emoji.py` 校验）
 15. ✅ 合字词库与语义反转防呆（`pipeline/dim_ids.py` 屏蔽含否定部件的加偏旁反转；主词库修复 `好→恏 䒵 㚥`；新增 `pipeline/build_compound.py` → `compound_dictionary.tsv` 38 条如 `不好→孬`、`不要→嫑`、`不用→甭`）
 16. ✅ 和风假名 & 叠字 `々` 风格层（`pipeline/build_kana.py` → `kana_dictionary.tsv` 66 条：助词直通 `的→の`、草书借形 `好→ぬ`、万叶假名字源 + 动态叠字 `々`，风格层独立不与主词库冲突）
+17. ✅ 谐音梗 / 中英空耳 / 数字密码词库（`pipeline/build_pun.py` → `pun_dictionary.tsv` 335 条：32 空耳如 `大步流星→W星`、`看看你的→cancanneed` + 49 口语 + 34 数字 + 220 Unihan 单字音译，`scripts/validate_pun.py`）
+18. ✅ 拼音首字母缩写词库（`pipeline/build_abbrev.py` → `abbrev_dictionary.tsv` 80 词组 + 3755 全量一级字首字母表，Unihan 核验，`scripts/validate_abbrev.py`）
+19. ✅ 文本特效与包装引擎（`pipeline/text_fx.py` + `scripts/test_text_fx.py`：Typoglycemia 汉字乱序、6 套 Unicode 英数花体、12 款 Windows 实测颜文字、8 款对称网名饰框与宽间距，全部接入 `convert.py` 与 `export/preview.html`）
 
 ---
 

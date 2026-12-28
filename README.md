@@ -19,7 +19,7 @@
 
 ---
 
-## 词库指标（v1.2.0）
+## 词库指标（v1.3.0）
 
 | 指标 | 数值 |
 | :--- | :--- |
@@ -30,7 +30,7 @@
 | 写法级唯一还原率 | **90.55%**（歧义率 9.45%；字频加权首选 94.18%） |
 | 来源类型（按写法） | 形近 2824 / 异体 2017 / 加偏旁 1679 / 换偏旁 800 / 谐音 744 |
 | 生僻分级（按种类） | GB2312 区外 6447 / 二级字 868 / **一级字 0** |
-| 独立风格扩展层（互不冲突） | 拆字 **2562** 条 ｜ 合字 **38** 条 ｜ 和风假名 **66** 条 + 叠字 `々` ｜ 象形 Emoji **854** 条 ｜ 实测花纹 **15** 种 |
+| 独立风格扩展层（互不冲突） | 拆字 **2562** ｜ 合字 **38** ｜ 假名 **66**+`々` ｜ Emoji **854** ｜ 谐音空耳 **335** ｜ 拼音缩写 **80**+3755 首字母 ｜ 乱序体 ｜ 英数花体 **6** 套 ｜ 花纹 **15** 种 ｜ 颜文字/网名框 |
 
 ---
 
@@ -51,7 +51,11 @@
 | [`export/kana_dictionary.json`](export/kana_dictionary.json) | **和风假名 JSON 映射**（`{"particle": ..., "cursive": ..., "etymology": ...}`） | 66 键 |
 | [`emoji_dictionary.tsv`](emoji_dictionary.tsv) | **象形 Emoji 词库**（基于 Unicode CLDR 官方中文标注，如 `星星→⭐⭐`、`月亮→🌙`） | 854 条（762 词组 + 92 单字） |
 | [`export/emoji_dictionary.json`](export/emoji_dictionary.json) | **象形 Emoji JSON 映射**（`{"phrase": ..., "char": ...}`） | 854 键 |
-| [`export/preview.html`](export/preview.html) | **本地单文件交互预览工坊**（零外链，支持六大风格层实时自由组合） | 单文件离线 HTML |
+| [`pun_dictionary.tsv`](pun_dictionary.tsv) | **谐音梗 / 中英空耳 / 数字密码词库**（如 `大步流星→W星`、`看看你的→cancanneed`、`我爱你→520` + Unihan 单字音译） | 335 条（115 词组 + 220 单字） |
+| [`export/pun_dictionary.json`](export/pun_dictionary.json) | **谐音梗 JSON 映射**（`chinglish` / `slang` / `num` / `char_phonetic`） | 335 键 |
+| [`abbrev_dictionary.tsv`](abbrev_dictionary.tsv) | **拼音首字母黑话缩写词库**（Unihan 核验，如 `笑死我了→xswl`、`永远的神→yyds`） | 80 词组 |
+| [`export/abbrev_dictionary.json`](export/abbrev_dictionary.json) | **拼音缩写 JSON 映射**（80 词组 + 全量 3755 一级字首字母表） | 80 词 + 3755 字 |
+| [`export/preview.html`](export/preview.html) | **本地单文件交互预览工坊**（零外链，支持全部 10 大风格层与 12 套预设实时自由组合） | 单文件离线 HTML |
 
 > **风格层隔离原则**：单字主词库、拆字、合字、和风假名、象形 Emoji 与花纹各自属于独立风格层；不同风格层允许包含相同的目标字符或覆盖同一原字，互不构成冲突，按需自由组合开启。
 
@@ -77,20 +81,23 @@ print(converted)  # 㧴咊伱說
 
 将 `export/zang_ai_sans.dict.yaml` 放入 Rime 用户目录，在自定义方案或词库配置中通过 `import_tables` 引入 `zang_ai_sans`，重新部署即可。
 
-**多样化组合转换（单字 + 拆字/合字 + 和风假名 & 々 + 象形 Emoji + Unicode 花纹）**
+**多样化组合转换（10 大独立风格层自由叠加）**
 
 ```bash
-# 查看全部花纹、饰框与 8 套一键组合预设
+# 查看全部 12 套组合预设、6 套英数花体、15 种花纹、12 款颜文字与 8 款对称网名框
 python scripts/convert.py --list-presets
 
-# 纯正葬爱（合字 + Emoji 星星→⭐⭐ + 和风助词 + 拆字 + 单字 + 菊花花纹）
-python scripts/convert.py "不要说不好，好想和你一起看星星，慢慢走也好啊" --preset zang_ai_full
+# 抽象谐音梗（大步流星→W星、看看你的→cancanneed、笑死我了→xswl + 数学花体 + 颜文字）
+python scripts/convert.py "大步流星，看看你的，笑死我了，我爱你一生一世" --preset pun_meme
 
-# 和风假名（の / ぬ / 万叶假名字源 + 叠字々 + Emoji）
-python scripts/convert.py "世界这么大，我想和你天天看看月亮和樱花呢" --preset wafuu_kana
+# Typoglycemia 汉字乱序可读体
+python scripts/convert.py "研究表明，汉字的顺序并不一定能够影响阅读" --preset typo_chaos
+
+# 千禧非主流网名（合字 + 和风助词 + 菊花花纹 + 宽间距 + 流星羽翼包装）
+python scripts/convert.py "不要说不好，好想和你一起看星星" --preset millennium_nick
 ```
 
-也可以直接用浏览器打开 [`export/preview.html`](export/preview.html)（纯本地离线单文件），实时调节全部风格层、15 种实测花纹与饰框并一键复制结果。
+也可以直接用浏览器打开 [`export/preview.html`](export/preview.html)（纯本地离线单文件），实时调节全部 10 大风格层并一键复制结果。
 
 ---
 
@@ -119,6 +126,9 @@ python scripts/validate_split.py
 python scripts/validate_compound.py
 python scripts/validate_emoji.py
 python scripts/validate_kana.py
+python scripts/validate_pun.py
+python scripts/validate_abbrev.py
+python scripts/test_text_fx.py
 python scripts/reversibility_report.py
 ```
 

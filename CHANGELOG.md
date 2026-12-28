@@ -2,6 +2,25 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/) 与 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 规范。
 
+## [1.3.0] - 2026-12-28
+
+10 层全能火星文组合工坊版本：新增谐音空耳、拼音首字母缩写、汉字乱序可读体、Unicode 英数花体与颜文字/对称网名包装 5 大独立风格层，并将组合转换器与纯本地离线 HTML 工坊升级至 **10 大风格层 × 12 套预设**。
+
+### Added
+
+- **谐音梗 / 中英空耳 / 数字密码词库**：新增 `pipeline/build_pun.py`、`scripts/validate_pun.py`、`pun_dictionary.tsv` 与 `export/pun_dictionary.json`，共 **335 条**（32 条中英空耳如 `大步流星→W星`、`看看你的→cancanneed`、`加油→+U`、`谢谢→3Q`，49 条口语谐音如 `不要→表`、`这样子→酱紫`、`什么→神马`，34 条数字密码如 `我爱你→520`、`一生一世→1314`、`一起→17`，以及 **220 条**基于 `Unihan 18.0.0 kMandarin` 自动生成的单字字母/数字音译）。
+- **拼音首字母黑话缩写 & 全量一级字首字母表**：新增 `pipeline/build_abbrev.py`、`scripts/validate_abbrev.py`、`abbrev_dictionary.tsv` 与 `export/abbrev_dictionary.json`，包含 **80 条**经 Unihan 逐字核验的高频词组缩写（`笑死我了→xswl`、`永远的神→yyds`、`啊我死了→awsl`、`有一说一→u1s1` 等）与 **3755 / 3755** 全量 GB2312 一级字首字母表。
+- **文本特效与包装引擎**：新增 `pipeline/text_fx.py` 与 `scripts/test_text_fx.py`，提供：
+  - **Typoglycemia 汉字乱序可读体**（保首尾、不重复交换内部相邻字，如“研表究明，汉字的序顺并不定一能影阅响读”）；
+  - **6 套 Unicode 英数花体**（原样 / 数学花体 / 哥特黑体 / 双线体 / 带圈体 / 全角复古，完整处理 BMP 特殊码点并通过 `unicodedata` 校验）；
+  - **12 款颜文字 + 8 款对称网名框 + 宽间距模式**（全量经 Windows 核心字体 cmap 实测零缺字，宽间距保护组合花纹与重叠 Emoji）。
+
+### Changed
+
+- **统一 10 层组合转换器与 12 套预设**：升级 `pipeline/decorations.py` 与 `scripts/convert.py`，词组级改为全局最长匹配（长词优先于短词），新增 `pun_meme`（抽象谐音梗）、`typo_chaos`（汉字乱序体）、`pinyin_code`（黑话缩写）与 `millennium_nick`（千禧网名）4 套一键预设。
+- **离线 HTML 交互工坊升级**：更新 `scripts/build_preview.py` → `export/preview.html`（单文件零外链），支持可折叠分组面板实时调节全部 10 大风格层与 12 套预设。
+- **扩展 CI 自动化门禁**：`.github/workflows/ci.yml` 新增 `validate_pun.py`、`validate_abbrev.py`、`test_text_fx.py` 与新预设 CLI 冒烟测试。
+
 ## [1.2.0] - 2026-12-28
 
 多样化火星文生态大版本：建立**风格层隔离、互不冲突**的多层扩展架构，新增拆字、合字、和风假名 & 叠字 `々`、Unicode CLDR 象形 Emoji、字符花纹装饰引擎与纯本地零外链 HTML 组合工坊，同时修复单字主词库中 `好 → 孬` 的语义反转问题并从管线源头加装护栏。
