@@ -13,23 +13,23 @@
 | 的 | `啲` `菂` `旳` | 加偏旁 / 异体 |
 | 我 | `㧴` `䄉` `䂺` | 加偏旁 / 谐音 |
 | 你 | `伱` `沵` `㩘` | 异体 / 形近 / 谐音 |
-| 人 | `⼈` `亻` `λ` | 形近 / 跨语种符号 |
+| 人 | `λ` `亻` | 跨语种符号 / 形近 |
 | 中 | `Ф` `Φ` `㕜` | 跨语种符号 / 形近 |
 | 说 | `說` `説` `涚` | 异体 / 形近 |
 
 ---
 
-## 词库指标（v1.4.0）
+## 词库指标（v1.4.2）
 
 | 指标 | 数值 |
 | :--- | :--- |
 | 覆盖原字 | **3749 / 3755**（GB2312 一级字，覆盖率 99.84%，跳过 6 字） |
-| 写法总数 / 去重种类 | **8064 / 7315** |
-| 每字写法数 | 1 个：96 ｜ 2 个：2991 ｜ 3 个：662 |
-| 写法复用控制 | 独占：6624 ｜ 2 字共用：633 ｜ 3 字共用：58 ｜ **>3：0** |
-| 写法级唯一还原率 | **90.55%**（歧义率 9.45%；字频加权首选 94.18%） |
-| 来源类型（按写法） | 形近 2824 / 异体 2017 / 加偏旁 1679 / 换偏旁 800 / 谐音 744 |
-| 生僻分级（按种类） | GB2312 区外 6447 / 二级字 868 / **一级字 0** |
+| 写法总数 / 去重种类 | **7967 / 7248** |
+| 每字写法数 | 1 个：95 ｜ 2 个：3090 ｜ 3 个：564 |
+| 写法复用控制 | 独占：6586 ｜ 2 字共用：605 ｜ 3 字共用：57 ｜ **>3：0**（主/扩展两库合并 ≤ 3） |
+| 写法级唯一还原率 | **90.87%**（歧义率 9.13%；条目唯一 82.67%） |
+| 来源类型（按写法） | 形近 2825 / 异体 1876 / 加偏旁 1715 / 换偏旁 812 / 谐音 739 |
+| 生僻分级（按种类） | GB2312 区外 6489 / 二级字 759 / **一级字 0**（每行区外写法均排在二级字前） |
 | 独立风格扩展层（互不冲突） | 扩展非一级字 **350** ｜ 韩文谚文 **1601** ｜ 宽召回异体 **2286**（2915 对） ｜ 拆字 **2562** ｜ 合字 **38** ｜ 假名 **66**+`々` ｜ Emoji **854** ｜ 谐音空耳 **565**（345 词+220 字） ｜ 拼音缩写 **80**+3755 首字母 ｜ 乱序体 / 英数花体 / 花纹 / 颜文字 |
 
 ---
@@ -39,16 +39,16 @@
 | 文件 | 格式与说明 | 规模 |
 | :--- | :--- | :--- |
 | [`own_dictionary.tsv`](own_dictionary.tsv) | **主词库**（UTF-8 无 BOM，`原字<TAB>写法1 写法2`，`#` 开头为注释） | 3749 行 |
-| [`own_dictionary_sources.tsv`](own_dictionary_sources.tsv) | **逐条溯源表**（`原字<TAB>写法<TAB>来源类型<TAB>数据来源及版本`） | 8064 行 |
-| [`own_dictionary_ext.tsv`](own_dictionary_ext.tsv) | **现代高频非一级字扩展词库**（含 `own_dictionary_ext_sources.tsv` 与 `export/dictionary_ext.json`，补齐 `嗯、囧、怼、喵、嗨、靓、飙` 等） | 350 行 / 1043 写法 |
+| [`own_dictionary_sources.tsv`](own_dictionary_sources.tsv) | **逐条溯源表**（`原字<TAB>写法<TAB>来源类型<TAB>数据来源及版本`） | 7967 行 |
+| [`own_dictionary_ext.tsv`](own_dictionary_ext.tsv) | **现代高频非一级字扩展词库**（含 `own_dictionary_ext_sources.tsv` 与 `export/dictionary_ext.json`，补齐 `嗯、囧、怼、喵、嗨、靓、飙` 等） | 350 行 / 1040 写法 |
 | [`hangul_dictionary.tsv`](hangul_dictionary.tsv) | **韩文谚文形近词库**（`export/hangul_dictionary.json`，Noto IoU≥0.40，需韩文字体环境） | 1601 行 / 2060 谚文 |
 | [`wide_variants.tsv`](wide_variants.tsv) | **宽召回官方异体 / 部首 / 兼容字对照表**（`export/wide_variants.json`，专供下游破译还原提召回） | 2286 行 / 2915 变体对 |
 | [`export/manifest.json`](export/manifest.json) | **机器可读总契约清单**（全部 10 份词库与 6 份导出路径、方向、条数与 SHA-256，供下游程序一键加载校验） | 总索引 JSON |
 | [`export/reverse_index.json`](export/reverse_index.json) | **全词库分层预构建反向索引**（`写法/词组 -> [{orig, layer, rank, freq}]`，专供破译还原 O(1) 查表） | 反向索引 JSON |
 | [`export/opencc_dict.txt`](export/opencc_dict.txt) | **OpenCC 文本词典**（无注释，与主词库逐行一致） | 3749 行 |
 | [`export/dictionary.json`](export/dictionary.json) | **JSON 映射表**（`{"原字": ["写法1", ...]}`，UTF-8 原文） | 3749 键 |
-| [`export/zang_ai_sans.dict.yaml`](export/zang_ai_sans.dict.yaml) | **Rime 输入法词典**（原字无调拼音 + 推荐度权重，支持多音字） | 8257 条目 |
-| [`export/sogou_phrases.ini`](export/sogou_phrases.ini) / [`export/baidu_phrases.txt`](export/baidu_phrases.txt) | **搜狗 / 百度输入法自定义短语** | 8020 条 |
+| [`export/zang_ai_sans.dict.yaml`](export/zang_ai_sans.dict.yaml) | **Rime 输入法词典**（原字无调拼音 + 推荐度权重，支持多音字） | 8153 条目 |
+| [`export/sogou_phrases.ini`](export/sogou_phrases.ini) / [`export/baidu_phrases.txt`](export/baidu_phrases.txt) | **搜狗 / 百度输入法自定义短语** | 7924 条 |
 | [`split_dictionary.tsv`](split_dictionary.tsv) | **分级拆字词库**（1 → 2~3 字，独立于单字主词库，基于 CHISE IDS） | 2562 条（1175 纯字 + 1387 偏旁） |
 | [`export/split_dictionary.json`](export/split_dictionary.json) | **拆字 JSON 映射**（`{"pure": ..., "radical": ...}`） | 2562 键 |
 | [`compound_dictionary.tsv`](compound_dictionary.tsv) | **合字词库**（2~3 字 → 1 个合体字，如 `不好→孬`、`不要→嫑`、`不用→甭`） | 38 条 |
@@ -176,7 +176,7 @@ python scripts/check_exports.py
 ```text
 zang-ai-sans/
 ├── own_dictionary.tsv          # 主词库（3749 条）
-├── own_dictionary_sources.tsv  # 逐条来源记录（8064 条）
+├── own_dictionary_sources.tsv  # 逐条来源记录（7967 条）
 ├── export/                     # OpenCC / JSON / Rime 导出产物
 ├── pipeline/                   # 四维候选池与初选分配管线
 ├── scripts/                    # 下载、字表、精筛工作表、合并、校验与导出脚本

@@ -2,6 +2,25 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/) 与 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 规范。
 
+## [1.4.2] - 2026-12-28
+
+主词库与扩展词库质量加固版本：面向下游生成与破译场景，全面清除同形假替换、跨库原字碰撞、语义反转、非 NFC 兼容字与跨库高频复用，并补齐防回归校验门禁。
+
+### Fixed
+
+- **清除 157 对同形假替换**：从 `own_dictionary.tsv` 移除全部康熙部首、部首补充、兼容表意及视觉同形假替换（如 `一→⼀`、`人→⼈`、`礼→礼`、`户→⼾`、`胶→㬵`）；`wide_variants.tsv` 保持不变以保留破译召回。
+- **清除 124 对跨主/扩展词库原字碰撞**：从 `own_dictionary.tsv` 移除落入 `own_dictionary_ext.tsv` 原字集的全部碰撞写法，确保两份单字核心词库原字与写法严格互斥。
+- **修复语义反转**：从主词库移除 `有→冇`，并将 `好→孬` 与 `有→冇` 共同纳入反义黑名单。
+- **修复 2 对非 NFC 兼容字**：将 `季→秊 (U+F995)` 替换为 `秊 (U+79CA)`，移除 `礼→礼 (U+FA18)`，确保主/扩展词库全部写法满足 `NFC(w) == w`。
+- **消除跨主/扩展词库合并复用 > 3**：从 `own_dictionary_ext.tsv` 移除 `哏→呡`、`哽→㹴`、`骼→䀩`（每字仍保留 2 个独占写法），使主/扩展两库合并后最大复用严格 ≤ 3。
+
+### Changed
+
+- **安全候选池补齐**：补齐清空条目（`吠→吙 㺴`、`有→㤢 㤫 㦽`）及全部 183 个因清理退化为单写法的原字，共补入 **186 个安全写法**（主词库 3749 字 / 7967 写法 / 7248 种，写法级唯一还原率提升至 **90.87%**）。
+- **GB2312 区外优先重排**：保留 GB2312 二级字写法，对主词库 336 行及扩展词库执行稳定重排，确保每行内区外生僻写法一律排在二级字之前。
+- **新增 4 道防回归守卫**：在 `pipeline/rarity.py`、`pipeline/dim_visual.py`、`scripts/validate_dictionary.py` 与 `scripts/validate_ext_dict.py` 中强制校验无同形替换、无主/扩展原字碰撞、强制 NFC 稳定及跨库合并复用 ≤ 3。
+- **同步重建全部导出与下游契约**：更新 `own_dictionary_sources.tsv`、`own_dictionary_ext_sources.tsv`、`export/opencc_dict.txt`、`export/dictionary.json`、`export/dictionary_ext.json`、`export/zang_ai_sans.dict.yaml`（8153 条）、`export/sogou_phrases.ini` / `export/baidu_phrases.txt`（7924 条）、`export/reverse_index.json`（11,066 单字键 + 3,855 词组键 + 38 合字键）、`export/manifest.json`（`v1.4.2`）与 `export/preview.html`。
+
 ## [1.4.1] - 2026-12-28
 
 ### Fixed
