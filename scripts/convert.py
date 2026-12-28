@@ -1,10 +1,22 @@
 #!/usr/bin/env python3
-"""统一组合式火星文转换 CLI：单字替换 + 分级拆字 + Unicode 花纹装饰自由叠加。
+"""统一组合式火星文转换 CLI：10 大独立风格层自由叠加，互不冲突。
+
+风格层:
+  1. 单字一对一替换（own_dictionary）
+  2. 分级拆字（split_dictionary：纯独立字 / 含偏旁）
+  3. 合字（compound_dictionary：如 不好->孬、不要->嫑）
+  4. 和风假名 & 叠字 々（kana_dictionary：的->の、好->ぬ、万叶字源）
+  5. 象形 Emoji（emoji_dictionary：如 星星->⭐⭐、月亮->🌙）
+  6. 谐音梗 / 中英空耳 / 数字密码 & Unihan 单字字母数字谐音（pun_dictionary）
+  7. 拼音首字母黑话缩写（abbrev_dictionary：如 笑死我了->xswl、永远的神->yyds）
+  8. 汉字乱序可读体（Typoglycemia）
+  9. Unicode 英文/数字花体（数学花体 / 哥特 / 双线 / 带圈 / 全角）
+ 10. Unicode 字符花纹 + 行饰框 + 千禧颜文字 + 对称网名包装
 
 示例:
-    python scripts/convert.py "我今天好开心，想和你一起看星星" --preset zang_ai_full
-    python scripts/convert.py "好明鲜" --split pure --split-rate 1.0 --single off
-    python scripts/convert.py "葬爱家族" --single primary --deco chrysanthemum --frame wing_star
+    python scripts/convert.py "大步流星，看看你的，笑死我了，我爱你一生一世" --preset pun_meme
+    python scripts/convert.py "研究表明，汉字的顺序并不一定能够影响阅读" --preset typo_chaos
+    python scripts/convert.py "不要说不好，好想和你一起看星星" --preset millennium_nick
     python scripts/convert.py --list-presets
 """
 from __future__ import annotations
@@ -25,6 +37,14 @@ from pipeline.decorations import (  # noqa: E402
     GLYPH_DECORATIONS,
     SEPARATORS,
     apply_decorations,
+)
+from pipeline.text_fx import (  # noqa: E402
+    FANCY_FONTS,
+    KAOMOJIS,
+    NICKNAME_WRAPS,
+    apply_packaging,
+    scramble_hanzi,
+    stylize_alnum,
 )
 
 
@@ -56,30 +76,36 @@ def load_single_dict() -> dict[str, list[str]]:
 
 def load_split_dict() -> dict[str, dict[str, str]]:
     jpath = ROOT / "export" / "split_dictionary.json"
-    if jpath.exists():
-        return json.loads(jpath.read_text(encoding="utf-8"))
-    return {"pure": {}, "radical": {}}
+    return json.loads(jpath.read_text(encoding="utf-8")) if jpath.exists() else {"pure": {}, "radical": {}}
 
 
 def load_emoji_dict() -> dict[str, dict[str, list[str]]]:
     jpath = ROOT / "export" / "emoji_dictionary.json"
-    if jpath.exists():
-        return json.loads(jpath.read_text(encoding="utf-8"))
-    return {"phrase": {}, "char": {}}
+    return json.loads(jpath.read_text(encoding="utf-8")) if jpath.exists() else {"phrase": {}, "char": {}}
 
 
 def load_compound_dict() -> dict[str, str]:
     jpath = ROOT / "export" / "compound_dictionary.json"
-    if jpath.exists():
-        return json.loads(jpath.read_text(encoding="utf-8"))
-    return {}
+    return json.loads(jpath.read_text(encoding="utf-8")) if jpath.exists() else {}
 
 
 def load_kana_dict() -> dict[str, dict[str, list[str]]]:
     jpath = ROOT / "export" / "kana_dictionary.json"
-    if jpath.exists():
-        return json.loads(jpath.read_text(encoding="utf-8"))
-    return {"particle": {}, "cursive": {}, "etymology": {}}
+    return json.loads(jpath.read_text(encoding="utf-8")) if jpath.exists() else {"particle": {}, "cursive": {}, "etymology": {}}
+
+
+def load_pun_dict() -> dict[str, dict[str, list[str]]]:
+    jpath = ROOT / "export" / "pun_dictionary.json"
+    return (
+        json.loads(jpath.read_text(encoding="utf-8"))
+        if jpath.exists()
+        else {"chinglish": {}, "slang": {}, "num": {}, "char_phonetic": {}}
+    )
+
+
+def load_abbrev_dict() -> dict[str, dict[str, str]]:
+    jpath = ROOT / "export" / "abbrev_dictionary.json"
+    return json.loads(jpath.read_text(encoding="utf-8")) if jpath.exists() else {"phrase": {}, "initial": {}}
 
 
 def transform_text(
@@ -95,26 +121,41 @@ def transform_text(
     iter_mark: bool = False,
     emoji: str = "off",
     emoji_rate: float = 1.0,
+    pun: str = "off",
+    pun_rate: float = 1.0,
+    abbrev: str = "off",
+    abbrev_rate: float = 1.0,
+    scramble: bool = False,
+    scramble_rate: float = 0.45,
+    fancy: str = "none",
     cascade: bool = False,
     deco: str = "none",
     deco_rate: float = 1.0,
     frame: str = "none",
     sep: str = "none",
+    kaomoji: str = "none",
+    wrap: str = "none",
+    wide_space: bool = False,
     seed: int = 42,
     single_dict: dict[str, list[str]] | None = None,
     split_dict: dict[str, dict[str, str]] | None = None,
     compound_dict: dict[str, str] | None = None,
     kana_dict: dict[str, dict[str, list[str]]] | None = None,
     emoji_dict: dict[str, dict[str, list[str]]] | None = None,
+    pun_dict: dict[str, dict[str, list[str]]] | None = None,
+    abbrev_dict: dict[str, dict[str, str]] | None = None,
 ) -> str:
-    """组合转换管线（风格层独立不冲突）：合字 -> Emoji -> 叠字々 -> 和风假名 -> 拆字 -> 单字替换 -> 花纹饰框。"""
+    """10 层自由组合管线（各风格层完全独立，互不冲突）。"""
     sdict = single_dict if single_dict is not None else load_single_dict()
     sp_all = split_dict if split_dict is not None else load_split_dict()
-    comp_map = (
-        compound_dict if compound_dict is not None else load_compound_dict()
-    ) if compound else {}
+    comp_map = (compound_dict if compound_dict is not None else load_compound_dict()) if compound else {}
     kana_all = kana_dict if kana_dict is not None else load_kana_dict()
     em_all = emoji_dict if emoji_dict is not None else load_emoji_dict()
+    pun_all = pun_dict if pun_dict is not None else load_pun_dict()
+    ab_all = abbrev_dict if abbrev_dict is not None else load_abbrev_dict()
+
+    # Step 0: 可选 Typoglycemia 汉字乱序（对原文连续汉字生效，不破坏后续词组/花纹）
+    work = scramble_hanzi(text, rate=scramble_rate, seed=seed) if scramble else text
 
     active_split: dict[str, str] = {}
     if split == "pure":
@@ -131,10 +172,23 @@ def transform_text(
         for k, v in kana_all.get("etymology", {}).items():
             active_kana.setdefault(k, v)
 
+    phrase_pun: dict[str, list[str]] = {}
+    if pun in ("phrase", "all"):
+        for cat in ("chinglish", "num", "slang"):
+            for k, v in pun_all.get(cat, {}).items():
+                phrase_pun.setdefault(k, v)
+    char_pun = pun_all.get("char_phonetic", {}) if pun == "all" else {}
+
+    phrase_abbrev = ab_all.get("phrase", {}) if abbrev in ("phrase", "all") else {}
+    char_initial = ab_all.get("initial", {}) if abbrev == "all" else {}
+
     phrase_emoji = em_all.get("phrase", {}) if emoji in ("phrase", "all") else {}
     char_emoji = em_all.get("char", {}) if emoji == "all" else {}
+
+    max_pun_len = max((len(k) for k in phrase_pun), default=0)
+    max_ab_len = max((len(k) for k in phrase_abbrev), default=0)
     max_comp_len = max((len(k) for k in comp_map), default=0)
-    max_phrase_len = max((len(k) for k in phrase_emoji), default=0)
+    max_em_len = max((len(k) for k in phrase_emoji), default=0)
 
     def replace_single(ch: str, idx: int, salt: str) -> str:
         if single == "off":
@@ -146,8 +200,7 @@ def transform_text(
             return ch
         if single == "primary":
             return cands[0]
-        pick = _det_int(seed, idx, ch, salt + "_pick") % len(cands)
-        return cands[pick]
+        return cands[_det_int(seed, idx, ch, salt + "_pick") % len(cands)]
 
     def replace_kana(ch: str, idx: int) -> str | None:
         if not active_kana or ch not in active_kana:
@@ -155,85 +208,86 @@ def transform_text(
         if _det_float(seed, idx, ch, "kana") >= kana_rate:
             return None
         cands = active_kana[ch]
-        if single != "random":
-            return cands[0]
-        return cands[_det_int(seed, idx, ch, "kpick") % len(cands)]
+        return cands[0] if single != "random" else cands[_det_int(seed, idx, ch, "kpick") % len(cands)]
+
+    max_phrase_global = max(max_pun_len, max_ab_len, max_comp_len, max_em_len)
 
     stage1: list[str] = []
     i = 0
-    n = len(text)
+    n = len(work)
     while i < n:
-        # 1) 合字（如 不好->孬、不要->嫑、不用->甭）最长优先
-        matched_comp: str | None = None
-        matched_comp_len = 0
-        if comp_map:
-            for length in range(min(max_comp_len, n - i), 1, -1):
-                sub = text[i : i + length]
-                if sub in comp_map:
-                    matched_comp = comp_map[sub]
-                    matched_comp_len = length
+        # 1) 词组级全局最长匹配（长词优先于短词，同长优先级：pun > abbrev > compound > emoji）
+        if max_phrase_global >= 2:
+            hit_text: str | None = None
+            hit_len = 0
+            for length in range(min(max_phrase_global, n - i), 1, -1):
+                sub = work[i : i + length]
+                if phrase_pun and sub in phrase_pun and _det_float(seed, i, sub[0], "pun") < pun_rate:
+                    cands = phrase_pun[sub]
+                    hit_text = cands[0] if single != "random" else cands[_det_int(seed, i, sub[0], "ppick") % len(cands)]
+                    hit_len = length
                     break
-        if matched_comp is not None:
-            stage1.append(matched_comp)
-            i += matched_comp_len
-            continue
-
-        # 2) Emoji 词组（如 星星->⭐⭐）最长优先
-        matched_emoji: str | None = None
-        matched_len = 0
-        if phrase_emoji:
-            for length in range(min(max_phrase_len, n - i), 1, -1):
-                sub = text[i : i + length]
-                if sub in phrase_emoji:
-                    if _det_float(seed, i, sub[0], "emoji") < emoji_rate:
-                        cands = phrase_emoji[sub]
-                        matched_emoji = cands[0] if single != "random" else cands[_det_int(seed, i, sub[0], "epick") % len(cands)]
-                        matched_len = length
+                if phrase_abbrev and sub in phrase_abbrev:
+                    if abbrev == "all" or _det_float(seed, i, sub[0], "abbrev") < abbrev_rate:
+                        hit_text = phrase_abbrev[sub]
+                        hit_len = length
+                        break
+                if comp_map and sub in comp_map:
+                    hit_text = comp_map[sub]
+                    hit_len = length
                     break
-        if matched_emoji is not None:
-            stage1.append(matched_emoji)
-            i += matched_len
-            continue
+                if phrase_emoji and sub in phrase_emoji and _det_float(seed, i, sub[0], "emoji") < emoji_rate:
+                    cands = phrase_emoji[sub]
+                    hit_text = cands[0] if single != "random" else cands[_det_int(seed, i, sub[0], "epick") % len(cands)]
+                    hit_len = length
+                    break
+            if hit_text is not None:
+                stage1.append(hit_text)
+                i += hit_len
+                continue
 
-        ch = text[i]
-        # 3) 和风叠字符 々（AA -> A々，如 慢慢->慢々、天天->天々）
-        if (
-            iter_mark
-            and i + 1 < n
-            and text[i + 1] == ch
-            and "\u4e00" <= ch <= "\u9fff"
-        ):
+        ch = work[i]
+
+        # 5) 和风叠字 々（AA -> A々）
+        if iter_mark and i + 1 < n and work[i + 1] == ch and "\u4e00" <= ch <= "\u9fff":
             first = replace_kana(ch, i) or replace_single(ch, i, "iter")
             stage1.append(first + "\u3005")
             i += 2
             continue
 
-        # 4) 单字象形 Emoji
+        # 6) 单字 Emoji
         if char_emoji and ch in char_emoji and _det_float(seed, i, ch, "emoji_c") < emoji_rate:
-            cands = char_emoji[ch]
-            stage1.append(cands[0])
+            stage1.append(char_emoji[ch][0])
             i += 1
             continue
 
-        # 5) 和风假名层（如 的->の、好->ぬ、也->も、世->せ）
+        # 7) 和风假名层
         k_out = replace_kana(ch, i)
         if k_out is not None:
             stage1.append(k_out)
             i += 1
             continue
 
-        # 6) 分级拆字 -> 单字替换
+        # 8) Unihan 单字字母/数字谐音
+        if char_pun and ch in char_pun and _det_float(seed, i, ch, "pun_c") < pun_rate:
+            cands = char_pun[ch]
+            stage1.append(cands[0])
+            i += 1
+            continue
+
+        # 9) 单字拼音首字母半加密
+        if char_initial and ch in char_initial and _det_float(seed, i, ch, "ab_c") < abbrev_rate:
+            stage1.append(char_initial[ch])
+            i += 1
+            continue
+
+        # 10) 分级拆字 -> 单字替换
         did_split = False
         if active_split and ch in active_split and _det_float(seed, i, ch, "split") < split_rate:
             parts = active_split[ch]
             did_split = True
             if cascade and single != "off":
-                stage1.append(
-                    "".join(
-                        replace_single(p, i * 10 + j, "cascade")
-                        for j, p in enumerate(parts)
-                    )
-                )
+                stage1.append("".join(replace_single(p, i * 10 + j, "cascade") for j, p in enumerate(parts)))
             else:
                 stage1.append(parts)
         if not did_split:
@@ -241,125 +295,92 @@ def transform_text(
         i += 1
 
     mid = "".join(stage1)
-    return apply_decorations(
-        mid, deco=deco, deco_rate=deco_rate, frame=frame, sep=sep, seed=seed
-    )
+    # 11) Unicode 英数花体（如把 cancanneed / W星 / xswl / 520 变形为花体）
+    if fancy and fancy != "none":
+        mid = stylize_alnum(mid, fancy)
+    # 12) Unicode 字符花纹 + 行饰框 + 字间点缀
+    mid = apply_decorations(mid, deco=deco, deco_rate=deco_rate, frame=frame, sep=sep, seed=seed)
+    # 13) 宽间距 + 颜文字后缀 + 对称网名包装
+    if wide_space or kaomoji != "none" or wrap != "none":
+        mid = apply_packaging(mid, kaomoji=kaomoji, wrap=wrap, wide_space=wide_space)
+    return mid
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="多样化火星文组合转换器（单字 + 拆字 + 花纹）")
+    ap = argparse.ArgumentParser(description="多样化火星文 10 层组合转换器")
     ap.add_argument("text", nargs="?", help="待转换文本（省略则从 stdin 读取）")
     ap.add_argument("--preset", choices=list(COMBO_PRESETS), help="一键组合预设")
-    ap.add_argument("--single", choices=("off", "primary", "random"), default=None,
-                    help="单字替换模式（默认 primary）")
-    ap.add_argument("--single-rate", type=float, default=None, help="单字替换概率 0..1")
-    ap.add_argument("--split", choices=("off", "pure", "all"), default=None,
-                    help="拆字级别：off / pure(纯独立字) / all(含偏旁)")
-    ap.add_argument("--split-rate", type=float, default=None, help="拆字概率 0..1")
-    ap.add_argument("--compound", choices=("on", "off"), default=None,
-                    help="合字开关（如 不好->孬、不要->嫑、不用->甭）")
-    ap.add_argument("--kana", choices=("off", "particle", "all"), default=None,
-                    help="和风假名层：off / particle(の・ぬ・助词) / all(含万叶假名字源)")
-    ap.add_argument("--kana-rate", type=float, default=None, help="假名替换概率 0..1")
-    ap.add_argument("--iter-mark", choices=("on", "off"), default=None,
-                    help="和风叠字 々 开关（如 慢慢->慢々、天天->天々）")
-    ap.add_argument("--emoji", choices=("off", "phrase", "all"), default=None,
-                    help="象形 Emoji 替换：off / phrase(词组如星星->⭐⭐) / all(词组+单字)")
-    ap.add_argument("--emoji-rate", type=float, default=None, help="Emoji 替换概率 0..1")
-    ap.add_argument("--cascade", action="store_true", help="对拆出的独立字再叠加单字替换")
-    ap.add_argument("--deco", choices=list(GLYPH_DECORATIONS), default=None, help="字符花纹预设")
-    ap.add_argument("--deco-rate", type=float, default=None, help="花纹覆盖概率 0..1")
-    ap.add_argument("--frame", choices=list(FRAMES), default=None, help="行首尾饰框")
-    ap.add_argument("--sep", choices=list(SEPARATORS), default=None, help="字间点缀分隔符")
-    ap.add_argument("--seed", type=int, default=42, help="确定性随机种子")
-    ap.add_argument("--list-presets", action="store_true", help="列出全部花纹、饰框与组合预设")
+    ap.add_argument("--single", choices=("off", "primary", "random"), default=None)
+    ap.add_argument("--single-rate", type=float, default=None)
+    ap.add_argument("--split", choices=("off", "pure", "all"), default=None)
+    ap.add_argument("--split-rate", type=float, default=None)
+    ap.add_argument("--compound", choices=("on", "off"), default=None)
+    ap.add_argument("--kana", choices=("off", "particle", "all"), default=None)
+    ap.add_argument("--kana-rate", type=float, default=None)
+    ap.add_argument("--iter-mark", choices=("on", "off"), default=None)
+    ap.add_argument("--emoji", choices=("off", "phrase", "all"), default=None)
+    ap.add_argument("--emoji-rate", type=float, default=None)
+    ap.add_argument("--pun", choices=("off", "phrase", "all"), default=None,
+                    help="谐音梗：off / phrase(中英空耳+口语+数字) / all(含Unihan单字字母数字)")
+    ap.add_argument("--pun-rate", type=float, default=None)
+    ap.add_argument("--abbrev", choices=("off", "phrase", "all"), default=None,
+                    help="拼音首字母缩写：off / phrase(xswl/yyds等) / all(含单字首字母)")
+    ap.add_argument("--abbrev-rate", type=float, default=None)
+    ap.add_argument("--scramble", choices=("on", "off"), default=None, help="汉字乱序可读体")
+    ap.add_argument("--scramble-rate", type=float, default=None)
+    ap.add_argument("--fancy", choices=list(FANCY_FONTS), default=None, help="Unicode 英数花体")
+    ap.add_argument("--cascade", action="store_true")
+    ap.add_argument("--deco", choices=list(GLYPH_DECORATIONS), default=None)
+    ap.add_argument("--deco-rate", type=float, default=None)
+    ap.add_argument("--frame", choices=list(FRAMES), default=None)
+    ap.add_argument("--sep", choices=list(SEPARATORS), default=None)
+    ap.add_argument("--kaomoji", choices=list(KAOMOJIS), default=None, help="行尾颜文字")
+    ap.add_argument("--wrap", choices=list(NICKNAME_WRAPS), default=None, help="对称网名饰框")
+    ap.add_argument("--wide-space", action="store_true", help="宽间距模式")
+    ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--list-presets", action="store_true")
     args = ap.parse_args()
 
     if args.list_presets:
         print("=== 组合预设 (--preset) ===")
         for k, v in COMBO_PRESETS.items():
-            print(f"  {k:18s} {v['name']}  (single={v['single']}, split={v['split']}, kana={v['kana']}, emoji={v['emoji']}, deco={v['deco']})")
+            print(f"  {k:18s} {v['name']}  (pun={v['pun']}, abbrev={v['abbrev']}, fancy={v['fancy']}, deco={v['deco']})")
+        print("\n=== Unicode 英数花体 (--fancy) ===")
+        for k, spec in FANCY_FONTS.items():
+            print(f"  {k:14s} {spec['name']:6s} {stylize_alnum('cancanneed W520', k)}")
         print("\n=== 字符花纹 (--deco) ===")
         for k, spec in GLYPH_DECORATIONS.items():
-            sample = apply_decorations("葬爱", deco=k, seed=42)
-            print(f"  {k:16s} {spec.name:6s} {sample}  — {spec.desc}")
-        print("\n=== 行饰框 (--frame) ===")
-        for k, (name, lf, rf) in FRAMES.items():
-            print(f"  {k:12s} {name:6s} {lf}葬爱{rf}")
+            print(f"  {k:16s} {spec.name:6s} {apply_decorations('葬爱', deco=k, seed=42)}  — {spec.desc}")
+        print("\n=== 颜文字 (--kaomoji) & 对称网名框 (--wrap) ===")
+        print("  kaomoji:", ", ".join(f"{k}({v[1]})" for k, v in KAOMOJIS.items() if k != "none"))
+        print("  wrap   :", ", ".join(f"{k}({v[1]}字{v[2]})" for k, v in NICKNAME_WRAPS.items() if k != "none"))
         return 0
 
-    cfg = {
-        "single": "primary",
-        "single_rate": 1.0,
-        "split": "off",
-        "split_rate": 0.35,
-        "compound": True,
-        "kana": "off",
-        "kana_rate": 1.0,
-        "iter_mark": False,
-        "emoji": "off",
-        "emoji_rate": 1.0,
-        "cascade": False,
-        "deco": "none",
-        "deco_rate": 1.0,
-        "frame": "none",
-        "sep": "none",
-    }
+    cfg = dict(COMBO_PRESETS["clean_classic"])
+    cfg.update({"single_rate": 1.0, "compound": True})
     if args.preset:
         cfg.update(COMBO_PRESETS[args.preset])
-    if args.single is not None:
-        cfg["single"] = args.single
-    if args.single_rate is not None:
-        cfg["single_rate"] = args.single_rate
-    if args.split is not None:
-        cfg["split"] = args.split
-    if args.split_rate is not None:
-        cfg["split_rate"] = args.split_rate
+    for key in (
+        "single", "single_rate", "split", "split_rate", "kana", "kana_rate",
+        "emoji", "emoji_rate", "pun", "pun_rate", "abbrev", "abbrev_rate",
+        "scramble_rate", "fancy", "deco", "deco_rate", "frame", "sep", "kaomoji", "wrap",
+    ):
+        val = getattr(args, key)
+        if val is not None:
+            cfg[key] = val
     if args.compound is not None:
         cfg["compound"] = args.compound == "on"
-    if args.kana is not None:
-        cfg["kana"] = args.kana
-    if args.kana_rate is not None:
-        cfg["kana_rate"] = args.kana_rate
     if args.iter_mark is not None:
         cfg["iter_mark"] = args.iter_mark == "on"
-    if args.emoji is not None:
-        cfg["emoji"] = args.emoji
-    if args.emoji_rate is not None:
-        cfg["emoji_rate"] = args.emoji_rate
+    if args.scramble is not None:
+        cfg["scramble"] = args.scramble == "on"
     if args.cascade:
         cfg["cascade"] = True
-    if args.deco is not None:
-        cfg["deco"] = args.deco
-    if args.deco_rate is not None:
-        cfg["deco_rate"] = args.deco_rate
-    if args.frame is not None:
-        cfg["frame"] = args.frame
-    if args.sep is not None:
-        cfg["sep"] = args.sep
+    if args.wide_space:
+        cfg["wide_space"] = True
 
     text = args.text if args.text is not None else sys.stdin.read()
-    print(
-        transform_text(
-            text,
-            single=cfg["single"],
-            single_rate=cfg["single_rate"],
-            split=cfg["split"],
-            split_rate=cfg["split_rate"],
-            compound=cfg["compound"],
-            kana=cfg["kana"],
-            kana_rate=cfg["kana_rate"],
-            iter_mark=cfg["iter_mark"],
-            emoji=cfg["emoji"],
-            emoji_rate=cfg["emoji_rate"],
-            cascade=cfg["cascade"],
-            deco=cfg["deco"],
-            deco_rate=cfg["deco_rate"],
-            frame=cfg["frame"],
-            sep=cfg["sep"],
-            seed=args.seed,
-        )
-    )
+    print(transform_text(text, seed=args.seed, **{k: v for k, v in cfg.items() if k != "name"}))
     return 0
 
 
