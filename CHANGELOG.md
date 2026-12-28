@@ -2,6 +2,13 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/) 与 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 规范。
 
+## [1.4.1] - 2026-12-28
+
+### Fixed
+
+- 修复 `scripts/validate_wide_variants.py` 在 Python 3.12（Unicode 15.1）CI 环境下将 Unihan 18.0 新分配汉字误判为控制字符（`Cn`）的问题。
+- 统一 `data/provenance.json`、`NOTICE.txt` 与 `scripts/download_data.py` 输出为 LF 换行，确保 Windows 与 Linux 环境下 `export/manifest.json` 的字节数与 SHA-256 完全一致。
+
 ## [1.4.0] - 2026-12-28
 
 GPL-3.0 开源火星文词库底座扩容与下游消费契约版本：面向 Mojibox 等上游生成与破译还原项目，补齐现代高频非一级字、韩文谚文形近、官方宽召回异体表、345 条系统化谐音词组，并提供机器可读 `manifest.json`、预构建全词库分层反向索引 `reverse_index.json` 与搜狗/百度输入法短语导出。

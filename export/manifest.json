@@ -1,18 +1,18 @@
 {
   "project": "zang-ai-sans",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "license": "GPL-3.0-or-later",
   "repository": "https://github.com/vusiif/zang-ai-sans",
   "style_layer_isolation": true,
   "provenance": {
     "path": "data/provenance.json",
-    "bytes": 5360,
-    "sha256": "7af18f13575730f6cad58a6f5a1aa195471bd1d84b0dbccac3dda59003330bd3"
+    "bytes": 5235,
+    "sha256": "7e8ab58a30a38e62d3087bf6d6173865925dbb3eac3b73ae6c1dd7add924556c"
   },
   "notice": {
     "path": "NOTICE.txt",
-    "bytes": 5245,
-    "sha256": "5b1b95b93c1ead41e2bb9bf70245f5084fe05c0bbed249eae0edc1827fd08b38"
+    "bytes": 5162,
+    "sha256": "49ce74424f6ab6c72ed0d415ec3c368608a03b3b88b19a6ff000ed0e8945d442"
   },
   "dictionaries": [
     {

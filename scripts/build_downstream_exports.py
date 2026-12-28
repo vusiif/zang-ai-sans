@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 EXPORT = ROOT / "export"
 
-MANIFEST_VERSION = "1.4.0"
+MANIFEST_VERSION = "1.4.1"
 
 # 反向索引层级优先级（数字越小还原置信度越高）
 LAYER_PRIORITY = {

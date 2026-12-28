@@ -93,7 +93,8 @@ def main() -> int:
                     lo <= cp <= hi for lo, hi in _PUA_RANGES
                 ):
                     errors.append(f"L{lineno}: 含代理区/私用区字符: U+{cp:04X}")
-                if unicodedata.category(v)[0] in ("C", "Z"):
+                cat = unicodedata.category(v)
+                if cat in ("Cc", "Cf", "Cs", "Co") or cat[0] == "Z":
                     errors.append(f"L{lineno}: 含控制/空白字符: U+{cp:04X}")
 
             cats = [c for c in cats_s.split(",") if c]

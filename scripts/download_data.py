@@ -345,8 +345,8 @@ def main() -> None:
         "environment": env,
     }
     (DATA / "provenance.json").write_text(
-        json.dumps(prov, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (ROOT / "NOTICE.txt").write_text(build_notice(prov), encoding="utf-8")
+        json.dumps(prov, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    (ROOT / "NOTICE.txt").write_text(build_notice(prov), encoding="utf-8", newline="\n")
     print("\nwritten: data/provenance.json, NOTICE.txt, LICENSE")
     for r in records:
         print(f"  {r['id']:16s} {str(r['sha256'])[:16]}…  {r['file']}")
