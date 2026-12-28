@@ -1,6 +1,6 @@
 {
   "project": "zang-ai-sans",
-  "generated_at": "2026-12-27T07:36:09+00:00",
+  "generated_at": "2026-12-28T11:50:18+00:00",
   "generator": "scripts/download_data.py",
   "sources": [
     {
@@ -29,6 +29,20 @@
       "license": "Unicode License v3",
       "license_file": "data/licenses/unicode-license.txt",
       "copyright": "Copyright © 1991-2024 Unicode, Inc.（以许可文本为准）",
+      "notes": ""
+    },
+    {
+      "id": "cldr-zh",
+      "title": "Unicode CLDR 中文 Emoji 标注",
+      "purpose": "象形 Emoji 词库（emoji_dictionary.tsv）",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/3d0650797424d10f79250c6b951fcd1d748c3835/common/annotations/zh.xml",
+      "version": "commit 3d0650797424d10f79250c6b951fcd1d748c3835",
+      "file": "data/raw/cldr_annotations_zh.xml",
+      "sha256": "820de5034133077d2baa31464de0c91e748ae3c659880c2918bf6a55e560a282",
+      "bytes": 292459,
+      "license": "Unicode License v3",
+      "license_file": "data/licenses/unicode-license.txt",
+      "copyright": "Copyright © 1991-2026 Unicode, Inc.（以许可文本为准）",
       "notes": ""
     },
     {

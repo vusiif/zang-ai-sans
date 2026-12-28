@@ -1,0 +1,41 @@
+# compound_dictionary.tsv —— 合字火星文字库（2~3 字 -> 1 个合体字，GPL-3.0-or-later）
+# 独立于单字一对一主词库 own_dictionary.tsv；全部经 CHISE IDS 结构核验且 Windows 可显示
+# columns: 词组<TAB>合字<TAB>分类(negation/phrase/redup)<TAB>IDS<TAB>数据来源
+土土土	垚	redup	⿱土⿰土土	chise/ids @705448fa
+女女女	姦	redup	⿱女奻	chise/ids @705448fa
+小小小	尛	redup	⿱小⿰小小	chise/ids @705448fa
+心心心	惢	redup	⿱心⿰心心	chise/ids @705448fa
+毛毛毛	毳	redup	⿱毛㲎	chise/ids @705448fa
+水水水	淼	redup	⿱水沝	chise/ids @705448fa
+火火火	焱	redup	⿱火炏	chise/ids @705448fa
+牛牛牛	犇	redup	⿱牛牪	chise/ids @705448fa
+田田田	畾	redup	⿱田⿰田田	chise/ids @705448fa
+白白白	皛	redup	⿱白⿰白白	chise/ids @705448fa
+石石石	磊	redup	⿱石砳	chise/ids @705448fa
+金金金	鑫	redup	⿱金鍂	chise/ids @705448fa
+马马马	骉	redup	⿱马⿰马马	chise/ids @705448fa
+不大	奀	negation	⿱不大	chise/ids @705448fa
+不好	孬	negation	⿱不好	chise/ids @705448fa
+不正	歪	negation	⿱不正	chise/ids @705448fa
+不用	甭	negation	⿱不用	chise/ids @705448fa
+不要	嫑	negation	⿱不要	chise/ids @705448fa
+九日	旮	phrase	⿱九日	chise/ids @705448fa
+二心	忈	phrase	⿱二心	chise/ids @705448fa
+人人	仌	redup	⿱人人	chise/ids @705448fa
+勿用	甮	negation	⿱勿用	chise/ids @705448fa
+又又	㕛	redup	⿱又又	chise/ids @705448fa
+口口	吅	redup	⿰口口	chise/ids @705448fa
+合手	㧱	phrase	⿰合手	chise/ids @705448fa
+大小	夵	phrase	⿱大小	chise/ids @705448fa
+女女	奻	redup	⿰女女	chise/ids @705448fa
+好心	恏	phrase	⿱好心	chise/ids @705448fa
+山山	屾	redup	⿰山山	chise/ids @705448fa
+山水	汖	phrase	⿱山水	chise/ids @705448fa
+日日	昍	redup	⿰日日	chise/ids @705448fa
+明白	㿢	phrase	⿱明白	chise/ids @705448fa
+有心	㤫	phrase	⿱有心	chise/ids @705448fa
+水土	坔	phrase	⿱水土	chise/ids @705448fa
+水水	沝	redup	⿰水水	chise/ids @705448fa
+火火	炏	redup	⿰火火	chise/ids @705448fa
+真心	㥲	phrase	⿱真心	chise/ids @705448fa
+金木	鈢	phrase	⿰金木	chise/ids @705448fa

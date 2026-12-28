@@ -1,0 +1,69 @@
+# kana_dictionary.tsv —— 和风假名风格词库（GPL-3.0-or-later）
+# 独立风格层，与单字主词库 own_dictionary.tsv 互不冲突；含日语助词语义、草书借形与万叶假名正统字源
+# columns: 原字<TAB>假名候选（空格分隔）<TAB>分类(particle/cursive/etymology)<TAB>说明与出处
+的	の	particle	日语属格助词语义直通（草书字源：乃）
+和	と わ ワ	particle	日语并列助词と + 万叶假名字源（和→わ/ワ）
+与	と よ ヨ	particle	日语并列助词と + 万叶假名字源（與→よ/ヨ）
+也	も や ヤ	particle	日语副助词も + 万叶假名字源（也→や/ヤ）
+吗	か	particle	日语疑问终助词语义直通
+呢	ね	particle	日语确认语气终助词语义直通
+啊	あ	particle	日语感叹拟声词语义直通
+哦	お	particle	日语感叹拟声词语义直通
+嗯	ん	particle	日语应答拟声词语义直通
+好	ぬ	cursive	手写连笔草书借形（假名正统字源：奴）
+安	あ	etymology	万叶假名字源（草书：安→あ）
+阿	ア	etymology	万叶假名字源（楷书偏旁：阿→ア）
+以	い	etymology	万叶假名字源（草书：以→い）
+伊	イ	etymology	万叶假名字源（楷书偏旁：伊→イ）
+宇	う ウ	etymology	万叶假名字源（草书/楷书：宇→う/ウ）
+衣	え	etymology	万叶假名字源（草书：衣→え）
+江	エ	etymology	万叶假名字源（楷书偏旁：江→エ）
+于	お オ	etymology	万叶假名字源（於→お/オ）
+加	か カ	etymology	万叶假名字源（草书/楷书：加→か/カ）
+几	き キ	etymology	万叶假名字源（幾→き/キ）
+久	く ク	etymology	万叶假名字源（草书/楷书：久→く/ク）
+计	け	etymology	万叶假名字源（草书：計→け）
+介	ケ	etymology	万叶假名字源（楷书偏旁：介→ケ）
+己	こ コ	etymology	万叶假名字源（草书/楷书：己→こ/コ）
+左	さ	etymology	万叶假名字源（草书：左→さ）
+散	サ	etymology	万叶假名字源（楷书偏旁：散→サ）
+之	し シ	etymology	万叶假名字源（草书/楷书：之→し/シ）
+寸	す	etymology	万叶假名字源（草书：寸→す）
+须	ス	etymology	万叶假名字源（楷书偏旁：須→ス）
+世	せ セ	etymology	万叶假名字源（草书/楷书：世→せ/セ）
+曾	そ ソ	etymology	万叶假名字源（草书/楷书：曾→そ/ソ）
+太	た	etymology	万叶假名字源（草书：太→た）
+多	タ	etymology	万叶假名字源（楷书偏旁：多→タ）
+知	ち	etymology	万叶假名字源（草书：知→ち）
+千	チ	etymology	万叶假名字源（楷书变形：千→チ）
+川	つ ツ	etymology	万叶假名字源（草书/楷书：川→つ/ツ）
+天	て テ	etymology	万叶假名字源（草书/楷书：天→て/テ）
+止	と ト	etymology	万叶假名字源（草书/楷书：止→と/ト）
+奈	な ナ	etymology	万叶假名字源（草书/楷书：奈→な/ナ）
+仁	に	etymology	万叶假名字源（草书：仁→に）
+二	ニ	etymology	万叶假名字源（楷书：二→ニ）
+奴	ぬ ヌ	etymology	万叶假名字源（草书/楷书：奴→ぬ/ヌ）
+乃	の ノ	etymology	万叶假名字源（草书/楷书：乃→の/ノ）
+波	は	etymology	万叶假名字源（草书：波→は）
+八	ハ	etymology	万叶假名字源（楷书：八→ハ）
+比	ひ ヒ	etymology	万叶假名字源（草书/楷书：比→ひ/ヒ）
+不	ふ フ	etymology	万叶假名字源（草书/楷书：不→ふ/フ）
+部	へ ヘ	etymology	万叶假名字源（草书/楷书：部→へ/ヘ）
+保	ほ ホ	etymology	万叶假名字源（草书/楷书：保→ほ/ホ）
+末	ま マ	etymology	万叶假名字源（草书/楷书：末→ま/マ）
+美	み	etymology	万叶假名字源（草书：美→み）
+三	ミ	etymology	万叶假名字源（楷书：三→ミ）
+武	む	etymology	万叶假名字源（草书：武→む）
+女	め メ	etymology	万叶假名字源（草书/楷书：女→め/メ）
+毛	も モ	etymology	万叶假名字源（草书/楷书：毛→も/モ）
+由	ゆ ユ	etymology	万叶假名字源（草书/楷书：由→ゆ/ユ）
+良	ら ラ	etymology	万叶假名字源（草书/楷书：良→ら/ラ）
+利	り リ	etymology	万叶假名字源（草书/楷书：利→り/リ）
+留	る	etymology	万叶假名字源（草书：留→る）
+流	ル	etymology	万叶假名字源（楷书偏旁：流→ル）
+礼	れ レ	etymology	万叶假名字源（草书/楷书：礼→れ/レ）
+吕	ろ ロ	etymology	万叶假名字源（草书/楷书：呂→ろ/ロ）
+远	を	etymology	万叶假名字源（草书：遠→を）
+乎	ヲ	etymology	万叶假名字源（楷书偏旁：乎→ヲ）
+无	ん	etymology	万叶假名字源（草书：无→ん）
+尔	ン	etymology	万叶假名字源（楷书偏旁：尔→ン）

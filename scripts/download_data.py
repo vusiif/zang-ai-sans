@@ -39,6 +39,11 @@ UNIHAN_URLS = [
 ]
 UNIHAN_MEMBERS = ["Unihan_Readings.txt", "Unihan_Variants.txt"]
 CONFUSABLES_URLS = ["https://www.unicode.org/Public/security/latest/confusables.txt"]
+CLDR_COMMIT = "3d0650797424d10f79250c6b951fcd1d748c3835"
+CLDR_ZH_URLS = [
+    f"https://raw.githubusercontent.com/unicode-org/cldr/{CLDR_COMMIT}/common/annotations/zh.xml",
+    "https://raw.githubusercontent.com/unicode-org/cldr/main/common/annotations/zh.xml",
+]
 UNICODE_LICENSE_URLS = ["https://www.unicode.org/license.txt"]
 GPL3_URLS = ["https://www.gnu.org/licenses/gpl-3.0.txt"]
 OFL_URLS = [
@@ -208,7 +213,7 @@ def build_notice(prov: dict) -> str:
         return "\n".join(lines) + "\n"
 
     extra = "".join(block(i, sid) for i, sid in
-                    enumerate(["unihan", "confusables", "ids", "noto-font",
+                    enumerate(["unihan", "confusables", "cldr-zh", "ids", "noto-font",
                                "unicode-license", "gpl3", "ofl"], 1))
     env = prov.get("environment", {})
     return f"""\
@@ -256,13 +261,21 @@ def main() -> None:
                f"data/raw/Unihan/{m} ({sha256_file(UNIHAN_DIR / m)[:16]}…)"
                for m in UNIHAN_MEMBERS))
 
-    print("== 2/5 confusables ==")
+    print("== 2/6 confusables ==")
     url, _ = fetch_first(CONFUSABLES_URLS, RAW / "confusables.txt")
     record("confusables", "Unicode confusables.txt", "易混字符（补充源）",
            url, "latest（内容摘要为准）", RAW / "confusables.txt",
            "Unicode License v3",
            license_file="data/licenses/unicode-license.txt",
            copyright_line="Copyright © 1991-2024 Unicode, Inc.（以许可文本为准）")
+
+    print("== 3/6 Unicode CLDR zh.xml (Emoji 中文标注) ==")
+    cldr_url, _ = fetch_first(CLDR_ZH_URLS, RAW / "cldr_annotations_zh.xml")
+    record("cldr-zh", "Unicode CLDR 中文 Emoji 标注", "象形 Emoji 词库（emoji_dictionary.tsv）",
+           cldr_url, f"commit {CLDR_COMMIT}", RAW / "cldr_annotations_zh.xml",
+           "Unicode License v3",
+           license_file="data/licenses/unicode-license.txt",
+           copyright_line="Copyright © 1991-2026 Unicode, Inc.（以许可文本为准）")
 
     print("== 3/5 chise/ids ==")
     commit, lic_file = acquire_ids()
