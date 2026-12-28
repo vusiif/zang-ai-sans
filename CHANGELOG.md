@@ -2,6 +2,25 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/) 与 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 规范。
 
+## [1.4.0] - 2026-12-28
+
+GPL-3.0 开源火星文词库底座扩容与下游消费契约版本：面向 Mojibox 等上游生成与破译还原项目，补齐现代高频非一级字、韩文谚文形近、官方宽召回异体表、345 条系统化谐音词组，并提供机器可读 `manifest.json`、预构建全词库分层反向索引 `reverse_index.json` 与搜狗/百度输入法短语导出。
+
+### Added
+
+- **现代高频非一级字扩展单字词库**：新增 `pipeline/build_ext_dict.py`、`scripts/validate_ext_dict.py`、`own_dictionary_ext.tsv`、`own_dictionary_ext_sources.tsv` 与 `export/dictionary_ext.json`，覆盖 **350 字 / 1043 写法**（全部 100% 独占零歧义，补齐 `嗯、囧、怼、喵、嗨、靓、飙` 等高频非一级简体字）。
+- **韩文谚文形近词库**：新增 `pipeline/build_hangul.py`、`scripts/validate_hangul.py`、`hangul_dictionary.tsv` 与 `export/hangul_dictionary.json`，覆盖 **1601 字 / 2060 种谚文**（Noto Sans CJK IoU ≥ 0.40，复用上限 ≤ 3，标注需韩文字体回退环境）。
+- **宽召回官方异体 / 部首 / 兼容字对照表（破译专用）**：新增 `pipeline/build_wide_variants.py`、`scripts/validate_wide_variants.py`、`wide_variants.tsv` 与 `export/wide_variants.json`，汇总 Unihan 全量变体、`confusables.txt` 与 Unicode 官方 NFKC 康熙部首/兼容表意等价映射，覆盖 **2286 字 / 2915 变体对**。
+- **下游消费标准契约与输入法导出**：新增 `scripts/build_downstream_exports.py` 与 `scripts/validate_downstream.py`，输出：
+  - `export/manifest.json`：机器可读总目录（覆盖全部 **10 份独立词库 + 6 份导出** 的路径、方向、条数、字节数与 SHA-256）；
+  - `export/reverse_index.json`：预构建全词库分层反向索引（**11,021 单字键 + 3,855 词组/拆字/空耳键 + 38 合字键**），按层级置信度与字频排序，供上游破译器 `O(1)` 查表；
+  - `export/sogou_phrases.ini` & `export/baidu_phrases.txt`：各 **8020 条**搜狗与百度输入法自定义短语。
+
+### Changed
+
+- **词组级谐音 / 空耳 / 数字密码大幅扩容**：`pipeline/build_pun.py` 与 `pun_dictionary.tsv` 词组条目由 115 条扩至 **345 条**（中英空耳 72 + 口语谐音 183 + 数字密码 90，含 220 条 Unihan 单字音译共 **565 条**），同步重建 `export/preview.html`。
+- **CI 校验扩展至 16 道门禁**：`.github/workflows/ci.yml` 新增扩展单字、谚文、宽召回异体与下游消费契约校验。
+
 ## [1.3.0] - 2026-12-28
 
 10 层全能火星文组合工坊版本：新增谐音空耳、拼音首字母缩写、汉字乱序可读体、Unicode 英数花体与颜文字/对称网名包装 5 大独立风格层，并将组合转换器与纯本地离线 HTML 工坊升级至 **10 大风格层 × 12 套预设**。

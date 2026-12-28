@@ -29,6 +29,15 @@ jobs:
       - name: Validate dictionary and sources
         run: python scripts/validate_dictionary.py own_dictionary.tsv --sources own_dictionary_sources.tsv
 
+      - name: Validate extended non-L1 dictionary
+        run: python scripts/validate_ext_dict.py
+
+      - name: Validate Hangul dictionary
+        run: python scripts/validate_hangul.py
+
+      - name: Validate wide-recall variants
+        run: python scripts/validate_wide_variants.py
+
       - name: Check export consistency
         run: python scripts/check_exports.py
 
@@ -52,6 +61,9 @@ jobs:
 
       - name: Test text FX (typoglycemia, fancy fonts, packaging)
         run: python scripts/test_text_fx.py
+
+      - name: Validate downstream manifest, reverse index, and IME exports
+        run: python scripts/validate_downstream.py
 
       - name: Smoke test converter CLI
         run: |

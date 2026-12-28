@@ -1,7 +1,7 @@
 # 交接文档（HANDOVER.md）
 
 > 面向对象：接手本仓库的工程师 / AI agent
-> 更新：2026-12-28 ｜ 当前状态：main @ v1.3.0 ｜ 共 **10 大独立风格层**
+> 更新：2026-12-28 ｜ 当前状态：main @ v1.4.0 ｜ 共 **10 份独立词库 + 下游契约**
 
 ---
 
@@ -25,7 +25,7 @@
 | 生僻分级（按种类） | GB2312 区外 6447 / 二级字 868 / **一级字 0** |
 | 导出 | opencc 3749 行 ｜ json 3749 键 ｜ rime 8257 条目（v1.2） |
 | 还原性（`reversibility_report.py`） | 写法唯一还原 90.55%（歧义 9.45%）｜ 条目唯一 82.14% ｜ 字频加权首选 94.18% |
-| 独立风格扩展层（互不冲突） | 拆字 2562 ｜ 合字 38 ｜ 假名 66+`々` ｜ Emoji 854 ｜ 谐音空耳 335 ｜ 拼音缩写 80+3755 首字母 ｜ 乱序体 ｜ 英数花体 6 套 ｜ 花纹 15 种 ｜ 颜文字/网名框 ｜ `export/preview.html` |
+| 独立风格扩展层（互不冲突） | 扩展非一级字 350 ｜ 谚文 1601 ｜ 宽召回异体 2286（2915 对） ｜ 拆字 2562 ｜ 合字 38 ｜ 假名 66+`々` ｜ Emoji 854 ｜ 谐音空耳 565（345 词+220 字） ｜ 拼音缩写 80+3755 首字母 ｜ `export/manifest.json` + `export/reverse_index.json` + 搜狗/百度短语 |
 
 **核心交付**（入库）：
 
@@ -208,10 +208,13 @@ python scripts/check_pool.py
 7. ✅ 还原性报告：新增 `scripts/reversibility_report.py`（反向索引 + 写法/条目/字频加权歧义率量化）与 `scripts/sync_sources.py`（来源表自动同步）
 
 **三、功能扩展（按需）**
-8. 谚文单独词典 `own_dictionary_hangul.tsv`
+8. ✅ 谚文单独词典（`pipeline/build_hangul.py` → `hangul_dictionary.tsv` 1601 字 / 2060 谚文，`scripts/validate_hangul.py`）
 9. ✅ 静态预览网页（`scripts/build_preview.py` → `export/preview.html`，单文件零外链）
-10. 搜狗/百度输入法格式（扩 `export_formats.py`）
-11. 词组级火星文新管线（mars.md 已预留）
+10. ✅ 搜狗/百度输入法格式（`scripts/build_downstream_exports.py` → `export/sogou_phrases.ini`、`export/baidu_phrases.txt`）
+11. ✅ 词组级火星文新管线（`pun_dictionary.tsv` 已扩至 345 词组 + 220 单字，`abbrev_dictionary.tsv` 80 词组）
+12. ✅ 现代高频非一级字扩展词库（`pipeline/build_ext_dict.py` → `own_dictionary_ext.tsv` 350 字 / 1043 写法，`scripts/validate_ext_dict.py`）
+13. ✅ 宽召回官方异体/部首/兼容字对照表（`pipeline/build_wide_variants.py` → `wide_variants.tsv` 2286 字 / 2915 对，`scripts/validate_wide_variants.py`）
+14. ✅ 下游消费标准契约（`export/manifest.json` + 预构建全词库分层反向索引 `export/reverse_index.json`，`scripts/validate_downstream.py`）
 12. ✅ 分级拆字词库（`pipeline/build_split.py` → `split_dictionary.tsv` 2562 条：1175 纯字 + 1387 偏旁，`scripts/validate_split.py` 校验，独立不污染主词库）
 13. ✅ Unicode 字符花纹引擎与组合 CLI（`pipeline/decorations.py` + `scripts/convert.py`，15 种 Windows 字体实测花纹 + 10 种饰框 + 7 种组合预设，支持单字/拆字/Emoji/花纹自由叠加，花纹自动跳过 Emoji 防错位）
 14. ✅ 象形 Emoji 词库（`pipeline/build_emoji.py` 基于 Unicode CLDR `zh.xml` 官方标注 → `emoji_dictionary.tsv` 854 条：762 词组 + 92 单字，叠词如 `星星→⭐⭐`，`scripts/validate_emoji.py` 校验）

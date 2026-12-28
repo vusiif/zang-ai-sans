@@ -19,7 +19,7 @@
 
 ---
 
-## 词库指标（v1.3.0）
+## 词库指标（v1.4.0）
 
 | 指标 | 数值 |
 | :--- | :--- |
@@ -30,7 +30,7 @@
 | 写法级唯一还原率 | **90.55%**（歧义率 9.45%；字频加权首选 94.18%） |
 | 来源类型（按写法） | 形近 2824 / 异体 2017 / 加偏旁 1679 / 换偏旁 800 / 谐音 744 |
 | 生僻分级（按种类） | GB2312 区外 6447 / 二级字 868 / **一级字 0** |
-| 独立风格扩展层（互不冲突） | 拆字 **2562** ｜ 合字 **38** ｜ 假名 **66**+`々` ｜ Emoji **854** ｜ 谐音空耳 **335** ｜ 拼音缩写 **80**+3755 首字母 ｜ 乱序体 ｜ 英数花体 **6** 套 ｜ 花纹 **15** 种 ｜ 颜文字/网名框 |
+| 独立风格扩展层（互不冲突） | 扩展非一级字 **350** ｜ 韩文谚文 **1601** ｜ 宽召回异体 **2286**（2915 对） ｜ 拆字 **2562** ｜ 合字 **38** ｜ 假名 **66**+`々` ｜ Emoji **854** ｜ 谐音空耳 **565**（345 词+220 字） ｜ 拼音缩写 **80**+3755 首字母 ｜ 乱序体 / 英数花体 / 花纹 / 颜文字 |
 
 ---
 
@@ -40,9 +40,15 @@
 | :--- | :--- | :--- |
 | [`own_dictionary.tsv`](own_dictionary.tsv) | **主词库**（UTF-8 无 BOM，`原字<TAB>写法1 写法2`，`#` 开头为注释） | 3749 行 |
 | [`own_dictionary_sources.tsv`](own_dictionary_sources.tsv) | **逐条溯源表**（`原字<TAB>写法<TAB>来源类型<TAB>数据来源及版本`） | 8064 行 |
+| [`own_dictionary_ext.tsv`](own_dictionary_ext.tsv) | **现代高频非一级字扩展词库**（含 `own_dictionary_ext_sources.tsv` 与 `export/dictionary_ext.json`，补齐 `嗯、囧、怼、喵、嗨、靓、飙` 等） | 350 行 / 1043 写法 |
+| [`hangul_dictionary.tsv`](hangul_dictionary.tsv) | **韩文谚文形近词库**（`export/hangul_dictionary.json`，Noto IoU≥0.40，需韩文字体环境） | 1601 行 / 2060 谚文 |
+| [`wide_variants.tsv`](wide_variants.tsv) | **宽召回官方异体 / 部首 / 兼容字对照表**（`export/wide_variants.json`，专供下游破译还原提召回） | 2286 行 / 2915 变体对 |
+| [`export/manifest.json`](export/manifest.json) | **机器可读总契约清单**（全部 10 份词库与 6 份导出路径、方向、条数与 SHA-256，供下游程序一键加载校验） | 总索引 JSON |
+| [`export/reverse_index.json`](export/reverse_index.json) | **全词库分层预构建反向索引**（`写法/词组 -> [{orig, layer, rank, freq}]`，专供破译还原 O(1) 查表） | 反向索引 JSON |
 | [`export/opencc_dict.txt`](export/opencc_dict.txt) | **OpenCC 文本词典**（无注释，与主词库逐行一致） | 3749 行 |
 | [`export/dictionary.json`](export/dictionary.json) | **JSON 映射表**（`{"原字": ["写法1", ...]}`，UTF-8 原文） | 3749 键 |
 | [`export/zang_ai_sans.dict.yaml`](export/zang_ai_sans.dict.yaml) | **Rime 输入法词典**（原字无调拼音 + 推荐度权重，支持多音字） | 8257 条目 |
+| [`export/sogou_phrases.ini`](export/sogou_phrases.ini) / [`export/baidu_phrases.txt`](export/baidu_phrases.txt) | **搜狗 / 百度输入法自定义短语** | 8020 条 |
 | [`split_dictionary.tsv`](split_dictionary.tsv) | **分级拆字词库**（1 → 2~3 字，独立于单字主词库，基于 CHISE IDS） | 2562 条（1175 纯字 + 1387 偏旁） |
 | [`export/split_dictionary.json`](export/split_dictionary.json) | **拆字 JSON 映射**（`{"pure": ..., "radical": ...}`） | 2562 键 |
 | [`compound_dictionary.tsv`](compound_dictionary.tsv) | **合字词库**（2~3 字 → 1 个合体字，如 `不好→孬`、`不要→嫑`、`不用→甭`） | 38 条 |
@@ -51,8 +57,8 @@
 | [`export/kana_dictionary.json`](export/kana_dictionary.json) | **和风假名 JSON 映射**（`{"particle": ..., "cursive": ..., "etymology": ...}`） | 66 键 |
 | [`emoji_dictionary.tsv`](emoji_dictionary.tsv) | **象形 Emoji 词库**（基于 Unicode CLDR 官方中文标注，如 `星星→⭐⭐`、`月亮→🌙`） | 854 条（762 词组 + 92 单字） |
 | [`export/emoji_dictionary.json`](export/emoji_dictionary.json) | **象形 Emoji JSON 映射**（`{"phrase": ..., "char": ...}`） | 854 键 |
-| [`pun_dictionary.tsv`](pun_dictionary.tsv) | **谐音梗 / 中英空耳 / 数字密码词库**（如 `大步流星→W星`、`看看你的→cancanneed`、`我爱你→520` + Unihan 单字音译） | 335 条（115 词组 + 220 单字） |
-| [`export/pun_dictionary.json`](export/pun_dictionary.json) | **谐音梗 JSON 映射**（`chinglish` / `slang` / `num` / `char_phonetic`） | 335 键 |
+| [`pun_dictionary.tsv`](pun_dictionary.tsv) | **谐音梗 / 中英空耳 / 数字密码词库**（如 `大步流星→W星`、`看看你的→cancanneed`、`我爱你→520` + Unihan 单字音译） | 565 条（345 词组 + 220 单字） |
+| [`export/pun_dictionary.json`](export/pun_dictionary.json) | **谐音梗 JSON 映射**（`chinglish` / `slang` / `num` / `char_phonetic`） | 565 键 |
 | [`abbrev_dictionary.tsv`](abbrev_dictionary.tsv) | **拼音首字母黑话缩写词库**（Unihan 核验，如 `笑死我了→xswl`、`永远的神→yyds`） | 80 词组 |
 | [`export/abbrev_dictionary.json`](export/abbrev_dictionary.json) | **拼音缩写 JSON 映射**（80 词组 + 全量 3755 一级字首字母表） | 80 词 + 3755 字 |
 | [`export/preview.html`](export/preview.html) | **本地单文件交互预览工坊**（零外链，支持全部 10 大风格层与 12 套预设实时自由组合） | 单文件离线 HTML |
@@ -121,6 +127,9 @@ python scripts/convert.py "不要说不好，好想和你一起看星星" --pres
 
 ```bash
 python scripts/validate_dictionary.py own_dictionary.tsv --sources own_dictionary_sources.tsv
+python scripts/validate_ext_dict.py
+python scripts/validate_hangul.py
+python scripts/validate_wide_variants.py
 python scripts/check_exports.py
 python scripts/validate_split.py
 python scripts/validate_compound.py
@@ -129,6 +138,7 @@ python scripts/validate_kana.py
 python scripts/validate_pun.py
 python scripts/validate_abbrev.py
 python scripts/test_text_fx.py
+python scripts/validate_downstream.py
 python scripts/reversibility_report.py
 ```
 
