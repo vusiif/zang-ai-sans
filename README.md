@@ -13,22 +13,23 @@
 | 的 | `啲` `菂` `旳` | 加偏旁 / 异体 |
 | 我 | `㧴` `䄉` `䂺` | 加偏旁 / 谐音 |
 | 你 | `伱` `沵` `㩘` | 异体 / 形近 / 谐音 |
-| 有 | `冇` `㤢` `㤫` | 形近 / 加偏旁 |
-| 这 | `這` `迚` | 异体 / 换偏旁 |
+| 人 | `⼈` `亻` `λ` | 形近 / 跨语种符号 |
+| 中 | `Ф` `Φ` `㕜` | 跨语种符号 / 形近 |
 | 说 | `說` `説` `涚` | 异体 / 形近 |
 
 ---
 
-## 词库指标（v1.0.0）
+## 词库指标（v1.1.0）
 
 | 指标 | 数值 |
 | :--- | :--- |
-| 覆盖原字 | **3689 / 3755**（GB2312 一级字，跳过 66 字） |
-| 写法总数 / 去重种类 | **7434 / 6740** |
-| 每字写法数 | 1 个：575 ｜ 2 个：2483 ｜ 3 个：631 |
-| 写法复用控制 | 独占：6102 ｜ 2 字共用：582 ｜ 3 字共用：56 ｜ **>3：0** |
-| 来源类型（按写法） | 形近 2528 / 异体 1980 / 加偏旁 1616 / 谐音 682 / 换偏旁 628 |
-| 生僻分级（按种类） | GB2312 区外 5955 / 二级字 785 / **一级字 0** |
+| 覆盖原字 | **3749 / 3755**（GB2312 一级字，覆盖率 99.84%，跳过 6 字） |
+| 写法总数 / 去重种类 | **8064 / 7314** |
+| 每字写法数 | 1 个：96 ｜ 2 个：2991 ｜ 3 个：662 |
+| 写法复用控制 | 独占：6623 ｜ 2 字共用：632 ｜ 3 字共用：59 ｜ **>3：0** |
+| 写法级唯一还原率 | **90.55%**（歧义率 9.45%；字频加权首选 94.18%） |
+| 来源类型（按写法） | 形近 2825 / 异体 2017 / 加偏旁 1678 / 换偏旁 800 / 谐音 744 |
+| 生僻分级（按种类） | GB2312 区外 6445 / 二级字 869 / **一级字 0** |
 
 ---
 
@@ -36,11 +37,11 @@
 
 | 文件 | 格式与说明 | 规模 |
 | :--- | :--- | :--- |
-| [`own_dictionary.tsv`](own_dictionary.tsv) | **主词库**（UTF-8 无 BOM，`原字<TAB>写法1 写法2`，`#` 开头为注释） | 3689 行 |
-| [`own_dictionary_sources.tsv`](own_dictionary_sources.tsv) | **逐条溯源表**（`原字<TAB>写法<TAB>来源类型<TAB>数据来源及版本`） | 7434 行 |
-| [`export/opencc_dict.txt`](export/opencc_dict.txt) | **OpenCC 文本词典**（无注释，与主词库逐行一致） | 3689 行 |
-| [`export/dictionary.json`](export/dictionary.json) | **JSON 映射表**（`{"原字": ["写法1", ...]}`，UTF-8 原文） | 3689 键 |
-| [`export/zang_ai_sans.dict.yaml`](export/zang_ai_sans.dict.yaml) | **Rime 输入法词典**（原字无调拼音 + 推荐度权重，支持多音字） | 7619 条目 |
+| [`own_dictionary.tsv`](own_dictionary.tsv) | **主词库**（UTF-8 无 BOM，`原字<TAB>写法1 写法2`，`#` 开头为注释） | 3749 行 |
+| [`own_dictionary_sources.tsv`](own_dictionary_sources.tsv) | **逐条溯源表**（`原字<TAB>写法<TAB>来源类型<TAB>数据来源及版本`） | 8064 行 |
+| [`export/opencc_dict.txt`](export/opencc_dict.txt) | **OpenCC 文本词典**（无注释，与主词库逐行一致） | 3749 行 |
+| [`export/dictionary.json`](export/dictionary.json) | **JSON 映射表**（`{"原字": ["写法1", ...]}`，UTF-8 原文） | 3749 键 |
+| [`export/zang_ai_sans.dict.yaml`](export/zang_ai_sans.dict.yaml) | **Rime 输入法词典**（原字无调拼音 + 推荐度权重，支持多音字） | 8257 条目 |
 
 ### 快速使用示例
 
@@ -82,11 +83,12 @@ print(converted)  # 㧴咊伱說
 
 ## 本地校验与从零重建
 
-### 日常校验（仅依赖仓库已提交文件，CI 同步运行）
+### 日常校验与还原性报告（仅依赖仓库已提交文件，CI 同步运行）
 
 ```bash
 python scripts/validate_dictionary.py own_dictionary.tsv --sources own_dictionary_sources.tsv
 python scripts/check_exports.py
+python scripts/reversibility_report.py
 ```
 
 ### 从零重建候选池与导出
@@ -122,8 +124,8 @@ python scripts/check_exports.py
 
 ```text
 zang-ai-sans/
-├── own_dictionary.tsv          # 主词库（3689 条）
-├── own_dictionary_sources.tsv  # 逐条来源记录（7434 条）
+├── own_dictionary.tsv          # 主词库（3749 条）
+├── own_dictionary_sources.tsv  # 逐条来源记录（8064 条）
 ├── export/                     # OpenCC / JSON / Rime 导出产物
 ├── pipeline/                   # 四维候选池与初选分配管线
 ├── scripts/                    # 下载、字表、精筛工作表、合并、校验与导出脚本
