@@ -27,12 +27,17 @@ if str(ROOT) not in sys.path:
 
 from pipeline.rarity import (  # noqa: E402
     SEMANTIC_INVERSION_PAIRS,
+    homoglyph_orig_collision,
     is_homoglyph,
     is_nfc_stable,
+    is_vulgar,
+    load_top_freq_origs,
+    other_orig_trad_targets,
 )
 
 _PPA = ((0xE000, 0xF8FF), (0xF0000, 0xFFFFD), (0x100000, 0x10FFFD))
 MAX_REUSE = 3
+TOP_FREQ_EXCLUSIVE = 500
 
 
 def _load_chars(name: str) -> set[str]:
@@ -90,9 +95,11 @@ def main() -> int:
         if is_main_dict
         else (set(), [])
     )
+    all_core_origs = level1 | ext_origs
 
     seen_at: dict[str, int] = {}
     entries: list[tuple[str, str]] = []
+    orig_writings: dict[str, list[str]] = {}
     owners: dict[str, list[str]] = {}
     combined_owners: dict[str, list[str]] = {}
     for eo, ew in ext_pairs:
@@ -132,6 +139,19 @@ def main() -> int:
                 errors.append(f"L{lineno}: 写法与原字相同: {w}")
             if is_homoglyph(orig, w):
                 errors.append(f"L{lineno}: 写法与原字视觉同形: {orig}->{w} (U+{cp:04X})")
+            else:
+                h_col = homoglyph_orig_collision(orig, w, all_core_origs)
+                if h_col is not None:
+                    errors.append(
+                        f"L{lineno}: 写法与另一常用原字视觉同形: {orig}->{w} (U+{cp:04X} ≈ {h_col})"
+                    )
+            trad_hits = other_orig_trad_targets(orig, w, all_core_origs)
+            if trad_hits:
+                errors.append(
+                    f"L{lineno}: 写法为另一常用原字的繁体: {orig}->{w} (简体={''.join(trad_hits)})"
+                )
+            if is_vulgar(w):
+                errors.append(f"L{lineno}: 写法命中粗俗/不雅字黑名单: {orig}->{w}")
             if not is_nfc_stable(w):
                 errors.append(
                     f"L{lineno}: 写法非 NFC 规范形式: {orig}->{w} (U+{cp:04X} -> {unicodedata.normalize('NFC', w)})"
@@ -147,6 +167,7 @@ def main() -> int:
             entries.append((orig, w))
             owners.setdefault(w, []).append(orig)
             combined_owners.setdefault(w, []).append(orig)
+        orig_writings[orig] = ws
         wc_dist[len(ws)] += 1
 
     for w, os_ in sorted(owners.items()):
@@ -159,6 +180,23 @@ def main() -> int:
                 errors.append(
                     f"跨库写法 {w} 在主/扩展词库合计被 {len(os_)} 个原字共用（上限 {MAX_REUSE}）: "
                     f"{', '.join(os_)}"
+                )
+
+    if is_main_dict:
+        top_origs = load_top_freq_origs(TOP_FREQ_EXCLUSIVE, set(orig_writings))
+        for top_o in top_origs:
+            ws_top = orig_writings.get(top_o)
+            if not ws_top:
+                continue
+            first_w = ws_top[0]
+            others = [
+                o for o in combined_owners.get(first_w, ())
+                if o != top_o
+            ]
+            if others:
+                errors.append(
+                    f"前 {TOP_FREQ_EXCLUSIVE} 高频字首写法被共用: "
+                    f"{top_o}->{first_w} 同时被 {', '.join(others)} 使用"
                 )
 
     type_dist: Counter[str] = Counter()

@@ -42,6 +42,7 @@ HOMOGLYPH_EXTRA_PAIRS: frozenset[tuple[str, str]] = frozenset(
         ("长", "\u2ed3"),  # ⻓
         ("门", "\u2ed4"),  # ⻔
         ("青", "\u2ed8"),  # ⻘
+        ("韦", "\u2ed9"),  # ⻙
         ("页", "\u2eda"),  # ⻚
         ("风", "\u2edb"),  # ⻛
         ("飞", "\u2edc"),  # ⻜
@@ -59,6 +60,9 @@ HOMOGLYPH_EXTRA_PAIRS: frozenset[tuple[str, str]] = frozenset(
     }
 )
 
+# 反向索引：非 NFKC 同形写法 -> 对应标准原字
+HOMOGLYPH_TO_CANONICAL: dict[str, str] = {w: o for o, w in HOMOGLYPH_EXTRA_PAIRS}
+
 # 已知语义完全反转的禁忌对（应走合字词库，不得进单字正向替换）
 SEMANTIC_INVERSION_PAIRS: frozenset[tuple[str, str]] = frozenset(
     {
@@ -66,6 +70,47 @@ SEMANTIC_INVERSION_PAIRS: frozenset[tuple[str, str]] = frozenset(
         ("有", "冇"),
     }
 )
+
+# 明确粗俗或不雅的生僻字黑名单（正向生成禁用；合法异体如 奸→姦 不在其中）
+VULGAR_CHARS: frozenset[str] = frozenset({"肏", "屌", "膣"})
+
+
+def _load_trad_to_simp(path: Path) -> dict[str, frozenset[str]]:
+    out: dict[str, frozenset[str]] = {}
+    if not path.exists():
+        return out
+    for ln in path.read_text(encoding="utf-8").splitlines():
+        if not ln or ln.startswith("#"):
+            continue
+        parts = ln.split("\t")
+        if len(parts) == 2 and parts[0] and parts[1]:
+            out[parts[0]] = frozenset(parts[1].split(" "))
+    return out
+
+
+def _load_core_origs() -> frozenset[str]:
+    origs = set(LEVEL1)
+    ext_path = ROOT / "own_dictionary_ext.tsv"
+    if ext_path.exists():
+        for ln in ext_path.read_text(encoding="utf-8").splitlines():
+            if ln and not ln.startswith("#"):
+                f = ln.split("\t")
+                if len(f) == 2 and len(f[0]) == 1:
+                    origs.add(f[0])
+    return frozenset(origs)
+
+
+TRAD_TO_SIMP: dict[str, frozenset[str]] = _load_trad_to_simp(
+    ROOT / "data" / "trad_to_simp.tsv"
+)
+ALL_CORE_ORIGS: frozenset[str] = _load_core_origs()
+
+
+def homoglyph_canonical(ch: str) -> str:
+    """将部首/兼容/同形字归一到对应的标准原字（若无映射返回 NFKC(ch)）。"""
+    if ch in HOMOGLYPH_TO_CANONICAL:
+        return HOMOGLYPH_TO_CANONICAL[ch]
+    return unicodedata.normalize("NFKC", ch)
 
 
 def is_homoglyph(orig: str, ch: str) -> bool:
@@ -75,6 +120,65 @@ def is_homoglyph(orig: str, ch: str) -> bool:
     if unicodedata.normalize("NFKC", ch) == orig:
         return True
     return (orig, ch) in HOMOGLYPH_EXTRA_PAIRS
+
+
+def homoglyph_orig_collision(
+    orig: str,
+    ch: str,
+    all_origs: set[str] | frozenset[str] | None = None,
+) -> str | None:
+    """若写法经 NFKC/同形映射后落入原字集合（含原字本身或另一常用原字），返回撞到的原字。"""
+    if ch == orig:
+        return orig
+    orig_set = ALL_CORE_ORIGS if all_origs is None else all_origs
+    canon = homoglyph_canonical(ch)
+    if canon != ch and canon in orig_set:
+        return canon
+    return None
+
+
+def other_orig_trad_targets(
+    orig: str,
+    ch: str,
+    all_origs: set[str] | frozenset[str] | None = None,
+) -> list[str]:
+    """若写法（或经 NFKC/部首归一后的字）是另一常用原字的繁体，返回命中的原字列表。"""
+    orig_set = ALL_CORE_ORIGS if all_origs is None else all_origs
+    canon = homoglyph_canonical(ch)
+    hits: set[str] = set()
+    for probe in (ch, canon):
+        for s in TRAD_TO_SIMP.get(probe, ()):
+            if s != orig and s in orig_set:
+                hits.add(s)
+    return sorted(hits)
+
+
+def is_vulgar(ch: str) -> bool:
+    """判定写法是否命中粗俗/不雅字黑名单。"""
+    return ch in VULGAR_CHARS
+
+
+def load_top_freq_origs(
+    limit: int = 500,
+    valid_origs: set[str] | frozenset[str] | None = None,
+) -> list[str]:
+    """按 char_freq.tsv 降序返回前 N 个高频主词库原字。"""
+    p = ROOT / "char_freq.tsv"
+    if not p.exists():
+        return []
+    allowed = LEVEL1 if valid_origs is None else valid_origs
+    out: list[str] = []
+    seen: set[str] = set()
+    for ln in p.read_text(encoding="utf-8").splitlines():
+        if not ln or ln.startswith("#"):
+            continue
+        ch = ln.split("\t")[0]
+        if ch in allowed and ch not in seen:
+            seen.add(ch)
+            out.append(ch)
+            if len(out) >= limit:
+                break
+    return out
 
 
 def is_nfc_stable(ch: str) -> bool:
@@ -98,15 +202,22 @@ def rarity_rank(ch: str) -> int | None:
 
 
 def check_writing(orig: str, ch: str) -> int | None:
-    """写法合法性 + 生僻方向 + NFC 稳定 + 非同形检查。
+    """写法合法性 + 生僻方向 + NFC 稳定 + 非同形 + 非他字繁体 + 非粗俗检查。
 
     合法返回生僻等级（0=区外 / 1=二级字）；不合法返回 None：
-    非单字符、与原字同形、NFC 不稳定、私用区、代理区、一级字、语义反转对。
+    非单字符、与任意原字同形、是另一常用原字繁体、粗俗黑名单、NFC 不稳定、
+    私用区、代理区、一级字、语义反转对。
     """
     if not isinstance(ch, str) or len(ch) != 1:
         return None
     cp = ord(ch)
     if ch == orig or is_homoglyph(orig, ch):
+        return None
+    if homoglyph_orig_collision(orig, ch) is not None:
+        return None
+    if other_orig_trad_targets(orig, ch):
+        return None
+    if is_vulgar(ch):
         return None
     if not is_nfc_stable(ch):
         return None
