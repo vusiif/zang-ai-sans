@@ -1,7 +1,7 @@
 # 交接文档（HANDOVER.md）
 
 > 面向对象：接手本仓库的工程师 / AI agent
-> 更新：2026-12-28 ｜ 当前状态：main @ 5 commits，已推送 ｜ 词库 **3689 条**
+> 更新：2026-12-28 ｜ 当前状态：main @ v1.0.0 ｜ 词库 **3689 条**
 
 ---
 
@@ -139,6 +139,7 @@ python scripts/export_formats.py               # → export/
 
 ```powershell
 python scripts/validate_dictionary.py own_dictionary.tsv --sources own_dictionary_sources.tsv
+python scripts/check_exports.py
 python scripts/check_pool.py
 ```
 
@@ -193,11 +194,10 @@ python scripts/check_pool.py
 
 ## 10. 路线图（按优先级）
 
-**一、收尾（建议先做）**
-1. `README.md` —— 仓库门面（简介/格式/重建步骤/合规摘要）
-2. `CHANGELOG.md` + `git tag -a v1.0.0` —— 版本契约
-3. GitHub Actions —— push 时跑 `validate_dictionary`（基础检查只依赖已提交文件）
-   + OpenCC/JSON 一致性；池内校验需 candidates/，写进本地步骤文档
+**一、收尾（已完成）**
+1. ✅ `README.md` —— 仓库门面（简介/格式/重建步骤/合规摘要）
+2. ✅ `CHANGELOG.md` + `git tag -a v1.0.0` —— 版本契约
+3. ✅ GitHub Actions（`.github/workflows/ci.yml`）—— push/PR 自动跑 `validate_dictionary` + `scripts/check_exports.py`（OpenCC/JSON/Rime 一致性）+ Python 语法检查；池内校验需 `candidates/`，已写入 `README.md` 本地步骤
 
 **二、质量二审**
 4. 66 跳过字扩池重捞（top10→top20 再试一轮）
