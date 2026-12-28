@@ -1,6 +1,6 @@
 ---
 name: zang_ai_sans
-version: "1.1"
+version: "1.2"
 sort: original
 use_preset_vocabulary: false
 ...
@@ -163,8 +163,8 @@ use_preset_vocabulary: false
 為	wei	30
 爲	wei	20
 ヵ	wei	10
-孬	hao	30
-奷	hao	20
+恏	hao	30
+䒵	hao	20
 㚥	hao	10
 㠯	yi	30
 㕽	yi	20

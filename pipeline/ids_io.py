@@ -56,6 +56,7 @@ class IdsIndex:
     换偏旁：swap[(算符, 位数, 被换位, 其余位置)] = 合体字集合。"""
 
     def __init__(self) -> None:
+        self.op_set = OP_SET
         self.ids_of: dict[str, list[str]] = {}
         self.contains: dict[str, dict[str, int]] = defaultdict(dict)
         self.swap: dict[tuple, set[str]] = defaultdict(set)
