@@ -1,0 +1,33 @@
+name: Validate Dictionary
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check Python script syntax
+        run: python -m py_compile gen_chars.py scripts/*.py pipeline/*.py
+
+      - name: Validate dictionary and sources
+        run: python scripts/validate_dictionary.py own_dictionary.tsv --sources own_dictionary_sources.tsv
+
+      - name: Check export consistency
+        run: python scripts/check_exports.py
