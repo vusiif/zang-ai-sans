@@ -1,0 +1,2290 @@
+# wide_variants.tsv —— 宽召回官方异体字/部首/兼容等价表（GPL-3.0-or-later）
+# 用途：面向下游解码与文本归一化的高召回对照表（方向严格为 GB2312 一级字 -> 非一级字官方变体）
+# 官方数据源：Unihan 18.0.0 (Unihan_Variants.txt)、Unicode confusables.txt、Unicode 17.0.0 NFKC
+# columns: 原字<TAB>变体集合(空格分隔)<TAB>来源类别集合(逗号分隔)<TAB>数据来源
+的	旳	unihan_semantic	Unihan 18.0.0
+一	弌 ⼀ ㊀ 🈩 ㆒	unihan_semantic,nfkc_kangxi,nfkc_enclosed_cjk,nfkc_other_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+了	瞭 𠄐 了	unihan_traditional,unihan_spoofing,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+不	不	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+有	㊒ 🈶	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+人	亻 ⼈ ㆟	unihan_semantic,confusable,nfkc_kangxi,nfkc_other_cjk	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+这	這	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+他	牠	unihan_semantic	Unihan 18.0.0
+们	們	unihan_traditional	Unihan 18.0.0
+来	來	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+个	個 箇	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+上	㆖ ㊤	confusable,nfkc_enclosed_cjk,nfkc_other_cjk	Unicode confusables.txt; Unicode 17.0.0 NFKC
+地	㆞	nfkc_other_cjk	Unicode 17.0.0 NFKC
+大	⼤	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+著	螫 著 著	unihan_specialized_semantic,unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+着	着	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+你	伱 妳 祢 袮 你	unihan_semantic,unihan_specialized_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+说	說 説	unihan_traditional	Unihan 18.0.0
+和	咊 龢	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+里	裏 裡 ⾥ 里	unihan_traditional,confusable,nfkc_kangxi,nfkc_cjk_compat	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+么	幺 麼 麽	unihan_traditional,unihan_semantic	Unihan 18.0.0
+子	⼦	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+那	𮷩	unihan_spoofing	Unihan 18.0.0
+得	🉐	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+会	會	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+时	時 旹	unihan_traditional,unihan_semantic	Unihan 18.0.0
+出	齣 岀	unihan_traditional,unihan_semantic	Unihan 18.0.0
+下	㊦ ㆘	nfkc_enclosed_cjk,nfkc_other_cjk	Unicode 17.0.0 NFKC
+国	國	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+过	過	unihan_traditional,unihan_semantic	Unihan 18.0.0
+为	為 爲	unihan_traditional	Unihan 18.0.0
+以	㠯	unihan_semantic	Unihan 18.0.0
+可	🉑	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+还	還	unihan_traditional,unihan_semantic	Unihan 18.0.0
+生	⽣ 🈢	confusable,nfkc_kangxi,nfkc_enclosed_cjk	Unicode confusables.txt; Unicode 17.0.0 NFKC
+都	都	unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+学	學 ㊫	unihan_traditional,unihan_jp_old,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+没	沒	unihan_traditional,unihan_specialized_semantic	Unihan 18.0.0
+起	起	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+多	𡖇 多 🈕	confusable,nfkc_cjk_compat_supp,nfkc_enclosed_cjk	Unicode confusables.txt; Unicode 17.0.0 NFKC
+年	年	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+小	⼩	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+天	靝 𫯛 🈗 ㆝	unihan_semantic,unihan_spoofing,nfkc_enclosed_cjk,nfkc_other_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+工	エ ｴ ⼯	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+家	傢	unihan_traditional	Unihan 18.0.0
+发	發 髮	unihan_traditional	Unihan 18.0.0
+动	動	unihan_traditional	Unihan 18.0.0
+对	對	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+用	⽤	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+中	塚 ㊥ 🈭 ㆗	unihan_specialized_semantic,nfkc_enclosed_cjk,nfkc_other_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+又	⼜	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+作	𠈨	unihan_semantic	Unihan 18.0.0
+同	衕 仝	unihan_traditional,unihan_semantic	Unihan 18.0.0
+民	⺠	confusable	Unicode confusables.txt
+自	⾃	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+样	樣	unihan_traditional	Unihan 18.0.0
+面	麵 ⾯	unihan_traditional,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+成	成	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+义	義	unihan_traditional,unihan_semantic	Unihan 18.0.0
+后	後	unihan_traditional	Unihan 18.0.0
+经	經	unihan_traditional	Unihan 18.0.0
+产	產 産	unihan_traditional	Unihan 18.0.0
+十	𬂛 ⼗ 〸 ㊉	unihan_spoofing,confusable,nfkc_kangxi,nfkc_enclosed_cjk,nfkc_other_cjk	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+什	什	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+进	進	unihan_traditional	Unihan 18.0.0
+现	現	unihan_traditional	Unihan 18.0.0
+只	戠 衹 隻 祇	unihan_traditional,unihan_specialized_semantic	Unihan 18.0.0
+儿	兒 ㄦ ⼉ 𖿲	unihan_traditional,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+点	點	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+头	頭	unihan_traditional	Unihan 18.0.0
+种	種	unihan_traditional	Unihan 18.0.0
+从	從	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+前	🈜	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+见	見 ⻅	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+老	⽼ 老	confusable,nfkc_kangxi,nfkc_cjk_compat	Unicode confusables.txt; Unicode 17.0.0 NFKC
+事	亊	unihan_semantic	Unihan 18.0.0
+方	⽅	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+于	於 扵	unihan_traditional,unihan_semantic	Unihan 18.0.0
+开	開 幵	unihan_traditional,unihan_semantic	Unihan 18.0.0
+而	⽽	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+心	㣺 忄 ⼼	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+两	兩 両	unihan_traditional,unihan_semantic	Unihan 18.0.0
+走	⾛ 🈰	confusable,nfkc_kangxi,nfkc_enclosed_cjk	Unicode confusables.txt; Unicode 17.0.0 NFKC
+行	⾏ 行	confusable,nfkc_kangxi,nfkc_cjk_compat	Unicode confusables.txt; Unicode 17.0.0 NFKC
+长	長 ⻓	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+高	髙 𬺦 ⾼	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+象	𬺨	unihan_semantic	Unihan 18.0.0
+三	㊂ 🈪 ㆔	nfkc_enclosed_cjk,nfkc_other_cjk	Unicode 17.0.0 NFKC
+当	噹 當 当	unihan_traditional,unihan_specialized_semantic,unihan_jp_old,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+它	佗 牠	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+回	迴 囘 廻 囬	unihan_traditional,unihan_semantic	Unihan 18.0.0
+给	給	unihan_traditional	Unihan 18.0.0
+实	實	unihan_traditional	Unihan 18.0.0
+问	問	unihan_traditional	Unihan 18.0.0
+全	㒰 全	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+水	氵 𬺧 ⽔ ㊌	unihan_semantic,confusable,nfkc_kangxi,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+几	幾 ⼏	unihan_traditional,unihan_specialized_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+二	弍 貳 𠄞 𠄟 𠄠 ニ ﾆ ⼆ ㊁ 🈔 ㆓	unihan_semantic,unihan_specialized_semantic,unihan_spoofing,confusable,nfkc_kangxi,nfkc_enclosed_cjk,nfkc_other_cjk	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+正	㊣	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+党	黨	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+手	扌 ⼿ 🈐	unihan_semantic,confusable,nfkc_kangxi,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+力	カ ｶ ⼒ 力	confusable,nfkc_kangxi,nfkc_cjk_compat	Unicode confusables.txt; Unicode 17.0.0 NFKC
+己	⼰	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+机	機	unihan_traditional,unihan_semantic	Unihan 18.0.0
+气	氣 ⽓	unihan_traditional,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+向	嚮 曏	unihan_traditional	Unihan 18.0.0
+社	社 ㊓	unihan_jp_old,nfkc_cjk_compat,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+理	理	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+战	戰	unihan_traditional	Unihan 18.0.0
+边	邊	unihan_traditional,unihan_semantic	Unihan 18.0.0
+话	話	unihan_traditional	Unihan 18.0.0
+声	聲 🈤	unihan_traditional,unihan_semantic,unihan_jp_old,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+呐	吶	unihan_traditional	Unihan 18.0.0
+使	𠭆	unihan_semantic	Unihan 18.0.0
+打	🈱	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+叫	呌 叫	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+罢	罷	unihan_traditional	Unihan 18.0.0
+身	⾝	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+革	⾰	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+才	纔 財	unihan_traditional,unihan_specialized_semantic	Unihan 18.0.0
+间	間	unihan_traditional	Unihan 18.0.0
+四	㊃ ㆕	nfkc_enclosed_cjk,nfkc_other_cjk	Unicode 17.0.0 NFKC
+最	冣 最	unihan_specialized_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+真	眞 真 真	unihan_semantic,unihan_jp_old,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+业	業	unihan_traditional	Unihan 18.0.0
+志	誌 𢖽 志	unihan_traditional,unihan_z,confusable,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+听	聽	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+别	別 彆	unihan_traditional	Unihan 18.0.0
+级	級	unihan_traditional	Unihan 18.0.0
+妈	媽	unihan_traditional	Unihan 18.0.0
+无	無 ⽆	unihan_traditional,unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+路	路	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+明	朙	unihan_semantic	Unihan 18.0.0
+干	幹 𬺭 ⼲	unihan_traditional,unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+新	🈟	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+量	量	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+车	車 ⻋	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+文	㒚 穩 ⽂ ㉆	unihan_specialized_semantic,confusable,nfkc_kangxi,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+阶	階	unihan_traditional	Unihan 18.0.0
+五	㐅 ㊄	unihan_semantic,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+解	觧 🈖	unihan_semantic,unihan_specialized_semantic,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+制	製	unihan_traditional	Unihan 18.0.0
+军	軍	unihan_traditional	Unihan 18.0.0
+度	度	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+电	電	unihan_traditional	Unihan 18.0.0
+比	⽐	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+员	員	unihan_traditional	Unihan 18.0.0
+关	關	unihan_traditional	Unihan 18.0.0
+体	體 軆	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+口	ロ ﾛ ⼝ 囗 ⼞	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+次	次	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+争	爭	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+月	⽉ ⺝ ㊊ 🈷	confusable,nfkc_kangxi,nfkc_enclosed_cjk	Unicode confusables.txt; Unicode 17.0.0 NFKC
+山	⼭	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+原	𠪥	unihan_semantic	Unihan 18.0.0
+再	再 🈞	nfkc_cjk_compat_supp,nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+吃	喫	unihan_semantic	Unihan 18.0.0
+变	變	unihan_traditional,unihan_semantic	Unihan 18.0.0
+应	應	unihan_traditional	Unihan 18.0.0
+果	菓	unihan_semantic	Unihan 18.0.0
+门	門 ⻔	unihan_traditional,unihan_semantic,unihan_specialized_semantic,confusable	Unihan 18.0.0; Unicode confusables.txt
+题	題	unihan_traditional	Unihan 18.0.0
+条	條	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+西	㢴 𠧧 ⻄	unihan_semantic,confusable	Unihan 18.0.0; Unicode confusables.txt
+光	𬺧	unihan_semantic	Unihan 18.0.0
+利	𥝢 利	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+表	錶	unihan_traditional	Unihan 18.0.0
+东	東	unihan_traditional,unihan_semantic	Unihan 18.0.0
+总	總	unihan_traditional	Unihan 18.0.0
+您	妳 祢 袮	unihan_specialized_semantic	Unihan 18.0.0
+合	閤 🈴	unihan_traditional,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+立	⽴ 立	confusable,nfkc_kangxi,nfkc_cjk_compat	Unicode confusables.txt; Unicode 17.0.0 NFKC
+吗	嗎	unihan_traditional	Unihan 18.0.0
+领	領	unihan_traditional	Unihan 18.0.0
+结	結	unihan_traditional	Unihan 18.0.0
+决	決	unihan_traditional,unihan_semantic	Unihan 18.0.0
+完	煙	unihan_semantic	Unihan 18.0.0
+教	敎	unihan_semantic	Unihan 18.0.0
+队	隊	unihan_traditional	Unihan 18.0.0
+论	論	unihan_traditional	Unihan 18.0.0
+许	許	unihan_traditional	Unihan 18.0.0
+亲	親 榛	unihan_traditional,unihan_semantic	Unihan 18.0.0
+资	資	unihan_traditional	Unihan 18.0.0
+者	者 者 者	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+九	㊈	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+书	書	unihan_traditional	Unihan 18.0.0
+内	內	unihan_traditional	Unihan 18.0.0
+更	㪅 更	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+并	並 併 幷 竝	unihan_traditional,unihan_semantic	Unihan 18.0.0
+导	導	unihan_traditional	Unihan 18.0.0
+笑	咲	unihan_semantic	Unihan 18.0.0
+白	⽩	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+系	係 繫	unihan_traditional	Unihan 18.0.0
+斗	鬥 ⽃	unihan_traditional,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+带	帶	unihan_traditional	Unihan 18.0.0
+万	萬 卍	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+敌	敵	unihan_traditional	Unihan 18.0.0
+指	🈯	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+直	直 直	nfkc_cjk_compat,nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+便	便	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+往	徃	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+农	農	unihan_traditional	Unihan 18.0.0
+线	綫	unihan_traditional	Unihan 18.0.0
+记	記	unihan_traditional	Unihan 18.0.0
+日	⽇ ⽈ ㊐	confusable,nfkc_kangxi,nfkc_enclosed_cjk	Unicode confusables.txt; Unicode 17.0.0 NFKC
+认	認	unihan_traditional	Unihan 18.0.0
+每	毎	unihan_jp_new	Unihan 18.0.0
+研	硏 揅	unihan_z,unihan_semantic,unihan_specialized_semantic,unihan_jp_old,confusable	Unihan 18.0.0; Unicode confusables.txt
+将	將 𤕭 将	unihan_traditional,unihan_semantic,unihan_specialized_semantic,unihan_jp_old,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+任	仼	unihan_semantic	Unihan 18.0.0
+花	芲 蘤 花	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+难	難	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+区	區	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+觉	覺	unihan_traditional	Unihan 18.0.0
+群	羣	unihan_semantic	Unihan 18.0.0
+运	運	unihan_traditional	Unihan 18.0.0
+办	辦	unihan_traditional,unihan_semantic	Unihan 18.0.0
+风	風 ⻛	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+数	數	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+望	朢 望 望	unihan_semantic,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+识	識	unihan_traditional	Unihan 18.0.0
+写	寫 ㊢	unihan_traditional,unihan_jp_old,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+处	處	unihan_traditional	Unihan 18.0.0
+女	⼥ 女 ㊛	confusable,nfkc_kangxi,nfkc_cjk_compat,nfkc_enclosed_cjk	Unicode confusables.txt; Unicode 17.0.0 NFKC
+流	流 流 流	nfkc_cjk_compat,nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+却	卻	unihan_traditional,unihan_semantic	Unihan 18.0.0
+众	眾 衆	unihan_traditional	Unihan 18.0.0
+师	師	unihan_traditional	Unihan 18.0.0
+爱	愛	unihan_traditional	Unihan 18.0.0
+拿	拏 挐	unihan_semantic	Unihan 18.0.0
+八	ハ ﾊ ⼋ ㊇	confusable,nfkc_kangxi,nfkc_enclosed_cjk	Unicode confusables.txt; Unicode 17.0.0 NFKC
+形	形	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+步	歩	unihan_jp_new	Unihan 18.0.0
+计	計	unihan_traditional	Unihan 18.0.0
+特	㊕	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+设	設	unihan_traditional	Unihan 18.0.0
+连	連	unihan_traditional	Unihan 18.0.0
+切	切 切	nfkc_cjk_compat,nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+谁	誰	unihan_traditional	Unihan 18.0.0
+强	強 彊	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+该	該	unihan_traditional	Unihan 18.0.0
+术	術	unihan_traditional	Unihan 18.0.0
+算	筭	unihan_semantic	Unihan 18.0.0
+远	遠	unihan_traditional,unihan_specialized_semantic	Unihan 18.0.0
+六	陸 六 ㊅	unihan_specialized_semantic,nfkc_cjk_compat,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+满	滿	unihan_traditional	Unihan 18.0.0
+观	觀	unihan_traditional	Unihan 18.0.0
+报	報	unihan_traditional,unihan_semantic	Unihan 18.0.0
+热	熱	unihan_traditional	Unihan 18.0.0
+济	濟	unihan_traditional	Unihan 18.0.0
+石	𥐘 ⽯	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+告	吿	unihan_semantic	Unihan 18.0.0
+够	夠 彀	unihan_traditional,unihan_semantic	Unihan 18.0.0
+管	筦	unihan_semantic	Unihan 18.0.0
+料	料 🈛	nfkc_cjk_compat,nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+让	讓	unihan_traditional	Unihan 18.0.0
+讲	講	unihan_traditional	Unihan 18.0.0
+与	與	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+组	組	unihan_traditional	Unihan 18.0.0
+统	統	unihan_traditional	Unihan 18.0.0
+火	灬 ⽕ ㊋	unihan_semantic,confusable,nfkc_kangxi,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+爷	爺	unihan_traditional	Unihan 18.0.0
+七	㊆	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+色	⾊	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+飞	飛 ⻜	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+转	轉	unihan_traditional	Unihan 18.0.0
+脸	臉	unihan_traditional	Unihan 18.0.0
+块	塊	unihan_traditional	Unihan 18.0.0
+确	確	unihan_traditional	Unihan 18.0.0
+空	🈳	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+船	舡	unihan_semantic	Unihan 18.0.0
+务	務	unihan_traditional	Unihan 18.0.0
+场	場	unihan_traditional	Unihan 18.0.0
+海	海 海	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+极	極	unihan_traditional	Unihan 18.0.0
+质	質	unihan_traditional	Unihan 18.0.0
+准	準	unihan_traditional,unihan_semantic	Unihan 18.0.0
+紧	緊	unihan_traditional	Unihan 18.0.0
+基	抍	unihan_specialized_semantic	Unihan 18.0.0
+钱	錢	unihan_traditional	Unihan 18.0.0
+马	馬 ⻢	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+团	團 糰	unihan_traditional	Unihan 18.0.0
+照	炤	unihan_semantic	Unihan 18.0.0
+千	韆	unihan_traditional	Unihan 18.0.0
+神	神	unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+刚	剛	unihan_traditional	Unihan 18.0.0
+轻	輕	unihan_traditional	Unihan 18.0.0
+土	⼟ ⼠ ㊏	confusable,nfkc_kangxi,nfkc_enclosed_cjk	Unicode confusables.txt; Unicode 17.0.0 NFKC
+劳	勞 劳	unihan_traditional,unihan_specialized_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+树	樹	unihan_traditional	Unihan 18.0.0
+细	細	unihan_traditional	Unihan 18.0.0
+红	紅	unihan_traditional	Unihan 18.0.0
+习	習	unihan_traditional	Unihan 18.0.0
+青	⻘	confusable	Unicode confusables.txt
+历	曆 歷 厲	unihan_traditional,unihan_semantic	Unihan 18.0.0
+错	錯	unihan_traditional	Unihan 18.0.0
+字	🈑	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+目	𡆤 ⽬	unihan_spoofing,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+村	邨	unihan_semantic	Unihan 18.0.0
+据	據	unihan_traditional	Unihan 18.0.0
+片	⽚	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+夜	㊰	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+较	較	unihan_traditional	Unihan 18.0.0
+响	響	unihan_traditional,unihan_semantic	Unihan 18.0.0
+类	類 类	unihan_traditional,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+验	驗	unihan_traditional	Unihan 18.0.0
+离	離	unihan_traditional,unihan_specialized_semantic	Unihan 18.0.0
+至	⾄	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+张	張	unihan_traditional	Unihan 18.0.0
+入	⼊	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+备	備	unihan_traditional	Unihan 18.0.0
+米	⽶	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+买	買	unihan_traditional	Unihan 18.0.0
+深	𣸧	unihan_semantic	Unihan 18.0.0
+器	噐 器 𠾖	unihan_semantic,unihan_jp_old,unihan_spoofing,confusable,nfkc_cjk_compat	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+收	㧃 収	unihan_semantic,unihan_jp_new	Unihan 18.0.0
+名	㊔	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+咱	偺 喒	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+规	規	unihan_traditional	Unihan 18.0.0
+集	亼	unihan_semantic	Unihan 18.0.0
+胜	勝	unihan_traditional	Unihan 18.0.0
+具	具	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+铁	鐵	unihan_traditional	Unihan 18.0.0
+须	須 鬚	unihan_traditional	Unihan 18.0.0
+织	織	unihan_traditional	Unihan 18.0.0
+装	裝	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+厂	廠 ⼚ ⺁	unihan_traditional,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+晚	晩	unihan_z,unihan_jp_new,confusable	Unihan 18.0.0; Unicode confusables.txt
+北	北 北	nfkc_cjk_compat,nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+及	及	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+况	況 况 况	unihan_traditional,unihan_semantic,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+传	傳	unihan_traditional	Unihan 18.0.0
+包	勹 包	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+际	際	unihan_traditional	Unihan 18.0.0
+母	⺟	confusable,nfkc_radicals_supp	Unicode confusables.txt; Unicode 17.0.0 NFKC
+坚	堅	unihan_traditional	Unihan 18.0.0
+谈	談	unihan_traditional	Unihan 18.0.0
+黑	黒 ⿊	unihan_z,unihan_jp_new,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+非	⾮	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+断	斷	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+赶	趕	unihan_traditional,unihan_semantic	Unihan 18.0.0
+拉	拉	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+速	跡 蹟	unihan_specialized_semantic	Unihan 18.0.0
+低	仾	unihan_semantic	Unihan 18.0.0
+精	精	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+兴	興	unihan_traditional	Unihan 18.0.0
+围	圍	unihan_traditional	Unihan 18.0.0
+刻	刻	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+派	派	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+答	荅	unihan_semantic	Unihan 18.0.0
+衣	衤 ⾐ 衣	unihan_semantic,unihan_specialized_semantic,confusable,nfkc_kangxi,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+苦	苦	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+击	擊	unihan_traditional	Unihan 18.0.0
+交	🈘	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+娘	孃	unihan_semantic	Unihan 18.0.0
+支	⽀	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+音	⾳	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+严	嚴	unihan_traditional	Unihan 18.0.0
+广	廣 ⼴	unihan_traditional,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+脚	腳	unihan_traditional,unihan_semantic	Unihan 18.0.0
+压	壓	unihan_traditional	Unihan 18.0.0
+句	句	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+坏	壞	unihan_traditional	Unihan 18.0.0
+草	艸 艹	unihan_semantic	Unihan 18.0.0
+嘴	觜	unihan_semantic	Unihan 18.0.0
+艺	藝	unihan_traditional	Unihan 18.0.0
+单	單	unihan_traditional,unihan_semantic	Unihan 18.0.0
+调	調	unihan_traditional	Unihan 18.0.0
+专	專	unihan_traditional	Unihan 18.0.0
+增	増	unihan_jp_new	Unihan 18.0.0
+随	隨	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+帮	幫 幇	unihan_traditional,unihan_semantic	Unihan 18.0.0
+诉	訴	unihan_traditional	Unihan 18.0.0
+城	城	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+士	⼠	nfkc_kangxi	Unicode 17.0.0 NFKC
+请	請	unihan_traditional	Unihan 18.0.0
+联	聯	unihan_traditional	Unihan 18.0.0
+阵	陣	unihan_traditional	Unihan 18.0.0
+伟	偉	unihan_traditional	Unihan 18.0.0
+议	議	unihan_traditional	Unihan 18.0.0
+金	釒 ⾦ 金 ㊎	unihan_semantic,confusable,nfkc_kangxi,nfkc_cjk_compat,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+积	積	unihan_traditional	Unihan 18.0.0
+复	復 複	unihan_traditional	Unihan 18.0.0
+达	達	unihan_traditional	Unihan 18.0.0
+饭	飯	unihan_traditional	Unihan 18.0.0
+约	約	unihan_traditional	Unihan 18.0.0
+虫	蟲 ⾍	unihan_traditional,unihan_semantic,unihan_jp_old,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+参	參	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+举	舉	unihan_traditional	Unihan 18.0.0
+亮	亮	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+桥	橋	unihan_traditional	Unihan 18.0.0
+育	毓 育	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+左	㊧ 🈬	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+雨	馭 ⾬	unihan_specialized_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+虽	雖	unihan_traditional	Unihan 18.0.0
+鱼	魚 ⻥	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+兵	𠔊	unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+毛	⽑	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+则	則	unihan_traditional	Unihan 18.0.0
+节	節	unihan_traditional	Unihan 18.0.0
+卖	賣	unihan_traditional	Unihan 18.0.0
+台	檯 臺 颱	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+易	易	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+落	落	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+钢	鋼	unihan_traditional	Unihan 18.0.0
+愿	願	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+伙	夥	unihan_traditional	Unihan 18.0.0
+岁	歲 亗 𡻕	unihan_traditional,unihan_semantic	Unihan 18.0.0
+皮	⽪	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+证	證	unihan_traditional	Unihan 18.0.0
+父	⽗	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+阳	陽 氜	unihan_traditional,unihan_semantic	Unihan 18.0.0
+即	卽 即	unihan_semantic,unihan_jp_old,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+误	誤	unihan_traditional	Unihan 18.0.0
+示	礻 ⽰ ⺬	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+划	劃	unihan_traditional,unihan_specialized_semantic	Unihan 18.0.0
+背	絣	unihan_specialized_semantic	Unihan 18.0.0
+显	顯	unihan_traditional	Unihan 18.0.0
+欢	歡 懽	unihan_traditional,unihan_semantic	Unihan 18.0.0
+温	溫	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+画	畫 画	unihan_traditional,unihan_semantic,unihan_specialized_semantic,unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+食	飠 ⻝ ⾷	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+首	⾸	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+图	圖	unihan_traditional	Unihan 18.0.0
+右	㊨ 🈮	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+号	號	unihan_traditional,unihan_semantic,unihan_specialized_semantic,unihan_jp_old	Unihan 18.0.0
+续	續	unihan_traditional	Unihan 18.0.0
+层	層	unihan_traditional	Unihan 18.0.0
+留	畄 畱 留	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+权	權	unihan_traditional	Unihan 18.0.0
+灯	燈	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+密	宻	unihan_semantic	Unihan 18.0.0
+旧	舊	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+静	靜	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+突	突 𥤮	unihan_jp_old,unihan_spoofing,confusable,nfkc_cjk_compat	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+掉	棹 櫂	unihan_specialized_semantic	Unihan 18.0.0
+查	査	unihan_semantic	Unihan 18.0.0
+跳	趒 𨁔	unihan_semantic	Unihan 18.0.0
+护	護	unihan_traditional	Unihan 18.0.0
+纪	紀	unihan_traditional	Unihan 18.0.0
+纸	紙	unihan_traditional	Unihan 18.0.0
+美	羙	unihan_semantic	Unihan 18.0.0
+冲	沖 衝	unihan_traditional,unihan_semantic	Unihan 18.0.0
+医	醫 ㊩	unihan_traditional,unihan_semantic,unihan_jp_old,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+喜	憙	unihan_semantic	Unihan 18.0.0
+渐	漸	unihan_traditional	Unihan 18.0.0
+令	令	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+冷	冷	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+势	勢	unihan_traditional	Unihan 18.0.0
+创	創	unihan_traditional	Unihan 18.0.0
+念	念	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+注	註 ㊟	unihan_traditional,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+略	畧 略	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+顶	頂	unihan_traditional	Unihan 18.0.0
+律	律	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+按	搵	unihan_specialized_semantic	Unihan 18.0.0
+评	評	unihan_traditional	Unihan 18.0.0
+脑	腦	unihan_traditional	Unihan 18.0.0
+搞	攪	unihan_semantic	Unihan 18.0.0
+乡	鄉	unihan_traditional	Unihan 18.0.0
+读	讀	unihan_traditional	Unihan 18.0.0
+简	簡	unihan_traditional	Unihan 18.0.0
+价	價	unihan_traditional	Unihan 18.0.0
+养	養	unihan_traditional	Unihan 18.0.0
+板	闆	unihan_traditional	Unihan 18.0.0
+县	縣	unihan_traditional	Unihan 18.0.0
+烈	烈	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+惊	驚	unihan_traditional	Unihan 18.0.0
+视	視	unihan_traditional	Unihan 18.0.0
+采	埰 採	unihan_traditional	Unihan 18.0.0
+维	維	unihan_traditional	Unihan 18.0.0
+血	⾎	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+木	⽊ ㊍	confusable,nfkc_kangxi,nfkc_enclosed_cjk	Unicode confusables.txt; Unicode 17.0.0 NFKC
+怪	恠	unihan_semantic	Unihan 18.0.0
+钟	鍾 鐘	unihan_traditional	Unihan 18.0.0
+省	省	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+药	葯 藥	unihan_traditional	Unihan 18.0.0
+角	⻆ ⾓	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+初	🈠	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+继	繼	unihan_traditional	Unihan 18.0.0
+仅	僅	unihan_traditional	Unihan 18.0.0
+奶	妳 嬭	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+础	礎	unihan_traditional	Unihan 18.0.0
+烧	燒	unihan_traditional	Unihan 18.0.0
+周	週 周	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+喝	喝 喝	unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+担	擔	unihan_traditional,unihan_semantic,unihan_specialized_semantic,unihan_jp_old	Unihan 18.0.0
+伤	傷	unihan_traditional	Unihan 18.0.0
+摇	搖 揺	unihan_traditional,unihan_z,unihan_semantic	Unihan 18.0.0
+曾	曽	unihan_jp_new	Unihan 18.0.0
+困	睏	unihan_traditional,unihan_semantic	Unihan 18.0.0
+枪	槍	unihan_traditional	Unihan 18.0.0
+终	終	unihan_traditional	Unihan 18.0.0
+态	態	unihan_traditional	Unihan 18.0.0
+止	⽌	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+床	牀	unihan_semantic	Unihan 18.0.0
+尽	儘 盡	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+弹	彈	unihan_traditional	Unihan 18.0.0
+充	充	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+试	試	unihan_traditional	Unihan 18.0.0
+双	雙 🈒	unihan_traditional,unihan_semantic,unihan_specialized_semantic,unihan_jp_old,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+窗	䆫 牕 窓 窻	unihan_semantic	Unihan 18.0.0
+吸	噏 吸	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+例	例	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+属	屬 𡱆	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+翻	飜	unihan_semantic,unihan_jp_old	Unihan 18.0.0
+叔	尗	unihan_semantic	Unihan 18.0.0
+祖	祖 祖	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+挥	揮	unihan_traditional	Unihan 18.0.0
+责	責	unihan_traditional	Unihan 18.0.0
+野	埜	unihan_semantic	Unihan 18.0.0
+乱	亂	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+杂	雜	unihan_traditional	Unihan 18.0.0
+适	適	unihan_traditional	Unihan 18.0.0
+歌	謌	unihan_semantic	Unihan 18.0.0
+菜	菜	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+换	換	unihan_traditional	Unihan 18.0.0
+妇	婦	unihan_traditional	Unihan 18.0.0
+烟	煙 菸	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+负	負	unihan_traditional	Unihan 18.0.0
+黄	黃 ⻩	unihan_traditional,unihan_jp_old,confusable	Unihan 18.0.0; Unicode confusables.txt
+奇	竒	unihan_semantic	Unihan 18.0.0
+占	佔	unihan_specialized_semantic	Unihan 18.0.0
+标	標 檁	unihan_traditional,unihan_semantic	Unihan 18.0.0
+值	値	unihan_z,unihan_semantic	Unihan 18.0.0
+林	林	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+课	課	unihan_traditional	Unihan 18.0.0
+卫	衛	unihan_traditional	Unihan 18.0.0
+选	選	unihan_traditional	Unihan 18.0.0
+称	稱	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+乐	樂	unihan_traditional	Unihan 18.0.0
+庄	莊	unihan_traditional,unihan_semantic	Unihan 18.0.0
+检	檢	unihan_traditional	Unihan 18.0.0
+田	𫭂 ⽥	unihan_spoofing,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+益	益 益	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+考	攷	unihan_semantic	Unihan 18.0.0
+演	🈦	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+营	營	unihan_traditional	Unihan 18.0.0
+灭	滅	unihan_traditional	Unihan 18.0.0
+货	貨	unihan_traditional	Unihan 18.0.0
+顾	顧 𮸹	unihan_traditional,unihan_semantic	Unihan 18.0.0
+含	唅	unihan_specialized_semantic	Unihan 18.0.0
+弄	瘧 弄	unihan_specialized_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+针	針	unihan_traditional	Unihan 18.0.0
+降	夅 降	unihan_semantic,unihan_specialized_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+型	型	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+斤	觔 ⽄	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+构	構	unihan_traditional	Unihan 18.0.0
+架	榢	unihan_semantic	Unihan 18.0.0
+致	緻 𦤶	unihan_traditional,unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+践	踐	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+足	𬺣 ⾜	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+危	𡴲 𡵁	unihan_semantic	Unihan 18.0.0
+既	既	unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+泥	坭 泥	unihan_semantic,unihan_specialized_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+笔	筆	unihan_traditional,unihan_semantic	Unihan 18.0.0
+言	訁 ⾔	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+朝	晁	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+迫	廹	unihan_semantic	Unihan 18.0.0
+抬	擡	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+费	費	unihan_traditional	Unihan 18.0.0
+叶	葉	unihan_traditional	Unihan 18.0.0
+减	減	unihan_traditional,unihan_semantic	Unihan 18.0.0
+印	㊞	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+劲	勁	unihan_traditional	Unihan 18.0.0
+某	厶	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+绝	絕 絶	unihan_traditional	Unihan 18.0.0
+抱	抱	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+环	環	unihan_traditional	Unihan 18.0.0
+配	🈻	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+遍	徧	unihan_semantic	Unihan 18.0.0
+映	暎 🈙	unihan_semantic,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+谢	謝	unihan_traditional	Unihan 18.0.0
+察	詧	unihan_semantic	Unihan 18.0.0
+优	優	unihan_traditional	Unihan 18.0.0
+余	餘	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+概	槩 槪	unihan_semantic,unihan_jp_old	Unihan 18.0.0
+桌	棹	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+鼓	皷 鼔 𩉲 ⿎	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+镜	鏡	unihan_traditional	Unihan 18.0.0
+刀	刂 ⼑	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+效	効	unihan_semantic,unihan_jp_new	Unihan 18.0.0
+味	𠰌	unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+奋	奮	unihan_traditional	Unihan 18.0.0
+怀	懷	unihan_traditional,unihan_semantic	Unihan 18.0.0
+粮	糧	unihan_traditional,unihan_semantic	Unihan 18.0.0
+肯	肎	unihan_semantic	Unihan 18.0.0
+矛	⽭	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+王	⺩ 王	confusable,nfkc_cjk_compat_supp	Unicode confusables.txt; Unicode 17.0.0 NFKC
+肉	⾁	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+讨	討	unihan_traditional	Unihan 18.0.0
+摆	擺 襬	unihan_traditional	Unihan 18.0.0
+杀	殺	unihan_traditional	Unihan 18.0.0
+筑	築	unihan_traditional	Unihan 18.0.0
+仿	倣	unihan_semantic	Unihan 18.0.0
+冬	鼕 冬	unihan_traditional,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+袋	帒	unihan_semantic	Unihan 18.0.0
+列	列	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+宝	寶 寚 寳	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+挂	掛	unihan_traditional,unihan_semantic	Unihan 18.0.0
+牛	牜 ⽜	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+置	寘	unihan_semantic	Unihan 18.0.0
+状	狀	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+鞋	鞵 𩋘 𩋧	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+假	仮	unihan_jp_new	Unihan 18.0.0
+顺	順	unihan_traditional	Unihan 18.0.0
+丰	豐	unihan_traditional	Unihan 18.0.0
+墙	墻 牆	unihan_traditional	Unihan 18.0.0
+投	🈧	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+独	獨	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+矿	礦	unihan_traditional	Unihan 18.0.0
+腿	骽	unihan_semantic	Unihan 18.0.0
+语	語	unihan_traditional	Unihan 18.0.0
+哦	誐	unihan_semantic	Unihan 18.0.0
+浪	浪	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+园	園 刓	unihan_traditional,unihan_semantic	Unihan 18.0.0
+妹	妺	unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+幸	倖 囟	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+彻	徹	unihan_traditional	Unihan 18.0.0
+炼	煉 𮳣	unihan_traditional,unihan_spoofing	Unihan 18.0.0
+碎	砕	unihan_jp_new	Unihan 18.0.0
+闹	鬧	unihan_traditional	Unihan 18.0.0
+佛	仏	unihan_jp_new	Unihan 18.0.0
+闪	閃	unihan_traditional	Unihan 18.0.0
+犯	犯	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+瞧	瞧	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+男	㊚	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+鲜	鮮	unihan_traditional	Unihan 18.0.0
+骨	⾻ ⻣	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+练	練	unihan_traditional	Unihan 18.0.0
+企	㊭	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+抽	𢭆	unihan_semantic	Unihan 18.0.0
+鸡	雞 鷄	unihan_traditional	Unihan 18.0.0
+银	銀	unihan_traditional	Unihan 18.0.0
+朵	朶	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+露	露	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+馆	館	unihan_traditional	Unihan 18.0.0
+吹	龡 🈥	unihan_semantic,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+脱	脫	unihan_traditional,unihan_z	Unihan 18.0.0
+婶	嬸	unihan_traditional	Unihan 18.0.0
+季	𮱜	unihan_spoofing	Unihan 18.0.0
+洞	峒 洞	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+盖	蓋 葢	unihan_traditional,unihan_semantic	Unihan 18.0.0
+碗	椀 盌	unihan_semantic	Unihan 18.0.0
+项	項	unihan_traditional	Unihan 18.0.0
+像	𬺨 像	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+堆	𠂤	unihan_specialized_semantic	Unihan 18.0.0
+泪	淚	unihan_traditional,unihan_semantic	Unihan 18.0.0
+折	摺 拃	unihan_traditional,unihan_specialized_semantic	Unihan 18.0.0
+沿	沿	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+率	率 率	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+输	輸	unihan_traditional	Unihan 18.0.0
+汉	漢	unihan_traditional	Unihan 18.0.0
+测	測	unihan_traditional	Unihan 18.0.0
+鬼	⿁ ⻤	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+勇	勇 勇	nfkc_cjk_compat,nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+轮	輪	unihan_traditional	Unihan 18.0.0
+险	險	unihan_traditional	Unihan 18.0.0
+硬	應	unihan_specialized_semantic	Unihan 18.0.0
+移	迻	unihan_semantic	Unihan 18.0.0
+耐	耏	unihan_semantic	Unihan 18.0.0
+预	預	unihan_traditional	Unihan 18.0.0
+临	臨	unihan_traditional	Unihan 18.0.0
+绿	綠 緑	unihan_traditional	Unihan 18.0.0
+股	𦙶	unihan_semantic	Unihan 18.0.0
+碰	掽	unihan_semantic	Unihan 18.0.0
+执	執	unihan_traditional,unihan_semantic	Unihan 18.0.0
+败	敗	unihan_traditional	Unihan 18.0.0
+铺	鋪	unihan_traditional	Unihan 18.0.0
+哲	喆 悊	unihan_semantic	Unihan 18.0.0
+户	戶 戸	unihan_traditional,unihan_z	Unihan 18.0.0
+羊	⽺ ⺶	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+镇	鎮	unihan_traditional	Unihan 18.0.0
+丽	麗 丽	unihan_traditional,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+旗	旂	unihan_semantic	Unihan 18.0.0
+编	編	unihan_traditional	Unihan 18.0.0
+胡	衚 鬍	unihan_traditional	Unihan 18.0.0
+穷	窮	unihan_traditional	Unihan 18.0.0
+璃	瓈	unihan_semantic	Unihan 18.0.0
+剥	剝	unihan_traditional	Unihan 18.0.0
+艰	艱	unihan_traditional	Unihan 18.0.0
+零	零	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+云	雲	unihan_traditional	Unihan 18.0.0
+颗	顆	unihan_traditional	Unihan 18.0.0
+善	善 善	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+戏	戲	unihan_traditional	Unihan 18.0.0
+钻	鑽	unihan_traditional	Unihan 18.0.0
+偷	偸	unihan_semantic	Unihan 18.0.0
+舞	𦐀	unihan_semantic	Unihan 18.0.0
+顿	頓	unihan_traditional	Unihan 18.0.0
+陆	陸	unihan_traditional	Unihan 18.0.0
+范	範	unihan_traditional	Unihan 18.0.0
+剩	賸 剰	unihan_semantic,unihan_jp_new	Unihan 18.0.0
+福	福 福	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+默	黙	unihan_semantic,unihan_jp_new	Unihan 18.0.0
+良	良	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+警	儆	unihan_semantic	Unihan 18.0.0
+休	㊡	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+圆	圓	unihan_traditional	Unihan 18.0.0
+夺	奪	unihan_traditional	Unihan 18.0.0
+恶	噁 惡	unihan_traditional	Unihan 18.0.0
+纤	縴 纖	unihan_traditional	Unihan 18.0.0
+俩	倆	unihan_traditional	Unihan 18.0.0
+亿	億	unihan_traditional	Unihan 18.0.0
+盘	盤	unihan_traditional	Unihan 18.0.0
+茶	茶	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+免	免 免	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+征	徵	unihan_traditional	Unihan 18.0.0
+遭	蹧	unihan_semantic	Unihan 18.0.0
+岛	島	unihan_traditional	Unihan 18.0.0
+虎	⻁	confusable	Unicode confusables.txt
+鸟	鳥 ⻦	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+鼻	⿐ 鼻	confusable,nfkc_kangxi,nfkc_cjk_compat_supp	Unicode confusables.txt; Unicode 17.0.0 NFKC
+齐	齊 ⻬	unihan_traditional,unihan_specialized_semantic,confusable	Unihan 18.0.0; Unicode confusables.txt
+忍	㣼 忍	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+灰	灰	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+帽	帽	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+冒	冒	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+牙	⽛	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+丝	絲	unihan_traditional	Unihan 18.0.0
+宽	寬	unihan_traditional	Unihan 18.0.0
+灵	靈	unihan_traditional,unihan_semantic	Unihan 18.0.0
+居	㞐	unihan_semantic	Unihan 18.0.0
+松	鬆	unihan_traditional	Unihan 18.0.0
+训	訓	unihan_traditional	Unihan 18.0.0
+罪	辠	unihan_semantic	Unihan 18.0.0
+炮	砲 炰 礮	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+粗	麤 麄 觕	unihan_semantic	Unihan 18.0.0
+若	若 若	nfkc_cjk_compat,nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+骂	罵 駡	unihan_traditional	Unihan 18.0.0
+圈	圏	unihan_jp_new	Unihan 18.0.0
+贵	貴	unihan_traditional	Unihan 18.0.0
+扬	揚	unihan_traditional	Unihan 18.0.0
+楼	樓	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+献	獻	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+缩	縮	unihan_traditional	Unihan 18.0.0
+纺	紡	unihan_traditional	Unihan 18.0.0
+胸	胷	unihan_semantic	Unihan 18.0.0
+辆	輛	unihan_traditional	Unihan 18.0.0
+炉	爐	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+耳	⽿	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+倾	傾	unihan_traditional	Unihan 18.0.0
+涂	塗	unihan_traditional	Unihan 18.0.0
+菌	蕈 滾 菌	unihan_semantic,unihan_specialized_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+壮	壯 壮	unihan_traditional,unihan_jp_old,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+拖	拕	unihan_semantic	Unihan 18.0.0
+职	職	unihan_traditional	Unihan 18.0.0
+克	剋	unihan_traditional	Unihan 18.0.0
+帐	帳	unihan_traditional	Unihan 18.0.0
+挤	擠	unihan_traditional	Unihan 18.0.0
+秋	鞦 䆋 秌 龝	unihan_traditional,unihan_semantic	Unihan 18.0.0
+索	索	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+插	挿 揷	unihan_z,unihan_jp_new	Unihan 18.0.0
+湿	濕	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+谓	謂	unihan_traditional	Unihan 18.0.0
+麻	蔴 ⿇ 麻	unihan_semantic,unihan_specialized_semantic,confusable,nfkc_kangxi,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+阿	窕	unihan_specialized_semantic	Unihan 18.0.0
+慌	慌 慌	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+梁	樑 梁	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+涌	湧	unihan_semantic	Unihan 18.0.0
+蛋	疍 蜑	unihan_semantic	Unihan 18.0.0
+冰	冫 氷 𣲝	unihan_semantic	Unihan 18.0.0
+怒	怒	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+咬	齩	unihan_semantic	Unihan 18.0.0
+财	財	unihan_traditional	Unihan 18.0.0
+累	纍 累	unihan_traditional,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+辩	辯	unihan_traditional	Unihan 18.0.0
+曲	麯	unihan_traditional	Unihan 18.0.0
+逃	迯	unihan_semantic	Unihan 18.0.0
+饿	餓	unihan_traditional	Unihan 18.0.0
+刺	莿 刺	unihan_specialized_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+赞	贊	unihan_traditional	Unihan 18.0.0
+弯	彎	unihan_traditional	Unihan 18.0.0
+徒	𨑒	unihan_semantic	Unihan 18.0.0
+香	⾹	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+愤	憤	unihan_traditional	Unihan 18.0.0
+扩	擴	unihan_traditional	Unihan 18.0.0
+暖	煖	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+吨	噸 啍	unihan_traditional,unihan_semantic	Unihan 18.0.0
+绍	紹	unihan_traditional	Unihan 18.0.0
+获	獲 穫	unihan_traditional	Unihan 18.0.0
+藏	蔵	unihan_jp_new	Unihan 18.0.0
+缓	緩	unihan_traditional	Unihan 18.0.0
+奔	犇 奔	unihan_semantic,unihan_specialized_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+秘	祕 ㊙	unihan_semantic,unihan_jp_old,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+叹	嘆	unihan_traditional	Unihan 18.0.0
+窝	窩	unihan_traditional	Unihan 18.0.0
+净	凈	unihan_traditional	Unihan 18.0.0
+稳	穩	unihan_traditional	Unihan 18.0.0
+诗	詩	unihan_traditional	Unihan 18.0.0
+喂	餧 餵	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+暴	虣 暴	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+潮	潮	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+协	協	unihan_traditional	Unihan 18.0.0
+登	豋	unihan_semantic	Unihan 18.0.0
+毕	畢	unihan_traditional	Unihan 18.0.0
+纷	紛	unihan_traditional	Unihan 18.0.0
+阔	闊	unihan_traditional	Unihan 18.0.0
+阴	陰	unihan_traditional,unihan_semantic	Unihan 18.0.0
+井	丼	unihan_specialized_semantic	Unihan 18.0.0
+拼	摒 拼	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+滚	滾 𬺤	unihan_traditional,unihan_semantic	Unihan 18.0.0
+荣	榮 荣	unihan_traditional,unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+厉	厲	unihan_traditional	Unihan 18.0.0
+异	異	unihan_traditional	Unihan 18.0.0
+麦	麥 ⻨	unihan_traditional,unihan_jp_old,confusable	Unihan 18.0.0; Unicode confusables.txt
+惯	慣	unihan_traditional	Unihan 18.0.0
+谷	穀 ⾕	unihan_traditional,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+丢	丟	unihan_traditional,unihan_semantic	Unihan 18.0.0
+泛	汎	unihan_semantic	Unihan 18.0.0
+肃	肅	unihan_traditional	Unihan 18.0.0
+载	載	unihan_traditional	Unihan 18.0.0
+录	録	unihan_traditional	Unihan 18.0.0
+舒	摴	unihan_specialized_semantic	Unihan 18.0.0
+健	徤	unihan_semantic	Unihan 18.0.0
+搬	搫	unihan_semantic	Unihan 18.0.0
+禁	🈲	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+寻	尋	unihan_traditional	Unihan 18.0.0
+补	補	unihan_traditional	Unihan 18.0.0
+驼	駝	unihan_traditional	Unihan 18.0.0
+刷	㕞	unihan_semantic	Unihan 18.0.0
+扑	撲	unihan_traditional,unihan_semantic	Unihan 18.0.0
+愈	瘉 愈	unihan_specialized_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+旅	旅	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+跃	躍	unihan_traditional	Unihan 18.0.0
+彩	彩	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+拔	抜 拔	unihan_jp_new,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+幕	幙	unihan_semantic	Unihan 18.0.0
+戴	戴	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+呆	獃	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+杆	桿	unihan_traditional	Unihan 18.0.0
+沟	溝	unihan_traditional	Unihan 18.0.0
+猿	猨 蝯	unihan_semantic	Unihan 18.0.0
+瓜	⽠	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+凡	凢 凣	unihan_semantic	Unihan 18.0.0
+吓	嚇	unihan_traditional	Unihan 18.0.0
+凭	憑	unihan_traditional	Unihan 18.0.0
+扫	掃	unihan_traditional	Unihan 18.0.0
+骑	騎	unihan_traditional	Unihan 18.0.0
+冻	凍	unihan_traditional	Unihan 18.0.0
+扎	紮	unihan_semantic	Unihan 18.0.0
+纯	純	unihan_traditional	Unihan 18.0.0
+闻	聞	unihan_traditional	Unihan 18.0.0
+绩	績	unihan_traditional	Unihan 18.0.0
+讯	訊	unihan_traditional	Unihan 18.0.0
+颜	顏 顔	unihan_traditional	Unihan 18.0.0
+抢	搶	unihan_traditional	Unihan 18.0.0
+横	橫	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+疯	瘋	unihan_traditional	Unihan 18.0.0
+凉	涼 凉	unihan_traditional,unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+卷	捲 巻	unihan_traditional,unihan_jp_new	Unihan 18.0.0
+梦	夢	unihan_traditional,unihan_semantic	Unihan 18.0.0
+繁	繁	unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+铜	銅	unihan_traditional	Unihan 18.0.0
+割	割 🈹	nfkc_cjk_compat_supp,nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+损	損	unihan_traditional	Unihan 18.0.0
+摄	攝	unihan_traditional	Unihan 18.0.0
+瓶	缾 甁	unihan_semantic,unihan_jp_old	Unihan 18.0.0
+昏	昬	unihan_semantic	Unihan 18.0.0
+绳	繩	unihan_traditional	Unihan 18.0.0
+豆	荳 ⾖	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+烂	爛	unihan_traditional	Unihan 18.0.0
+烦	煩	unihan_traditional	Unihan 18.0.0
+蓝	藍	unihan_traditional	Unihan 18.0.0
+订	訂	unihan_traditional	Unihan 18.0.0
+侧	側	unihan_traditional	Unihan 18.0.0
+巩	鞏	unihan_traditional	Unihan 18.0.0
+虑	慮	unihan_traditional	Unihan 18.0.0
+软	軟	unihan_traditional	Unihan 18.0.0
+匆	悤 怱 匆	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+域	㽣 譽	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+贴	貼	unihan_traditional	Unihan 18.0.0
+赛	賽	unihan_traditional	Unihan 18.0.0
+躲	躱	unihan_z,unihan_semantic	Unihan 18.0.0
+剧	劇	unihan_traditional	Unihan 18.0.0
+释	釋	unihan_traditional	Unihan 18.0.0
+驶	駛	unihan_traditional	Unihan 18.0.0
+拥	擁	unihan_traditional	Unihan 18.0.0
+杯	盃	unihan_semantic	Unihan 18.0.0
+谋	謀	unihan_traditional	Unihan 18.0.0
+劝	勸	unihan_traditional,unihan_semantic	Unihan 18.0.0
+博	愽 博	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+仪	儀 𮯷	unihan_traditional,unihan_spoofing	Unihan 18.0.0
+睁	睜	unihan_traditional	Unihan 18.0.0
+网	網 㓁 罔 𦉽 ⽹	unihan_traditional,unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+触	觸	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+腾	騰	unihan_traditional	Unihan 18.0.0
+夹	夾	unihan_traditional	Unihan 18.0.0
+揭	結 掲	unihan_specialized_semantic,unihan_jp_new	Unihan 18.0.0
+闭	閉	unihan_traditional	Unihan 18.0.0
+浓	濃	unihan_traditional	Unihan 18.0.0
+脉	脈 䘑 衇	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+骆	駱	unihan_traditional	Unihan 18.0.0
+皱	皺	unihan_traditional	Unihan 18.0.0
+监	監	unihan_traditional	Unihan 18.0.0
+脏	臟 髒	unihan_traditional	Unihan 18.0.0
+蒸	烝	unihan_semantic	Unihan 18.0.0
+贫	貧	unihan_traditional	Unihan 18.0.0
+锅	鍋	unihan_traditional	Unihan 18.0.0
+炸	煠	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+礼	禮 礼	unihan_traditional,unihan_semantic,unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+绕	繞	unihan_traditional	Unihan 18.0.0
+塑	塐	unihan_semantic	Unihan 18.0.0
+违	違	unihan_traditional	Unihan 18.0.0
+玉	⽟	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+喷	噴	unihan_traditional	Unihan 18.0.0
+废	廢	unihan_traditional	Unihan 18.0.0
+怜	憐 怜	unihan_traditional,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+悉	怸	unihan_specialized_semantic	Unihan 18.0.0
+淡	澹	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+忆	憶	unihan_traditional	Unihan 18.0.0
+灾	災 菑 烖	unihan_traditional,unihan_semantic	Unihan 18.0.0
+恐	𢙢	unihan_semantic	Unihan 18.0.0
+隐	隱 隠	unihan_traditional,unihan_semantic	Unihan 18.0.0
+残	殘	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+额	額	unihan_traditional	Unihan 18.0.0
+亩	畝	unihan_traditional	Unihan 18.0.0
+旋	鏇	unihan_traditional	Unihan 18.0.0
+污	汙	unihan_semantic	Unihan 18.0.0
+甲	㆙	nfkc_other_cjk	Unicode 17.0.0 NFKC
+胆	膽	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+迟	遲	unihan_traditional	Unihan 18.0.0
+乘	乗	unihan_jp_new	Unihan 18.0.0
+掏	搯	unihan_semantic	Unihan 18.0.0
+缝	縫	unihan_traditional	Unihan 18.0.0
+刮	颳	unihan_traditional	Unihan 18.0.0
+串	串	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+捉	杓	unihan_specialized_semantic	Unihan 18.0.0
+捕	🈨	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+牺	犧	unihan_traditional	Unihan 18.0.0
+粒	粒	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+舍	捨	unihan_traditional,unihan_specialized_semantic	Unihan 18.0.0
+柜	櫃	unihan_traditional,unihan_semantic	Unihan 18.0.0
+遗	遺	unihan_traditional	Unihan 18.0.0
+兔	兎 兔	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+勤	勤 勤	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+珍	珎	unihan_semantic	Unihan 18.0.0
+糟	醩	unihan_semantic	Unihan 18.0.0
+辉	輝	unihan_traditional	Unihan 18.0.0
+拾	拾	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+浑	渾	unihan_traditional	Unihan 18.0.0
+唇	脣	unihan_semantic	Unihan 18.0.0
+壳	殻 殼 㱿	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+峡	峽	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+德	悳 惪 徳	unihan_semantic,unihan_jp_new	Unihan 18.0.0
+滑	滑	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+牵	牽	unihan_traditional	Unihan 18.0.0
+盛	盛	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+糖	餹 糖	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+贡	貢	unihan_traditional	Unihan 18.0.0
+哟	喲	unihan_traditional	Unihan 18.0.0
+宜	宐	unihan_semantic	Unihan 18.0.0
+敬	敬	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+暂	暫	unihan_traditional	Unihan 18.0.0
+歼	殲	unihan_traditional	Unihan 18.0.0
+竹	⽵	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+笼	籠	unihan_traditional	Unihan 18.0.0
+聪	聰	unihan_traditional	Unihan 18.0.0
+蜂	蠭	unihan_semantic	Unihan 18.0.0
+骗	騙	unihan_traditional	Unihan 18.0.0
+详	詳	unihan_traditional	Unihan 18.0.0
+貌	皃	unihan_semantic	Unihan 18.0.0
+辟	闢	unihan_traditional	Unihan 18.0.0
+亡	兦 亾	unihan_semantic	Unihan 18.0.0
+峰	峯	unihan_semantic	Unihan 18.0.0
+励	勵	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+归	歸	unihan_traditional,unihan_semantic	Unihan 18.0.0
+焊	釬	unihan_semantic	Unihan 18.0.0
+唤	喚	unihan_traditional	Unihan 18.0.0
+寸	吋 ⼨	unihan_specialized_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+毁	毀	unihan_traditional	Unihan 18.0.0
+稻	稲	unihan_jp_new	Unihan 18.0.0
+绪	緒	unihan_traditional	Unihan 18.0.0
+脆	脃	unihan_semantic	Unihan 18.0.0
+销	銷	unihan_traditional	Unihan 18.0.0
+库	庫	unihan_traditional	Unihan 18.0.0
+祝	祝 ㊗	unihan_jp_old,nfkc_cjk_compat,nfkc_enclosed_cjk	Unihan 18.0.0; Unicode 17.0.0 NFKC
+贯	貫	unihan_traditional	Unihan 18.0.0
+雷	𤴐 𩇓 雷	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+坑	阬	unihan_semantic	Unihan 18.0.0
+蒙	懞 濛 矇 𰰡	unihan_traditional,unihan_simplified	Unihan 18.0.0
+辛	⾟	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+飘	飄	unihan_traditional	Unihan 18.0.0
+披	㓟	unihan_specialized_semantic	Unihan 18.0.0
+逼	偪	unihan_semantic	Unihan 18.0.0
+闲	閑	unihan_traditional	Unihan 18.0.0
+塞	塞	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+扯	撦	unihan_semantic	Unihan 18.0.0
+狼	狼	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+锻	鍛	unihan_traditional	Unihan 18.0.0
+凳	櫈	unihan_semantic	Unihan 18.0.0
+卵	卵	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+肤	膚	unihan_traditional	Unihan 18.0.0
+辈	輩	unihan_traditional	Unihan 18.0.0
+迹	跡 蹟	unihan_traditional,unihan_semantic	Unihan 18.0.0
+巾	⼱	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+洁	潔	unihan_traditional	Unihan 18.0.0
+涨	漲	unihan_traditional	Unihan 18.0.0
+耗	秏	unihan_semantic	Unihan 18.0.0
+虚	虛	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+陷	陥	unihan_jp_new	Unihan 18.0.0
+咳	欬	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+搭	撘	unihan_semantic	Unihan 18.0.0
+狱	獄	unihan_traditional	Unihan 18.0.0
+疗	療	unihan_traditional	Unihan 18.0.0
+翅	翄	unihan_semantic	Unihan 18.0.0
+脾	脾	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+铃	鈴	unihan_traditional	Unihan 18.0.0
+雾	霧	unihan_traditional	Unihan 18.0.0
+饱	飽	unihan_traditional	Unihan 18.0.0
+拣	揀	unihan_traditional	Unihan 18.0.0
+掩	揜 揞 掩	unihan_semantic,unihan_specialized_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+趁	趂	unihan_semantic	Unihan 18.0.0
+挡	擋	unihan_traditional	Unihan 18.0.0
+晓	曉	unihan_traditional	Unihan 18.0.0
+猪	豬 猪 猪	unihan_traditional,unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+纲	綱	unihan_traditional	Unihan 18.0.0
+迈	邁	unihan_traditional	Unihan 18.0.0
+递	遞	unihan_traditional	Unihan 18.0.0
+壤	壌	unihan_jp_new	Unihan 18.0.0
+浅	淺	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+瘦	痩	unihan_jp_new	Unihan 18.0.0
+肠	腸	unihan_traditional	Unihan 18.0.0
+妙	玅	unihan_semantic	Unihan 18.0.0
+尘	塵	unihan_traditional	Unihan 18.0.0
+碑	碑	unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+齿	齒 ⻮	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+剂	劑	unihan_traditional	Unihan 18.0.0
+剑	劍	unihan_traditional	Unihan 18.0.0
+匹	疋	unihan_semantic	Unihan 18.0.0
+竞	競	unihan_traditional	Unihan 18.0.0
+凶	㐫	unihan_semantic	Unihan 18.0.0
+堵	鍺	unihan_specialized_semantic	Unihan 18.0.0
+漆	㯃 桼	unihan_semantic	Unihan 18.0.0
+纱	紗	unihan_traditional	Unihan 18.0.0
+杨	楊	unihan_traditional	Unihan 18.0.0
+瞪	瞠	unihan_semantic	Unihan 18.0.0
+缘	緣	unihan_traditional	Unihan 18.0.0
+苹	蘋	unihan_traditional	Unihan 18.0.0
+轰	轟 𮷛	unihan_traditional,unihan_semantic	Unihan 18.0.0
+挣	掙	unihan_traditional	Unihan 18.0.0
+签	簽 籤	unihan_traditional	Unihan 18.0.0
+龙	龍 ⻰	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+宿	㝛	unihan_semantic	Unihan 18.0.0
+泼	潑	unihan_traditional	Unihan 18.0.0
+溉	摡	unihan_semantic	Unihan 18.0.0
+舱	艙	unihan_traditional	Unihan 18.0.0
+闷	悶	unihan_traditional	Unihan 18.0.0
+饼	餅	unihan_traditional	Unihan 18.0.0
+捏	揑	unihan_semantic	Unihan 18.0.0
+篮	籃	unihan_traditional	Unihan 18.0.0
+芦	蘆	unihan_traditional,unihan_semantic	Unihan 18.0.0
+铅	鉛	unihan_traditional	Unihan 18.0.0
+宫	宮	unihan_traditional	Unihan 18.0.0
+汇	匯 彙	unihan_traditional	Unihan 18.0.0
+炭	炭	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+窑	窯	unihan_traditional	Unihan 18.0.0
+聚	冣	unihan_specialized_semantic	Unihan 18.0.0
+访	訪	unihan_traditional	Unihan 18.0.0
+隶	隸 ⾪	unihan_traditional,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+摊	攤	unihan_traditional	Unihan 18.0.0
+猎	獵	unihan_traditional	Unihan 18.0.0
+碍	礙 㝵	unihan_traditional,unihan_semantic	Unihan 18.0.0
+臭	臭 𦤀	unihan_jp_old,unihan_spoofing,confusable,nfkc_cjk_compat	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+词	詞	unihan_traditional	Unihan 18.0.0
+轨	軌	unihan_traditional	Unihan 18.0.0
+钓	釣	unihan_traditional	Unihan 18.0.0
+颤	顫	unihan_traditional	Unihan 18.0.0
+亏	虧 於 扵	unihan_traditional,unihan_semantic	Unihan 18.0.0
+仇	讎 讐	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+择	擇	unihan_traditional	Unihan 18.0.0
+锋	鋒	unihan_traditional	Unihan 18.0.0
+届	屆	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+岗	崗	unihan_traditional	Unihan 18.0.0
+岩	巖	unihan_semantic	Unihan 18.0.0
+岭	嶺	unihan_traditional	Unihan 18.0.0
+盐	鹽	unihan_traditional	Unihan 18.0.0
+译	譯	unihan_traditional	Unihan 18.0.0
+丛	叢	unihan_traditional	Unihan 18.0.0
+乌	烏	unihan_traditional	Unihan 18.0.0
+凑	湊	unihan_traditional,unihan_semantic,unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+厘	釐 𭀖	unihan_traditional,unihan_semantic	Unihan 18.0.0
+奖	奬 獎	unihan_traditional	Unihan 18.0.0
+径	徑 𮱻	unihan_traditional,unihan_jp_old,unihan_spoofing	Unihan 18.0.0
+欠	⽋	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+苍	蒼	unihan_traditional	Unihan 18.0.0
+辑	輯	unihan_traditional	Unihan 18.0.0
+捞	撈	unihan_traditional	Unihan 18.0.0
+株	㊑	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+润	潤	unihan_traditional	Unihan 18.0.0
+漏	漏	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+瓷	甆	unihan_semantic	Unihan 18.0.0
+纠	糾	unihan_traditional	Unihan 18.0.0
+锁	鎖	unihan_traditional	Unihan 18.0.0
+厌	厭	unihan_traditional	Unihan 18.0.0
+宗	㊪	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+捆	綑	unihan_semantic	Unihan 18.0.0
+荡	盪 蕩	unihan_traditional	Unihan 18.0.0
+蚀	蝕	unihan_traditional	Unihan 18.0.0
+裂	裂	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+骄	驕	unihan_traditional	Unihan 18.0.0
+幼	㉅	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+拨	撥	unihan_traditional	Unihan 18.0.0
+挽	輓 挽	unihan_traditional,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+锐	銳 鋭	unihan_traditional	Unihan 18.0.0
+鸣	鳴	unihan_traditional	Unihan 18.0.0
+款	欵	unihan_semantic	Unihan 18.0.0
+胳	肐 𩨘	unihan_semantic	Unihan 18.0.0
+恳	懇	unihan_traditional	Unihan 18.0.0
+稿	槀 稾	unihan_semantic	Unihan 18.0.0
+综	綜	unihan_traditional	Unihan 18.0.0
+鲸	鯨	unihan_traditional	Unihan 18.0.0
+扁	艑	unihan_specialized_semantic	Unihan 18.0.0
+朴	樸	unihan_traditional,unihan_semantic	Unihan 18.0.0
+傻	儍	unihan_semantic	Unihan 18.0.0
+拢	攏	unihan_traditional	Unihan 18.0.0
+掠	掠	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+榴	橊	unihan_semantic	Unihan 18.0.0
+滩	灘	unihan_traditional	Unihan 18.0.0
+牢	牢	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+猫	貓	unihan_traditional,unihan_semantic	Unihan 18.0.0
+蚕	蠶 𧉕	unihan_traditional,unihan_semantic,unihan_jp_old,unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+裤	褲	unihan_traditional	Unihan 18.0.0
+霜	孀	unihan_semantic	Unihan 18.0.0
+咽	嚥 咽	unihan_semantic,unihan_specialized_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+宅	宅	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+搜	𢯱 𢲷 捜 搜	unihan_semantic,unihan_jp_new,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+晴	晴 晴	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+启	啓 啟	unihan_traditional	Unihan 18.0.0
+抹	抺	unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+搁	擱	unihan_traditional	Unihan 18.0.0
+敏	勄 敏 敏	unihan_semantic,unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+漫	澷	unihan_semantic	Unihan 18.0.0
+码	碼	unihan_traditional	Unihan 18.0.0
+键	鍵	unihan_traditional	Unihan 18.0.0
+厅	廳	unihan_traditional	Unihan 18.0.0
+吊	弔	unihan_semantic	Unihan 18.0.0
+燕	鷰	unihan_specialized_semantic	Unihan 18.0.0
+舌	⾆	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+袄	襖	unihan_traditional	Unihan 18.0.0
+钉	釘	unihan_traditional	Unihan 18.0.0
+驾	駕	unihan_traditional	Unihan 18.0.0
+丘	㐀 坵	unihan_semantic	Unihan 18.0.0
+审	審	unihan_traditional	Unihan 18.0.0
+币	幣	unihan_traditional	Unihan 18.0.0
+拦	攔	unihan_traditional	Unihan 18.0.0
+浇	澆	unihan_traditional	Unihan 18.0.0
+赏	賞	unihan_traditional	Unihan 18.0.0
+鸦	鴉	unihan_traditional	Unihan 18.0.0
+伞	傘	unihan_traditional	Unihan 18.0.0
+涉	渉	unihan_jp_new	Unihan 18.0.0
+犹	猶	unihan_traditional,unihan_semantic	Unihan 18.0.0
+蛙	鼃	unihan_semantic	Unihan 18.0.0
+僚	僚	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+宪	憲	unihan_traditional	Unihan 18.0.0
+朗	朗 朗 朗	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+隆	𨺓 隆	unihan_z,unihan_jp_old,confusable,nfkc_cjk_compat	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+顽	頑	unihan_traditional	Unihan 18.0.0
+驴	驢	unihan_traditional	Unihan 18.0.0
+堤	隄	unihan_semantic	Unihan 18.0.0
+庙	廟	unihan_traditional,unihan_semantic	Unihan 18.0.0
+延	𢌛	unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+汤	湯	unihan_traditional	Unihan 18.0.0
+耕	畊 簡	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+辫	辮	unihan_traditional	Unihan 18.0.0
+闯	闖	unihan_traditional	Unihan 18.0.0
+颇	頗	unihan_traditional	Unihan 18.0.0
+哗	嘩	unihan_traditional	Unihan 18.0.0
+晒	曬	unihan_traditional,unihan_semantic	Unihan 18.0.0
+栽	㘽	unihan_semantic	Unihan 18.0.0
+洒	灑	unihan_traditional,unihan_semantic	Unihan 18.0.0
+耀	曜 燿	unihan_semantic	Unihan 18.0.0
+胀	脹	unihan_traditional	Unihan 18.0.0
+胁	脅	unihan_traditional	Unihan 18.0.0
+荒	荒	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+填	塡	unihan_z	Unihan 18.0.0
+帘	簾	unihan_traditional	Unihan 18.0.0
+攀	㐴	unihan_semantic	Unihan 18.0.0
+梅	槑 梅 梅	unihan_semantic,unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+烛	燭	unihan_traditional,unihan_semantic	Unihan 18.0.0
+悬	懸	unihan_traditional	Unihan 18.0.0
+煮	煑 䰞 煮 煮	unihan_semantic,unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+盗	盜	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+绑	綁	unihan_traditional	Unihan 18.0.0
+侦	偵	unihan_traditional	Unihan 18.0.0
+岂	豈	unihan_traditional	Unihan 18.0.0
+帜	幟	unihan_traditional	Unihan 18.0.0
+庆	慶	unihan_traditional	Unihan 18.0.0
+弃	棄	unihan_traditional	Unihan 18.0.0
+惨	慘	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+抛	拋	unihan_traditional	Unihan 18.0.0
+浸	浸	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+港	港	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+窜	竄	unihan_traditional	Unihan 18.0.0
+诚	誠	unihan_traditional	Unihan 18.0.0
+醉	酔	unihan_semantic,unihan_jp_new	Unihan 18.0.0
+刊	刋	unihan_semantic	Unihan 18.0.0
+墨	墨	unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+桩	樁	unihan_traditional	Unihan 18.0.0
+盏	盞	unihan_traditional	Unihan 18.0.0
+锦	錦	unihan_traditional	Unihan 18.0.0
+塔	㙮 墖	unihan_semantic	Unihan 18.0.0
+柳	栁 檉 柳	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+罩	䈇	unihan_semantic	Unihan 18.0.0
+贝	貝 ⻉	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+辨	辯 弁	unihan_semantic,unihan_jp_new	Unihan 18.0.0
+颠	顛	unihan_traditional	Unihan 18.0.0
+伪	偽 僞	unihan_traditional	Unihan 18.0.0
+冤	寃 冤	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+厨	廚 㕑 𢊍	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+渴	渇	unihan_jp_new	Unihan 18.0.0
+溜	溜	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+眠	緡	unihan_specialized_semantic	Unihan 18.0.0
+纶	綸	unihan_traditional	Unihan 18.0.0
+蝉	蟬	unihan_traditional	Unihan 18.0.0
+览	覽	unihan_traditional	Unihan 18.0.0
+阀	閥	unihan_traditional	Unihan 18.0.0
+频	頻	unihan_traditional	Unihan 18.0.0
+仓	倉	unihan_traditional	Unihan 18.0.0
+壶	壺	unihan_traditional	Unihan 18.0.0
+怨	𠨝	unihan_semantic	Unihan 18.0.0
+泉	洤	unihan_semantic	Unihan 18.0.0
+纹	紋	unihan_traditional	Unihan 18.0.0
+坟	墳	unihan_traditional,unihan_semantic	Unihan 18.0.0
+瓦	⽡	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+虾	蝦	unihan_traditional	Unihan 18.0.0
+衬	襯	unihan_traditional	Unihan 18.0.0
+袭	襲	unihan_traditional	Unihan 18.0.0
+谅	諒	unihan_traditional	Unihan 18.0.0
+乙	㇠ ⼄ ㆚	confusable,nfkc_kangxi,nfkc_other_cjk	Unicode confusables.txt; Unicode 17.0.0 NFKC
+倘	儻	unihan_semantic	Unihan 18.0.0
+卧	臥	unihan_semantic	Unihan 18.0.0
+矮	躷	unihan_semantic	Unihan 18.0.0
+昂	昻	unihan_semantic	Unihan 18.0.0
+栏	欄	unihan_traditional	Unihan 18.0.0
+砖	磚	unihan_traditional	Unihan 18.0.0
+餐	湌 飡	unihan_semantic	Unihan 18.0.0
+夸	誇	unihan_traditional,unihan_semantic	Unihan 18.0.0
+崖	厓	unihan_semantic	Unihan 18.0.0
+拆	責	unihan_specialized_semantic	Unihan 18.0.0
+欲	慾	unihan_semantic	Unihan 18.0.0
+沫	沬	unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+涡	渦	unihan_traditional	Unihan 18.0.0
+纵	縱	unihan_traditional	Unihan 18.0.0
+饮	飲	unihan_traditional	Unihan 18.0.0
+龄	齡	unihan_traditional	Unihan 18.0.0
+丹	丹	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+嘻	咥	unihan_specialized_semantic	Unihan 18.0.0
+御	禦 馭	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+撑	撐	unihan_traditional,unihan_semantic	Unihan 18.0.0
+甘	⽢	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+袜	襪	unihan_traditional,unihan_semantic	Unihan 18.0.0
+钩	鈎 鉤	unihan_traditional	Unihan 18.0.0
+铝	鋁	unihan_traditional	Unihan 18.0.0
+鼠	⿏	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+拧	擰	unihan_traditional	Unihan 18.0.0
+搅	攪	unihan_traditional	Unihan 18.0.0
+淹	渰 淊 淹	unihan_semantic,unihan_specialized_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+渔	漁	unihan_traditional	Unihan 18.0.0
+纬	緯	unihan_traditional	Unihan 18.0.0
+购	購	unihan_traditional	Unihan 18.0.0
+鸭	鴨	unihan_traditional	Unihan 18.0.0
+兽	獸	unihan_traditional	Unihan 18.0.0
+呈	呈	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+恒	恆	unihan_traditional,unihan_z,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+氏	⽒	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+淋	淋	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+溪	渓	unihan_jp_new	Unihan 18.0.0
+罐	礶 缶	unihan_semantic,unihan_jp_new	Unihan 18.0.0
+蚁	蟻	unihan_traditional	Unihan 18.0.0
+蚂	螞	unihan_traditional	Unihan 18.0.0
+蜡	蠟 䄍	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+诞	誕	unihan_traditional	Unihan 18.0.0
+逮	迨	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+饰	飾	unihan_traditional	Unihan 18.0.0
+剪	翦	unihan_semantic	Unihan 18.0.0
+叠	疊 曡	unihan_traditional,unihan_semantic	Unihan 18.0.0
+嗽	瘶	unihan_semantic	Unihan 18.0.0
+悔	悔 悔	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+绘	繪	unihan_traditional	Unihan 18.0.0
+耸	聳	unihan_traditional	Unihan 18.0.0
+蝇	蠅	unihan_traditional,unihan_semantic	Unihan 18.0.0
+豫	預	unihan_semantic	Unihan 18.0.0
+轴	軸	unihan_traditional	Unihan 18.0.0
+尝	嘗	unihan_traditional	Unihan 18.0.0
+慎	愼 慎 慎	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+潜	潛	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+皂	皁	unihan_semantic	Unihan 18.0.0
+窃	竊	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+缸	堈 罁	unihan_semantic	Unihan 18.0.0
+肢	胑	unihan_semantic	Unihan 18.0.0
+艳	艷	unihan_traditional	Unihan 18.0.0
+诧	詫	unihan_traditional	Unihan 18.0.0
+雕	㓮 彫 鵰	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+霉	黴	unihan_traditional	Unihan 18.0.0
+冈	岡	unihan_traditional	Unihan 18.0.0
+勉	勉 勉	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+愧	媿	unihan_semantic	Unihan 18.0.0
+揪	揫	unihan_semantic	Unihan 18.0.0
+晰	晳	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+灿	燦	unihan_traditional	Unihan 18.0.0
+瓣	弁	unihan_jp_new	Unihan 18.0.0
+症	癥	unihan_traditional	Unihan 18.0.0
+胶	膠 㬵	unihan_traditional,unihan_spoofing	Unihan 18.0.0
+闺	閨	unihan_traditional	Unihan 18.0.0
+隙	𨻶	unihan_semantic	Unihan 18.0.0
+饥	飢 饑	unihan_traditional	Unihan 18.0.0
+馒	饅	unihan_traditional	Unihan 18.0.0
+债	債	unihan_traditional	Unihan 18.0.0
+弓	⼸	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+旦	𬺣	unihan_semantic	Unihan 18.0.0
+李	李	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+粪	糞	unihan_traditional	Unihan 18.0.0
+耻	恥	unihan_traditional,unihan_semantic	Unihan 18.0.0
+誉	譽	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+贸	貿	unihan_traditional	Unihan 18.0.0
+酱	醬	unihan_traditional	Unihan 18.0.0
+铸	鑄	unihan_traditional	Unihan 18.0.0
+饲	飼	unihan_traditional	Unihan 18.0.0
+仙	僊	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+嘱	囑	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+婴	嬰	unihan_traditional	Unihan 18.0.0
+斥	㡿	unihan_semantic	Unihan 18.0.0
+硫	硫	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+笨	㤒	unihan_semantic	Unihan 18.0.0
+芒	杧	unihan_semantic	Unihan 18.0.0
+蝶	蜨	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+邻	鄰	unihan_traditional	Unihan 18.0.0
+页	頁 ⻚	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+驰	馳	unihan_traditional	Unihan 18.0.0
+凿	鑿	unihan_traditional	Unihan 18.0.0
+匀	勻	unihan_traditional,unihan_semantic	Unihan 18.0.0
+宴	讌	unihan_semantic	Unihan 18.0.0
+崭	嶄	unihan_traditional	Unihan 18.0.0
+渗	滲	unihan_traditional	Unihan 18.0.0
+焰	燄	unihan_semantic	Unihan 18.0.0
+瞅	矁 𬑡	unihan_semantic	Unihan 18.0.0
+缚	縛	unihan_traditional	Unihan 18.0.0
+蛛	鼄	unihan_semantic	Unihan 18.0.0
+赤	𤆍 ⾚	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+迁	遷	unihan_traditional,unihan_semantic	Unihan 18.0.0
+慨	慨	unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+挫	繲	unihan_semantic	Unihan 18.0.0
+苏	囌 蘇	unihan_traditional	Unihan 18.0.0
+讶	訝	unihan_traditional	Unihan 18.0.0
+躁	趮	unihan_semantic	Unihan 18.0.0
+鉴	鑒	unihan_traditional	Unihan 18.0.0
+驻	駐	unihan_traditional	Unihan 18.0.0
+侮	㑄 侮 侮	unihan_semantic,unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+吁	籲	unihan_traditional	Unihan 18.0.0
+扰	擾	unihan_traditional	Unihan 18.0.0
+瞒	瞞	unihan_traditional	Unihan 18.0.0
+缠	纏	unihan_traditional	Unihan 18.0.0
+苇	葦	unihan_traditional	Unihan 18.0.0
+诊	診	unihan_traditional	Unihan 18.0.0
+辽	遼	unihan_traditional	Unihan 18.0.0
+邮	郵	unihan_traditional	Unihan 18.0.0
+丑	醜	unihan_traditional	Unihan 18.0.0
+凹	𠕄	unihan_semantic	Unihan 18.0.0
+刹	剎	unihan_traditional	Unihan 18.0.0
+懒	懶	unihan_traditional	Unihan 18.0.0
+狭	狹	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+碱	鹼 鹻	unihan_semantic	Unihan 18.0.0
+芽	芽	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+虏	虜	unihan_traditional	Unihan 18.0.0
+贼	賊	unihan_traditional	Unihan 18.0.0
+辅	輔	unihan_traditional	Unihan 18.0.0
+辐	輻	unihan_traditional	Unihan 18.0.0
+陡	阧	unihan_semantic	Unihan 18.0.0
+陵	𨻪 陵	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+颂	頌	unihan_traditional	Unihan 18.0.0
+丙	㆛	nfkc_other_cjk	Unicode 17.0.0 NFKC
+吞	呑	unihan_semantic	Unihan 18.0.0
+夕	タ ﾀ ⼣	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+屿	嶼	unihan_traditional	Unihan 18.0.0
+汹	洶	unihan_traditional	Unihan 18.0.0
+浊	濁	unihan_traditional	Unihan 18.0.0
+淀	澱	unihan_traditional	Unihan 18.0.0
+烫	燙	unihan_traditional	Unihan 18.0.0
+爪	㕚 爫 ⽖	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+竖	竪 豎	unihan_traditional	Unihan 18.0.0
+竿	𣔼	unihan_semantic	Unihan 18.0.0
+绷	綳 繃	unihan_traditional	Unihan 18.0.0
+翘	翹	unihan_traditional	Unihan 18.0.0
+蚊	蟁	unihan_semantic	Unihan 18.0.0
+谊	誼	unihan_traditional	Unihan 18.0.0
+贪	貪	unihan_traditional	Unihan 18.0.0
+黎	黎	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+华	華	unihan_traditional	Unihan 18.0.0
+昼	晝	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+柄	棅	unihan_semantic	Unihan 18.0.0
+烁	爍	unihan_traditional	Unihan 18.0.0
+贱	賤	unihan_traditional	Unihan 18.0.0
+铲	鏟	unihan_traditional	Unihan 18.0.0
+囱	囪	unihan_traditional,unihan_semantic	Unihan 18.0.0
+圣	聖	unihan_traditional,unihan_semantic	Unihan 18.0.0
+垄	壟	unihan_traditional	Unihan 18.0.0
+垒	壘	unihan_traditional	Unihan 18.0.0
+寡	關	unihan_semantic	Unihan 18.0.0
+巢	巣 巢	unihan_jp_new,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+沥	瀝	unihan_traditional	Unihan 18.0.0
+炯	烱	unihan_semantic	Unihan 18.0.0
+荔	栛	unihan_semantic	Unihan 18.0.0
+赖	賴	unihan_traditional	Unihan 18.0.0
+锣	鑼	unihan_traditional	Unihan 18.0.0
+鹊	鵲	unihan_traditional	Unihan 18.0.0
+乃	迺 廼	unihan_semantic	Unihan 18.0.0
+恼	惱	unihan_traditional	Unihan 18.0.0
+拜	拝	unihan_jp_new	Unihan 18.0.0
+搀	攙	unihan_traditional	Unihan 18.0.0
+昧	昩	unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+滋	滋 滋	nfkc_cjk_compat,nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+绒	絨	unihan_traditional	Unihan 18.0.0
+络	絡	unihan_traditional	Unihan 18.0.0
+署	穎 署	unihan_specialized_semantic,unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+覆	覆	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+讼	訟	unihan_traditional	Unihan 18.0.0
+轿	轎	unihan_traditional	Unihan 18.0.0
+霸	覇	unihan_semantic,unihan_jp_new	Unihan 18.0.0
+驮	馱	unihan_traditional	Unihan 18.0.0
+亚	亞	unihan_traditional	Unihan 18.0.0
+劣	劣	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+咙	嚨	unihan_traditional	Unihan 18.0.0
+嫩	媆 𡞾 嫰	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+尔	爾 尒	unihan_traditional,unihan_semantic	Unihan 18.0.0
+捡	撿	unihan_traditional	Unihan 18.0.0
+粘	黏	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+纽	紐	unihan_traditional	Unihan 18.0.0
+罚	罰	unihan_traditional	Unihan 18.0.0
+谦	謙	unihan_traditional	Unihan 18.0.0
+谬	謬	unihan_traditional	Unihan 18.0.0
+顷	頃	unihan_traditional	Unihan 18.0.0
+驳	駁	unihan_traditional	Unihan 18.0.0
+储	儲	unihan_traditional	Unihan 18.0.0
+剿	𠞰	unihan_semantic	Unihan 18.0.0
+卜	蔔 ト ﾄ ⼘ ⺊	unihan_traditional,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+喇	喇	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+弥	彌 瀰	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+搂	摟	unihan_traditional	Unihan 18.0.0
+杰	傑	unihan_traditional,unihan_semantic	Unihan 18.0.0
+氓	甿	unihan_semantic	Unihan 18.0.0
+沸	㵒	unihan_semantic	Unihan 18.0.0
+涤	滌	unihan_traditional	Unihan 18.0.0
+灶	竈	unihan_traditional,unihan_semantic	Unihan 18.0.0
+萝	蘿	unihan_traditional	Unihan 18.0.0
+融	螎	unihan_semantic	Unihan 18.0.0
+赚	賺	unihan_traditional	Unihan 18.0.0
+辣	辢	unihan_semantic	Unihan 18.0.0
+钞	鈔	unihan_traditional	Unihan 18.0.0
+锡	錫	unihan_traditional	Unihan 18.0.0
+阐	闡	unihan_traditional	Unihan 18.0.0
+雇	僱	unihan_semantic	Unihan 18.0.0
+吟	唫	unihan_semantic	Unihan 18.0.0
+坝	垻 壩	unihan_traditional	Unihan 18.0.0
+垫	墊	unihan_traditional	Unihan 18.0.0
+恍	怳	unihan_semantic	Unihan 18.0.0
+惭	慚	unihan_traditional	Unihan 18.0.0
+砌	纖	unihan_semantic	Unihan 18.0.0
+绸	綢	unihan_traditional	Unihan 18.0.0
+羡	羨	unihan_semantic	Unihan 18.0.0
+肿	腫	unihan_traditional	Unihan 18.0.0
+询	詢	unihan_traditional	Unihan 18.0.0
+诸	諸	unihan_traditional	Unihan 18.0.0
+赔	賠	unihan_traditional	Unihan 18.0.0
+踌	躊	unihan_traditional	Unihan 18.0.0
+逻	邏	unihan_traditional	Unihan 18.0.0
+陈	陳	unihan_traditional	Unihan 18.0.0
+鹅	鵝	unihan_traditional	Unihan 18.0.0
+忧	憂	unihan_traditional	Unihan 18.0.0
+悦	悅	unihan_traditional,unihan_z,unihan_semantic	Unihan 18.0.0
+捣	搗	unihan_traditional	Unihan 18.0.0
+档	檔	unihan_traditional	Unihan 18.0.0
+泌	泌	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+溅	濺	unihan_traditional	Unihan 18.0.0
+税	稅	unihan_traditional,unihan_z	Unihan 18.0.0
+辞	辭 辤 辞	unihan_traditional,unihan_semantic,unihan_jp_old,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+遥	遙	unihan_traditional	Unihan 18.0.0
+陶	匋	unihan_semantic	Unihan 18.0.0
+饶	饒	unihan_traditional	Unihan 18.0.0
+丧	喪	unihan_traditional	Unihan 18.0.0
+俯	頫	unihan_semantic	Unihan 18.0.0
+奈	柰 奈	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+宁	寧	unihan_traditional	Unihan 18.0.0
+帆	㠶 颿 拚	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+廓	廓	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+拟	擬	unihan_traditional	Unihan 18.0.0
+绣	綉 繡	unihan_traditional	Unihan 18.0.0
+躬	躳	unihan_semantic	Unihan 18.0.0
+酬	酧 醻	unihan_semantic	Unihan 18.0.0
+锄	鋤	unihan_traditional	Unihan 18.0.0
+锈	銹 鏽	unihan_traditional	Unihan 18.0.0
+阅	閱 閲	unihan_traditional	Unihan 18.0.0
+隧	𡑞	unihan_semantic	Unihan 18.0.0
+册	冊	unihan_traditional	Unihan 18.0.0
+啸	嘯	unihan_traditional	Unihan 18.0.0
+姻	婣	unihan_semantic	Unihan 18.0.0
+敷	尃 旉	unihan_semantic	Unihan 18.0.0
+棋	棊 碁	unihan_semantic	Unihan 18.0.0
+涛	濤	unihan_traditional	Unihan 18.0.0
+熔	鎔	unihan_semantic	Unihan 18.0.0
+狮	獅	unihan_traditional	Unihan 18.0.0
+疏	疎	unihan_semantic	Unihan 18.0.0
+纳	納	unihan_traditional	Unihan 18.0.0
+舰	艦 𮶙	unihan_traditional,unihan_semantic	Unihan 18.0.0
+谎	謊	unihan_traditional	Unihan 18.0.0
+趋	趨	unihan_traditional,unihan_semantic	Unihan 18.0.0
+轧	軋	unihan_traditional	Unihan 18.0.0
+颁	頒	unihan_traditional	Unihan 18.0.0
+骡	騾	unihan_traditional	Unihan 18.0.0
+奸	姦	unihan_traditional	Unihan 18.0.0
+寿	壽 夀 寿	unihan_traditional,unihan_semantic,unihan_jp_old,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+慈	㤵 慈	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+捷	㨗	unihan_semantic	Unihan 18.0.0
+枣	棗	unihan_traditional	Unihan 18.0.0
+毡	氈	unihan_traditional,unihan_semantic	Unihan 18.0.0
+申	🈸	nfkc_enclosed_cjk	Unicode 17.0.0 NFKC
+祥	祥	unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+穗	穂	unihan_jp_new	Unihan 18.0.0
+蠕	蝡	unihan_semantic	Unihan 18.0.0
+谨	謹	unihan_traditional	Unihan 18.0.0
+闸	閘	unihan_traditional	Unihan 18.0.0
+骤	驟	unihan_traditional	Unihan 18.0.0
+孙	孫	unihan_traditional	Unihan 18.0.0
+寇	宼	unihan_semantic	Unihan 18.0.0
+庞	龐	unihan_traditional	Unihan 18.0.0
+憋	𢠳	unihan_semantic	Unihan 18.0.0
+晕	暈	unihan_traditional	Unihan 18.0.0
+柏	栢 孛	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+烘	灴	unihan_semantic	Unihan 18.0.0
+熏	燻 𤑕	unihan_semantic	Unihan 18.0.0
+舀	抌 𦥝	unihan_semantic,unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+荐	薦	unihan_traditional,unihan_semantic	Unihan 18.0.0
+蔼	藹	unihan_traditional	Unihan 18.0.0
+讥	譏	unihan_traditional	Unihan 18.0.0
+谣	謠 謡	unihan_traditional	Unihan 18.0.0
+跺	跥	unihan_z,unihan_semantic	Unihan 18.0.0
+鹰	鷹	unihan_traditional	Unihan 18.0.0
+厢	廂	unihan_traditional	Unihan 18.0.0
+叙	敘 敍	unihan_traditional,unihan_semantic,unihan_jp_old	Unihan 18.0.0
+携	攜	unihan_traditional,unihan_semantic	Unihan 18.0.0
+摩	摩	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+滥	濫	unihan_traditional	Unihan 18.0.0
+狸	貍	unihan_semantic	Unihan 18.0.0
+琢	𤥨 琢	unihan_spoofing,confusable,nfkc_cjk_compat	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+畅	暢	unihan_traditional	Unihan 18.0.0
+糕	餻	unihan_semantic	Unihan 18.0.0
+绢	絹	unihan_traditional	Unihan 18.0.0
+绵	綿	unihan_traditional	Unihan 18.0.0
+缕	縷	unihan_traditional	Unihan 18.0.0
+萤	螢	unihan_traditional	Unihan 18.0.0
+萨	薩	unihan_traditional	Unihan 18.0.0
+镀	鍍	unihan_traditional	Unihan 18.0.0
+劈	擗	unihan_semantic	Unihan 18.0.0
+厦	廈	unihan_traditional,unihan_semantic	Unihan 18.0.0
+啃	齦	unihan_semantic	Unihan 18.0.0
+屉	屜	unihan_traditional,unihan_semantic	Unihan 18.0.0
+捍	扞	unihan_semantic	Unihan 18.0.0
+毙	斃	unihan_traditional	Unihan 18.0.0
+浆	漿	unihan_traditional	Unihan 18.0.0
+湾	灣	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+漾	瀁	unihan_semantic	Unihan 18.0.0
+碌	碌 碌	nfkc_cjk_compat,nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+粹	粋	unihan_jp_new	Unihan 18.0.0
+缴	繳	unihan_traditional	Unihan 18.0.0
+钳	鉗	unihan_traditional	Unihan 18.0.0
+镶	鑲	unihan_traditional	Unihan 18.0.0
+丁	㆜	nfkc_other_cjk	Unicode 17.0.0 NFKC
+凄	淒	unihan_semantic	Unihan 18.0.0
+凤	鳳	unihan_traditional	Unihan 18.0.0
+尿	尿	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+弦	絃	unihan_semantic	Unihan 18.0.0
+惕	悐	unihan_semantic	Unihan 18.0.0
+惧	懼	unihan_traditional,unihan_semantic	Unihan 18.0.0
+桨	槳	unihan_traditional	Unihan 18.0.0
+欧	歐	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+淳	湻	unihan_semantic	Unihan 18.0.0
+痒	癢	unihan_traditional,unihan_semantic	Unihan 18.0.0
+瞥	苤	unihan_semantic	Unihan 18.0.0
+祸	禍	unihan_traditional	Unihan 18.0.0
+稚	䕌 穉 稺	unihan_semantic	Unihan 18.0.0
+糙	㿷	unihan_semantic	Unihan 18.0.0
+绅	紳	unihan_traditional	Unihan 18.0.0
+羽	⽻ 羽	confusable,nfkc_kangxi,nfkc_cjk_compat	Unicode confusables.txt; Unicode 17.0.0 NFKC
+舔	餂	unihan_semantic	Unihan 18.0.0
+豺	犲	unihan_semantic	Unihan 18.0.0
+郑	鄭	unihan_traditional	Unihan 18.0.0
+鹃	鵑	unihan_traditional	Unihan 18.0.0
+咀	觜	unihan_semantic	Unihan 18.0.0
+噪	喿 譟	unihan_semantic	Unihan 18.0.0
+娱	娛 娯	unihan_traditional,unihan_z	Unihan 18.0.0
+屠	屠	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+惩	懲	unihan_traditional,unihan_semantic	Unihan 18.0.0
+捐	捐	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+捶	箠	unihan_semantic	Unihan 18.0.0
+枢	樞	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+槛	檻	unihan_traditional	Unihan 18.0.0
+秤	稱	unihan_specialized_semantic	Unihan 18.0.0
+篱	籬	unihan_traditional	Unihan 18.0.0
+臣	⾂	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+茎	莖	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+诡	詭	unihan_traditional	Unihan 18.0.0
+贺	賀	unihan_traditional	Unihan 18.0.0
+蹄	蹏	unihan_semantic	Unihan 18.0.0
+铀	鈾	unihan_traditional	Unihan 18.0.0
+锤	錘	unihan_traditional	Unihan 18.0.0
+锹	鍬	unihan_traditional	Unihan 18.0.0
+哑	啞	unihan_traditional	Unihan 18.0.0
+唬	諕 猇 虓	unihan_semantic	Unihan 18.0.0
+唾	涶	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+嗅	齅	unihan_semantic	Unihan 18.0.0
+尸	屍 ⼫	unihan_traditional,unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+悠	滺	unihan_semantic	Unihan 18.0.0
+抿	㨉	unihan_semantic	Unihan 18.0.0
+掷	擲	unihan_traditional	Unihan 18.0.0
+搪	傏	unihan_semantic	Unihan 18.0.0
+旷	曠	unihan_traditional	Unihan 18.0.0
+梨	棃 梨	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+涕	䶏	unihan_semantic	Unihan 18.0.0
+疆	畺 將	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+缀	綴	unihan_traditional	Unihan 18.0.0
+腮	顋	unihan_semantic	Unihan 18.0.0
+茧	繭	unihan_traditional	Unihan 18.0.0
+莹	瑩	unihan_traditional	Unihan 18.0.0
+蕴	藴 蘊	unihan_traditional	Unihan 18.0.0
+藤	籐	unihan_semantic	Unihan 18.0.0
+讽	諷	unihan_traditional	Unihan 18.0.0
+诬	誣	unihan_traditional	Unihan 18.0.0
+诵	誦	unihan_traditional	Unihan 18.0.0
+贩	販	unihan_traditional	Unihan 18.0.0
+蹭	矰	unihan_specialized_semantic	Unihan 18.0.0
+锯	鋸	unihan_traditional	Unihan 18.0.0
+镁	鎂	unihan_traditional	Unihan 18.0.0
+镰	鐮	unihan_traditional	Unihan 18.0.0
+丸	丸	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+勒	勒	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+匙	鍉	unihan_semantic	Unihan 18.0.0
+卑	卑 𭅡 卑	unihan_jp_old,confusable,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+吉	𠮷	unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+坠	墜	unihan_traditional	Unihan 18.0.0
+姜	薑	unihan_traditional	Unihan 18.0.0
+峦	巒	unihan_traditional	Unihan 18.0.0
+崎	㟢 埼 嵜 碕 陭 﨑 𥔎	unihan_semantic	Unihan 18.0.0
+帚	箒	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+廉	廉	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+慷	忼	unihan_semantic	Unihan 18.0.0
+抚	撫	unihan_traditional	Unihan 18.0.0
+拭	𢂑	unihan_semantic	Unihan 18.0.0
+掐	𠜼	unihan_semantic	Unihan 18.0.0
+暑	暑 暑	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+氢	氫	unihan_traditional	Unihan 18.0.0
+犀	犀	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+狈	狽	unihan_traditional	Unihan 18.0.0
+瘪	癟	unihan_traditional	Unihan 18.0.0
+秃	禿	unihan_traditional,unihan_semantic	Unihan 18.0.0
+绚	絢	unihan_traditional	Unihan 18.0.0
+舟	⾈	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+薯	藷	unihan_semantic	Unihan 18.0.0
+衔	銜	unihan_traditional	Unihan 18.0.0
+襟	衿	unihan_semantic	Unihan 18.0.0
+谴	譴	unihan_traditional	Unihan 18.0.0
+蹋	蹹	unihan_semantic	Unihan 18.0.0
+郁	鬱 喐	unihan_traditional,unihan_semantic	Unihan 18.0.0
+钥	鑰	unihan_traditional	Unihan 18.0.0
+锌	鋅	unihan_traditional	Unihan 18.0.0
+锭	錠	unihan_traditional	Unihan 18.0.0
+颈	頸	unihan_traditional	Unihan 18.0.0
+鸥	鷗	unihan_traditional	Unihan 18.0.0
+刨	鉋	unihan_semantic	Unihan 18.0.0
+啼	嗁	unihan_semantic	Unihan 18.0.0
+娇	嬌	unihan_traditional	Unihan 18.0.0
+峨	峩	unihan_semantic	Unihan 18.0.0
+峭	陗	unihan_semantic	Unihan 18.0.0
+巡	廵 巡	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+撂	㨼	unihan_semantic	Unihan 18.0.0
+曰	⽈	nfkc_kangxi	Unicode 17.0.0 NFKC
+犬	犭 ⽝	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+琐	瑣	unihan_traditional	Unihan 18.0.0
+睫	䀹	unihan_semantic	Unihan 18.0.0
+秆	稈	unihan_traditional,unihan_semantic	Unihan 18.0.0
+窖	窌	unihan_semantic	Unihan 18.0.0
+筛	篩	unihan_traditional	Unihan 18.0.0
+缔	締	unihan_traditional	Unihan 18.0.0
+菇	菰 𦱄	unihan_semantic	Unihan 18.0.0
+蔑	衊	unihan_traditional	Unihan 18.0.0
+蘑	藦	unihan_semantic	Unihan 18.0.0
+裙	帬 裠	unihan_semantic	Unihan 18.0.0
+褐	褐	unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+诱	誘	unihan_traditional	Unihan 18.0.0
+踪	蹤	unihan_traditional,unihan_semantic	Unihan 18.0.0
+驱	驅	unihan_traditional	Unihan 18.0.0
+鲤	鯉	unihan_traditional	Unihan 18.0.0
+佑	祐	unihan_semantic	Unihan 18.0.0
+偿	償	unihan_traditional	Unihan 18.0.0
+呜	嗚	unihan_traditional	Unihan 18.0.0
+咒	呪	unihan_semantic	Unihan 18.0.0
+帅	帥	unihan_traditional	Unihan 18.0.0
+恋	戀	unihan_traditional,unihan_semantic,unihan_specialized_semantic,unihan_jp_old	Unihan 18.0.0
+抡	掄	unihan_traditional	Unihan 18.0.0
+拇	𧿹	unihan_semantic	Unihan 18.0.0
+挟	挾	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+捻	捻	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+椭	橢	unihan_traditional	Unihan 18.0.0
+浩	浩	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+滨	濱	unihan_traditional	Unihan 18.0.0
+笛	篴	unihan_semantic	Unihan 18.0.0
+芝	芝	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+菊	菊	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+蜗	蝸	unihan_traditional	Unihan 18.0.0
+衅	釁	unihan_traditional,unihan_semantic	Unihan 18.0.0
+钙	鈣	unihan_traditional	Unihan 18.0.0
+靴	鞾	unihan_semantic	Unihan 18.0.0
+韧	韌	unihan_traditional	Unihan 18.0.0
+颖	穎	unihan_traditional	Unihan 18.0.0
+馋	饞	unihan_traditional	Unihan 18.0.0
+鸽	鴿	unihan_traditional	Unihan 18.0.0
+龟	龜 ⻳	unihan_traditional,confusable,nfkc_radicals_supp	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+厕	厠 廁	unihan_traditional	Unihan 18.0.0
+吻	呡 肳	unihan_semantic	Unihan 18.0.0
+咸	鹹	unihan_traditional	Unihan 18.0.0
+嘘	噓	unihan_traditional	Unihan 18.0.0
+坎	埳	unihan_semantic	Unihan 18.0.0
+垦	墾	unihan_traditional	Unihan 18.0.0
+撵	攆	unihan_traditional	Unihan 18.0.0
+攒	攢	unihan_traditional	Unihan 18.0.0
+泄	洩 渫	unihan_semantic	Unihan 18.0.0
+溃	潰	unihan_traditional	Unihan 18.0.0
+犁	犂	unihan_semantic	Unihan 18.0.0
+玲	玲	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+痹	痺	unihan_semantic	Unihan 18.0.0
+砾	礫	unihan_traditional	Unihan 18.0.0
+穆	𥟟	unihan_semantic	Unihan 18.0.0
+蔗	𧀹	unihan_semantic	Unihan 18.0.0
+蛆	𧐅	unihan_semantic	Unihan 18.0.0
+诫	誡	unihan_traditional	Unihan 18.0.0
+赌	賭	unihan_traditional	Unihan 18.0.0
+躯	軀	unihan_traditional	Unihan 18.0.0
+酿	釀	unihan_traditional	Unihan 18.0.0
+钦	欽	unihan_traditional	Unihan 18.0.0
+颊	頰	unihan_traditional	Unihan 18.0.0
+饺	餃	unihan_traditional	Unihan 18.0.0
+馅	餡	unihan_traditional	Unihan 18.0.0
+驹	駒	unihan_traditional	Unihan 18.0.0
+鹿	⿅ 鹿	confusable,nfkc_kangxi,nfkc_cjk_compat	Unicode confusables.txt; Unicode 17.0.0 NFKC
+俭	儉	unihan_traditional	Unihan 18.0.0
+宾	賓	unihan_traditional	Unihan 18.0.0
+庸	㐯 𠆌	unihan_semantic	Unihan 18.0.0
+磊	磥 磊	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+箩	籮	unihan_traditional	Unihan 18.0.0
+缎	緞	unihan_traditional	Unihan 18.0.0
+翔	詳 𫅧	unihan_semantic	Unihan 18.0.0
+舆	輿	unihan_traditional	Unihan 18.0.0
+葬	塟	unihan_semantic	Unihan 18.0.0
+葱	蔥	unihan_traditional,unihan_semantic	Unihan 18.0.0
+逊	遜	unihan_traditional	Unihan 18.0.0
+链	鏈	unihan_traditional	Unihan 18.0.0
+陋	陋	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+乔	喬	unihan_traditional,unihan_semantic	Unihan 18.0.0
+乾	乹 亁	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+仆	僕	unihan_traditional	Unihan 18.0.0
+仑	侖	unihan_traditional	Unihan 18.0.0
+仟	阡	unihan_semantic	Unihan 18.0.0
+伦	倫	unihan_traditional	Unihan 18.0.0
+佣	傭	unihan_traditional	Unihan 18.0.0
+侠	俠	unihan_traditional	Unihan 18.0.0
+侣	侶	unihan_traditional,unihan_semantic	Unihan 18.0.0
+侥	僥	unihan_traditional	Unihan 18.0.0
+侨	僑	unihan_traditional	Unihan 18.0.0
+侩	儈	unihan_traditional	Unihan 18.0.0
+俞	兪	unihan_semantic	Unihan 18.0.0
+倪	𮯴	unihan_semantic	Unihan 18.0.0
+僧	僧 僧	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+儒	㐵	unihan_semantic	Unihan 18.0.0
+儡	酹	unihan_specialized_semantic	Unihan 18.0.0
+兑	兌	unihan_traditional,unihan_z,unihan_semantic	Unihan 18.0.0
+兰	蘭	unihan_traditional	Unihan 18.0.0
+兹	茲 玆	unihan_traditional,unihan_semantic	Unihan 18.0.0
+冀	冀	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+冉	冄	unihan_semantic	Unihan 18.0.0
+冕	冕	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+冗	冗 宂 ⺴	unihan_semantic,confusable,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+冯	馮	unihan_traditional	Unihan 18.0.0
+凌	凌	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+凛	凜 懔	unihan_traditional,unihan_semantic	Unihan 18.0.0
+凯	凱	unihan_traditional	Unihan 18.0.0
+函	凾 圅	unihan_semantic	Unihan 18.0.0
+刃	刄 刃	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+刘	劉	unihan_traditional,unihan_semantic	Unihan 18.0.0
+删	刪	unihan_traditional,unihan_semantic	Unihan 18.0.0
+刽	劊	unihan_traditional	Unihan 18.0.0
+剁	刴	unihan_semantic	Unihan 18.0.0
+剃	鬀	unihan_semantic	Unihan 18.0.0
+剐	剮	unihan_traditional	Unihan 18.0.0
+劫	刦 刧 刼	unihan_semantic	Unihan 18.0.0
+勋	勛	unihan_traditional	Unihan 18.0.0
+勺	勺 勺	nfkc_cjk_compat,nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+匈	胷	unihan_semantic	Unihan 18.0.0
+匝	帀 迊 𠂝	unihan_semantic	Unihan 18.0.0
+匿	匿	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+卉	芔 卉	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+卒	䘚	unihan_semantic	Unihan 18.0.0
+卓	𬺥 棹	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+卢	盧	unihan_traditional	Unihan 18.0.0
+卤	滷 鹵 ⻧	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+卯	戼 夘	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+卿	卿 卿 卿	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+厄	戹	unihan_semantic	Unihan 18.0.0
+厩	廄 廐	unihan_traditional,unihan_semantic	Unihan 18.0.0
+叁	叄	unihan_traditional	Unihan 18.0.0
+叉	釵	unihan_specialized_semantic	Unihan 18.0.0
+吏	吏	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+吕	呂	unihan_traditional	Unihan 18.0.0
+吝	恡 悋 吝	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+吴	吳 呉	unihan_traditional,unihan_z	Unihan 18.0.0
+呕	嘔	unihan_traditional	Unihan 18.0.0
+呛	嗆	unihan_traditional	Unihan 18.0.0
+咏	詠	unihan_traditional,unihan_semantic	Unihan 18.0.0
+咨	嗞 諮	unihan_semantic	Unihan 18.0.0
+唁	喭	unihan_semantic	Unihan 18.0.0
+唉	欸	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+唐	唐	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+啮	嚙	unihan_traditional	Unihan 18.0.0
+喧	諠	unihan_semantic	Unihan 18.0.0
+喳	喳	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+嚎	嗥 噑	unihan_semantic	Unihan 18.0.0
+嚣	囂	unihan_traditional	Unihan 18.0.0
+囤	𥫱	unihan_semantic	Unihan 18.0.0
+圭	珪	unihan_semantic	Unihan 18.0.0
+坛	壇 罈 罎	unihan_traditional,unihan_semantic	Unihan 18.0.0
+坞	塢	unihan_traditional	Unihan 18.0.0
+坤	堃	unihan_semantic	Unihan 18.0.0
+垛	垜	unihan_semantic	Unihan 18.0.0
+堑	塹	unihan_traditional	Unihan 18.0.0
+堕	墮	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+墟	圩	unihan_semantic	Unihan 18.0.0
+壬	𡈼	unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+壹	弌 壱	unihan_semantic,unihan_jp_new	Unihan 18.0.0
+夯	䂫	unihan_semantic	Unihan 18.0.0
+奄	奄	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+奎	㚝 奞	unihan_semantic	Unihan 18.0.0
+契	契	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+奢	奢	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+奥	奧	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+妆	妝	unihan_traditional	Unihan 18.0.0
+妊	姙	unihan_semantic	Unihan 18.0.0
+妒	妬	unihan_semantic	Unihan 18.0.0
+姬	姬	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+娄	婁	unihan_traditional	Unihan 18.0.0
+娠	㛛 煖	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+娩	㝃	unihan_semantic	Unihan 18.0.0
+婿	壻	unihan_semantic	Unihan 18.0.0
+嫉	𡜱	unihan_semantic	Unihan 18.0.0
+孪	孿	unihan_traditional	Unihan 18.0.0
+孰	塾	unihan_specialized_semantic	Unihan 18.0.0
+孽	孼	unihan_semantic	Unihan 18.0.0
+宠	寵	unihan_traditional	Unihan 18.0.0
+寝	寢	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+寨	砦	unihan_semantic	Unihan 18.0.0
+尉	熨	unihan_specialized_semantic	Unihan 18.0.0
+尧	堯	unihan_traditional	Unihan 18.0.0
+屡	屢	unihan_traditional	Unihan 18.0.0
+履	履	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+岳	嶽	unihan_jp_old	Unihan 18.0.0
+岿	巋	unihan_traditional	Unihan 18.0.0
+崔	磪	unihan_semantic	Unihan 18.0.0
+川	巛	unihan_semantic	Unihan 18.0.0
+巳	⺒	confusable	Unicode confusables.txt
+帧	幀	unihan_traditional	Unihan 18.0.0
+幂	冪 鼏	unihan_traditional,unihan_semantic	Unihan 18.0.0
+庐	廬	unihan_traditional	Unihan 18.0.0
+庶	庶	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+廊	廊 廊	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+弊	𡚁	unihan_semantic	Unihan 18.0.0
+彝	彞	unihan_traditional	Unihan 18.0.0
+彦	彥	unihan_traditional	Unihan 18.0.0
+怂	慫	unihan_traditional	Unihan 18.0.0
+恤	卹	unihan_semantic	Unihan 18.0.0
+恩	摁	unihan_semantic	Unihan 18.0.0
+恿	慂	unihan_semantic	Unihan 18.0.0
+悯	憫	unihan_traditional	Unihan 18.0.0
+惠	恵	unihan_jp_new	Unihan 18.0.0
+惫	憊	unihan_traditional	Unihan 18.0.0
+惮	憚	unihan_traditional	Unihan 18.0.0
+惺	𢜫	unihan_semantic	Unihan 18.0.0
+慑	懾	unihan_traditional	Unihan 18.0.0
+憎	憎 憎 憎	unihan_jp_old,nfkc_cjk_compat,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+戈	⼽	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+戮	戮	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+扼	㧖 搤	unihan_semantic	Unihan 18.0.0
+抠	摳	unihan_traditional	Unihan 18.0.0
+拂	払	unihan_jp_new	Unihan 18.0.0
+拈	敁	unihan_specialized_semantic	Unihan 18.0.0
+拓	摭 拓	unihan_specialized_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+拯	抍	unihan_semantic	Unihan 18.0.0
+挚	摯	unihan_traditional	Unihan 18.0.0
+挛	攣	unihan_traditional	Unihan 18.0.0
+挝	撾	unihan_traditional	Unihan 18.0.0
+挞	撻	unihan_traditional	Unihan 18.0.0
+挠	撓	unihan_traditional	Unihan 18.0.0
+掂	敁	unihan_semantic	Unihan 18.0.0
+掳	擄	unihan_traditional	Unihan 18.0.0
+掸	撣	unihan_traditional	Unihan 18.0.0
+掺	摻	unihan_traditional	Unihan 18.0.0
+揽	攬	unihan_traditional	Unihan 18.0.0
+摈	擯	unihan_traditional	Unihan 18.0.0
+撇	撆	unihan_semantic	Unihan 18.0.0
+擒	捦	unihan_semantic	Unihan 18.0.0
+擞	擻	unihan_traditional	Unihan 18.0.0
+敖	敖	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+敛	斂	unihan_traditional	Unihan 18.0.0
+敦	惇 𠊋	unihan_semantic	Unihan 18.0.0
+斋	齋 齊	unihan_traditional,unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+斩	斬	unihan_traditional	Unihan 18.0.0
+晋	晉	unihan_traditional,unihan_semantic	Unihan 18.0.0
+曼	㬅	unihan_semantic	Unihan 18.0.0
+朱	硃	unihan_traditional	Unihan 18.0.0
+杖	杖	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+杠	槓	unihan_semantic	Unihan 18.0.0
+枫	楓	unihan_traditional	Unihan 18.0.0
+柠	檸	unihan_traditional	Unihan 18.0.0
+柬	𫠣	unihan_semantic	Unihan 18.0.0
+柿	杮	unihan_spoofing	Unihan 18.0.0
+栅	柵	unihan_traditional	Unihan 18.0.0
+栈	棧	unihan_traditional	Unihan 18.0.0
+栋	棟	unihan_traditional	Unihan 18.0.0
+栖	棲	unihan_traditional,unihan_semantic	Unihan 18.0.0
+栗	慄 栗	unihan_traditional,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+棕	㯶 椶	unihan_semantic	Unihan 18.0.0
+棱	稜	unihan_semantic	Unihan 18.0.0
+椎	槌	unihan_semantic	Unihan 18.0.0
+椰	㭨	unihan_semantic	Unihan 18.0.0
+楞	稜	unihan_semantic	Unihan 18.0.0
+榨	醡 酢	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+樊	棥	unihan_semantic	Unihan 18.0.0
+樱	櫻	unihan_traditional	Unihan 18.0.0
+橇	鞽	unihan_semantic	Unihan 18.0.0
+橱	櫥	unihan_traditional	Unihan 18.0.0
+歹	歺 𣦵 𣦶 ⽍ 歹	unihan_semantic,unihan_specialized_semantic,confusable,nfkc_kangxi,nfkc_cjk_compat	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+殃	䄃	unihan_semantic	Unihan 18.0.0
+殉	侚 狥	unihan_semantic	Unihan 18.0.0
+殴	毆	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+毋	⽏	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+毗	毘	unihan_semantic	Unihan 18.0.0
+氯	綠	unihan_semantic	Unihan 18.0.0
+沈	瀋 沈	unihan_traditional,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+沤	漚	unihan_traditional	Unihan 18.0.0
+沦	淪	unihan_traditional	Unihan 18.0.0
+沧	滄	unihan_traditional	Unihan 18.0.0
+沪	滬 冱	unihan_traditional,unihan_semantic	Unihan 18.0.0
+泞	濘	unihan_traditional	Unihan 18.0.0
+泻	瀉	unihan_traditional	Unihan 18.0.0
+泽	澤	unihan_traditional	Unihan 18.0.0
+洛	洛	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+洼	窪	unihan_traditional	Unihan 18.0.0
+浚	濬	unihan_semantic	Unihan 18.0.0
+涅	湼 𣵀 涅	unihan_semantic,confusable,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+涎	㳄	unihan_semantic	Unihan 18.0.0
+涝	澇	unihan_traditional	Unihan 18.0.0
+涟	漣	unihan_traditional	Unihan 18.0.0
+涣	渙	unihan_traditional	Unihan 18.0.0
+涧	澗	unihan_traditional	Unihan 18.0.0
+涩	澀	unihan_traditional	Unihan 18.0.0
+淆	殽	unihan_semantic	Unihan 18.0.0
+淫	婬	unihan_semantic	Unihan 18.0.0
+渊	淵	unihan_traditional	Unihan 18.0.0
+渍	漬	unihan_traditional	Unihan 18.0.0
+溯	㴑 遡	unihan_semantic,unihan_specialized_semantic	Unihan 18.0.0
+溺	氼 溺	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+滇	滇	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+滞	滯	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+滤	濾	unihan_traditional	Unihan 18.0.0
+滦	灤	unihan_traditional	Unihan 18.0.0
+漓	灕	unihan_traditional	Unihan 18.0.0
+漱	𠘂	unihan_spoofing,confusable	Unihan 18.0.0; Unicode confusables.txt
+潍	濰	unihan_traditional	Unihan 18.0.0
+潦	澇	unihan_specialized_semantic	Unihan 18.0.0
+澈	徹	unihan_semantic	Unihan 18.0.0
+澜	瀾	unihan_traditional	Unihan 18.0.0
+澳	襖 𥜌	unihan_semantic	Unihan 18.0.0
+濒	瀕	unihan_traditional	Unihan 18.0.0
+炙	炙	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+炽	熾	unihan_traditional	Unihan 18.0.0
+烃	烴	unihan_traditional	Unihan 18.0.0
+烙	烙	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+烩	燴	unihan_traditional	Unihan 18.0.0
+烬	燼	unihan_traditional	Unihan 18.0.0
+焕	煥	unihan_traditional	Unihan 18.0.0
+熙	熈	unihan_semantic	Unihan 18.0.0
+燎	燎	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+爵	爵 爵	nfkc_cjk_compat,nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+牟	麰	unihan_semantic	Unihan 18.0.0
+犊	犢	unihan_traditional	Unihan 18.0.0
+狞	獰	unihan_traditional	Unihan 18.0.0
+狰	猙	unihan_traditional	Unihan 18.0.0
+獭	獺	unihan_traditional	Unihan 18.0.0
+玄	伭 𬺤 ⽞	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+玛	瑪	unihan_traditional	Unihan 18.0.0
+玫	玟	unihan_semantic	Unihan 18.0.0
+珐	琺	unihan_traditional	Unihan 18.0.0
+琅	瑯	unihan_semantic	Unihan 18.0.0
+琉	瑠 璢 琉	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+琼	瓊	unihan_traditional	Unihan 18.0.0
+瑶	瑤	unihan_traditional,unihan_spoofing	Unihan 18.0.0
+瓮	罋 甕	unihan_semantic	Unihan 18.0.0
+畴	疇	unihan_traditional	Unihan 18.0.0
+疟	瘧	unihan_traditional	Unihan 18.0.0
+疡	瘍	unihan_traditional	Unihan 18.0.0
+疮	瘡	unihan_traditional	Unihan 18.0.0
+疹	胗	unihan_semantic	Unihan 18.0.0
+痈	癰	unihan_traditional	Unihan 18.0.0
+痉	痙	unihan_traditional	Unihan 18.0.0
+痢	痢	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+痪	瘓	unihan_traditional	Unihan 18.0.0
+痴	癡	unihan_semantic,unihan_jp_old	Unihan 18.0.0
+瘟	瘟	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+瘫	癱	unihan_traditional	Unihan 18.0.0
+癣	癬	unihan_traditional	Unihan 18.0.0
+皋	臯 睾	unihan_semantic	Unihan 18.0.0
+皑	皚	unihan_traditional	Unihan 18.0.0
+皿	⽫	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+睹	覩	unihan_semantic	Unihan 18.0.0
+瞩	矚	unihan_traditional	Unihan 18.0.0
+瞬	䀢	unihan_semantic	Unihan 18.0.0
+矢	⽮	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+矫	矯	unihan_traditional	Unihan 18.0.0
+矾	礬	unihan_traditional	Unihan 18.0.0
+砒	磇	unihan_semantic	Unihan 18.0.0
+砚	硯	unihan_traditional	Unihan 18.0.0
+砧	碪	unihan_semantic	Unihan 18.0.0
+硕	碩	unihan_traditional	Unihan 18.0.0
+硷	礆 鹼	unihan_traditional	Unihan 18.0.0
+祈	祈	unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+祷	禱	unihan_traditional	Unihan 18.0.0
+禄	祿	unihan_traditional	Unihan 18.0.0
+禾	⽲	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+秸	稭	unihan_semantic	Unihan 18.0.0
+秽	穢	unihan_traditional	Unihan 18.0.0
+稽	𥡴	unihan_z,confusable	Unihan 18.0.0; Unicode confusables.txt
+穴	⽳	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+窍	竅	unihan_traditional	Unihan 18.0.0
+窥	窺	unihan_traditional	Unihan 18.0.0
+笋	筍	unihan_traditional,unihan_semantic	Unihan 18.0.0
+笺	箋	unihan_traditional	Unihan 18.0.0
+筏	栰	unihan_semantic	Unihan 18.0.0
+筹	籌	unihan_traditional	Unihan 18.0.0
+箍	箛	unihan_semantic	Unihan 18.0.0
+篆	篆	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+篓	簍	unihan_traditional	Unihan 18.0.0
+篡	簒	unihan_semantic	Unihan 18.0.0
+粤	粵	unihan_traditional,unihan_semantic	Unihan 18.0.0
+粳	秔 稉	unihan_semantic	Unihan 18.0.0
+糠	穅	unihan_semantic	Unihan 18.0.0
+糯	稬 穤 𥻟	unihan_semantic	Unihan 18.0.0
+纂	臇 𤎱	unihan_specialized_semantic	Unihan 18.0.0
+纫	紉	unihan_traditional	Unihan 18.0.0
+绊	絆	unihan_traditional	Unihan 18.0.0
+绎	繹	unihan_traditional	Unihan 18.0.0
+绞	絞	unihan_traditional	Unihan 18.0.0
+绥	綏	unihan_traditional	Unihan 18.0.0
+绦	縧 𮶃	unihan_traditional,unihan_semantic	Unihan 18.0.0
+绰	綽	unihan_traditional	Unihan 18.0.0
+绽	綻	unihan_traditional	Unihan 18.0.0
+缄	緘	unihan_traditional	Unihan 18.0.0
+缅	緬	unihan_traditional	Unihan 18.0.0
+缆	纜	unihan_traditional	Unihan 18.0.0
+缉	緝	unihan_traditional	Unihan 18.0.0
+缨	纓	unihan_traditional	Unihan 18.0.0
+缮	繕	unihan_traditional	Unihan 18.0.0
+罗	羅	unihan_traditional,unihan_semantic	Unihan 18.0.0
+羌	羗	unihan_semantic	Unihan 18.0.0
+羚	羚	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+羹	羮	unihan_semantic	Unihan 18.0.0
+翱	翺	unihan_semantic	Unihan 18.0.0
+耘	秐	unihan_semantic	Unihan 18.0.0
+耙	鈀	unihan_semantic	Unihan 18.0.0
+聂	聶	unihan_traditional	Unihan 18.0.0
+聋	聾	unihan_traditional	Unihan 18.0.0
+肇	肈	unihan_semantic	Unihan 18.0.0
+肋	肋	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+肮	骯	unihan_traditional	Unihan 18.0.0
+肾	腎	unihan_traditional	Unihan 18.0.0
+胚	肧	unihan_semantic	Unihan 18.0.0
+胯	骻	unihan_semantic	Unihan 18.0.0
+脐	臍	unihan_traditional	Unihan 18.0.0
+脓	膿	unihan_traditional	Unihan 18.0.0
+腊	臘 臈	unihan_traditional,unihan_semantic	Unihan 18.0.0
+腕	𦙵	unihan_semantic	Unihan 18.0.0
+腻	膩	unihan_traditional	Unihan 18.0.0
+膘	臕	unihan_semantic	Unihan 18.0.0
+膳	饍	unihan_semantic	Unihan 18.0.0
+臼	⾅	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+舵	柁	unihan_semantic	Unihan 18.0.0
+芋	芋	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+芜	蕪	unihan_traditional	Unihan 18.0.0
+芳	芳	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+苟	茍	unihan_semantic	Unihan 18.0.0
+荆	荊	unihan_traditional,unihan_semantic	Unihan 18.0.0
+荚	莢	unihan_traditional	Unihan 18.0.0
+荤	葷	unihan_traditional	Unihan 18.0.0
+荧	熒	unihan_traditional	Unihan 18.0.0
+荫	蔭	unihan_traditional	Unihan 18.0.0
+莱	萊	unihan_traditional	Unihan 18.0.0
+莲	蓮	unihan_traditional	Unihan 18.0.0
+莽	莽	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+菱	菱	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+萧	蕭	unihan_traditional	Unihan 18.0.0
+蒋	蔣	unihan_traditional	Unihan 18.0.0
+蓖	萆	unihan_semantic	Unihan 18.0.0
+蓟	薊	unihan_traditional	Unihan 18.0.0
+蔚	嶎	unihan_semantic	Unihan 18.0.0
+蔷	薔	unihan_traditional	Unihan 18.0.0
+蕊	蕋 蘂	unihan_semantic	Unihan 18.0.0
+藉	耤	unihan_semantic	Unihan 18.0.0
+虐	䖈 虐	unihan_semantic,nfkc_cjk_compat_supp	Unihan 18.0.0; Unicode 17.0.0 NFKC
+虞	𩦢	unihan_semantic	Unihan 18.0.0
+虱	蝨	unihan_semantic	Unihan 18.0.0
+蚌	蜯	unihan_semantic	Unihan 18.0.0
+蚤	䖣	unihan_semantic	Unihan 18.0.0
+蛊	蠱	unihan_traditional	Unihan 18.0.0
+蛔	蚘 蛕	unihan_semantic	Unihan 18.0.0
+蛮	蠻	unihan_traditional,unihan_jp_old	Unihan 18.0.0
+蛰	蟄	unihan_traditional	Unihan 18.0.0
+蜕	蛻	unihan_traditional,unihan_z	Unihan 18.0.0
+蝎	蠍	unihan_semantic	Unihan 18.0.0
+螺	蠃 螺	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+蟹	蠏	unihan_semantic	Unihan 18.0.0
+袒	襢	unihan_semantic	Unihan 18.0.0
+裸	臝 躶 裸	unihan_semantic,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+褒	襃	unihan_semantic,unihan_jp_old	Unihan 18.0.0
+襄	㐮	unihan_semantic	Unihan 18.0.0
+觅	覓	unihan_traditional	Unihan 18.0.0
+誊	謄	unihan_traditional	Unihan 18.0.0
+讣	訃	unihan_traditional	Unihan 18.0.0
+讫	訖	unihan_traditional	Unihan 18.0.0
+讳	諱	unihan_traditional	Unihan 18.0.0
+讹	訛	unihan_traditional	Unihan 18.0.0
+诀	訣	unihan_traditional	Unihan 18.0.0
+诅	詛	unihan_traditional	Unihan 18.0.0
+诈	詐	unihan_traditional	Unihan 18.0.0
+诌	謅	unihan_traditional	Unihan 18.0.0
+诛	誅	unihan_traditional	Unihan 18.0.0
+诣	詣	unihan_traditional	Unihan 18.0.0
+诲	誨	unihan_traditional	Unihan 18.0.0
+诺	諾	unihan_traditional	Unihan 18.0.0
+诽	誹	unihan_traditional	Unihan 18.0.0
+谆	諄	unihan_traditional	Unihan 18.0.0
+谍	諜	unihan_traditional	Unihan 18.0.0
+谐	諧	unihan_traditional	Unihan 18.0.0
+谗	讒	unihan_traditional	Unihan 18.0.0
+谚	諺	unihan_traditional	Unihan 18.0.0
+谜	謎	unihan_traditional	Unihan 18.0.0
+谤	謗	unihan_traditional	Unihan 18.0.0
+谩	謾	unihan_traditional	Unihan 18.0.0
+谭	譚	unihan_traditional	Unihan 18.0.0
+谰	讕	unihan_traditional	Unihan 18.0.0
+谱	譜	unihan_traditional	Unihan 18.0.0
+贞	貞	unihan_traditional	Unihan 18.0.0
+贤	賢	unihan_traditional	Unihan 18.0.0
+账	賬	unihan_traditional	Unihan 18.0.0
+贬	貶	unihan_traditional	Unihan 18.0.0
+贮	貯 𮷍	unihan_traditional,unihan_semantic	Unihan 18.0.0
+贰	貳	unihan_traditional	Unihan 18.0.0
+贷	貸	unihan_traditional	Unihan 18.0.0
+贾	賈	unihan_traditional	Unihan 18.0.0
+贿	賄	unihan_traditional	Unihan 18.0.0
+赁	賃	unihan_traditional	Unihan 18.0.0
+赂	賂	unihan_traditional	Unihan 18.0.0
+赃	贓 贜	unihan_traditional	Unihan 18.0.0
+赊	賒	unihan_traditional	Unihan 18.0.0
+赋	賦	unihan_traditional	Unihan 18.0.0
+赎	贖	unihan_traditional	Unihan 18.0.0
+赐	賜	unihan_traditional	Unihan 18.0.0
+赘	贅	unihan_traditional	Unihan 18.0.0
+赠	贈	unihan_traditional	Unihan 18.0.0
+赡	贍	unihan_traditional	Unihan 18.0.0
+赢	贏	unihan_traditional	Unihan 18.0.0
+赣	贛	unihan_traditional	Unihan 18.0.0
+赵	趙	unihan_traditional	Unihan 18.0.0
+跋	跋	nfkc_cjk_compat_supp	Unicode 17.0.0 NFKC
+踊	踴	unihan_traditional,unihan_semantic	Unihan 18.0.0
+蹿	躥	unihan_traditional	Unihan 18.0.0
+轩	軒	unihan_traditional	Unihan 18.0.0
+辊	輥	unihan_traditional	Unihan 18.0.0
+辕	轅	unihan_traditional	Unihan 18.0.0
+辖	轄	unihan_traditional	Unihan 18.0.0
+辗	輾	unihan_traditional	Unihan 18.0.0
+辙	轍	unihan_traditional	Unihan 18.0.0
+辰	⾠ 辰	confusable,nfkc_kangxi,nfkc_cjk_compat	Unicode confusables.txt; Unicode 17.0.0 NFKC
+迪	廸	unihan_semantic	Unihan 18.0.0
+逸	𨓜 逸 逸	unihan_z,unihan_jp_old,confusable,nfkc_cjk_compat	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+逾	踰	unihan_semantic	Unihan 18.0.0
+遁	遯	unihan_semantic	Unihan 18.0.0
+邑	⾢	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+邓	鄧	unihan_traditional	Unihan 18.0.0
+邹	鄒	unihan_traditional	Unihan 18.0.0
+郎	郞 郎	unihan_z,unihan_jp_old,nfkc_cjk_compat	Unihan 18.0.0; Unicode 17.0.0 NFKC
+郧	鄖	unihan_traditional	Unihan 18.0.0
+郸	鄲	unihan_traditional	Unihan 18.0.0
+酉	⾣	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+酝	醖 醞	unihan_traditional	Unihan 18.0.0
+酪	酪	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+醇	䣩	unihan_semantic	Unihan 18.0.0
+釜	鬴	unihan_semantic	Unihan 18.0.0
+钎	釺	unihan_traditional	Unihan 18.0.0
+钒	釩	unihan_traditional	Unihan 18.0.0
+钝	鈍	unihan_traditional	Unihan 18.0.0
+钠	鈉	unihan_traditional	Unihan 18.0.0
+钡	鋇	unihan_traditional	Unihan 18.0.0
+钧	鈞	unihan_traditional	Unihan 18.0.0
+钨	鎢	unihan_traditional	Unihan 18.0.0
+钮	鈕	unihan_traditional	Unihan 18.0.0
+钵	缽 鉢	unihan_traditional	Unihan 18.0.0
+钾	鉀	unihan_traditional	Unihan 18.0.0
+铂	鉑	unihan_traditional	Unihan 18.0.0
+铆	鉚	unihan_traditional	Unihan 18.0.0
+铡	鍘	unihan_traditional	Unihan 18.0.0
+铣	銑	unihan_traditional	Unihan 18.0.0
+铬	鉻	unihan_traditional	Unihan 18.0.0
+铭	銘	unihan_traditional	Unihan 18.0.0
+铰	鉸	unihan_traditional	Unihan 18.0.0
+铱	銥	unihan_traditional	Unihan 18.0.0
+锑	銻	unihan_traditional	Unihan 18.0.0
+锗	鍺	unihan_traditional	Unihan 18.0.0
+锚	錨	unihan_traditional	Unihan 18.0.0
+锥	錐	unihan_traditional	Unihan 18.0.0
+锨	鍁	unihan_traditional	Unihan 18.0.0
+锰	錳	unihan_traditional	Unihan 18.0.0
+镊	鑷	unihan_traditional	Unihan 18.0.0
+镍	鎳	unihan_traditional	Unihan 18.0.0
+镐	鎬	unihan_traditional	Unihan 18.0.0
+镑	鎊	unihan_traditional	Unihan 18.0.0
+镣	鐐	unihan_traditional	Unihan 18.0.0
+镭	鐳	unihan_traditional	Unihan 18.0.0
+闰	閏	unihan_traditional	Unihan 18.0.0
+闽	閩	unihan_traditional	Unihan 18.0.0
+阁	閣	unihan_traditional	Unihan 18.0.0
+阂	閡	unihan_traditional	Unihan 18.0.0
+阉	閹	unihan_traditional	Unihan 18.0.0
+阎	閻	unihan_traditional	Unihan 18.0.0
+阑	闌	unihan_traditional	Unihan 18.0.0
+阜	阝 ⾩	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+阮	阮	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+陀	陁	unihan_semantic	Unihan 18.0.0
+陇	隴	unihan_traditional	Unihan 18.0.0
+陕	陝	unihan_traditional	Unihan 18.0.0
+陨	隕	unihan_traditional	Unihan 18.0.0
+雁	鴈	unihan_semantic	Unihan 18.0.0
+雍	邕 𪪝	unihan_semantic	Unihan 18.0.0
+雏	雛	unihan_traditional	Unihan 18.0.0
+靖	靖 靖	nfkc_cjk_compat	Unicode 17.0.0 NFKC
+鞍	鞌	unihan_semantic	Unihan 18.0.0
+鞘	韒	unihan_semantic	Unihan 18.0.0
+韦	韋 ⻙	unihan_traditional,confusable	Unihan 18.0.0; Unicode confusables.txt
+韩	韓	unihan_traditional	Unihan 18.0.0
+韭	韮 ⾲	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+韵	韻	unihan_traditional,unihan_semantic	Unihan 18.0.0
+颅	顱	unihan_traditional	Unihan 18.0.0
+颐	頤	unihan_traditional	Unihan 18.0.0
+颓	頹 頽	unihan_traditional	Unihan 18.0.0
+颧	顴	unihan_traditional	Unihan 18.0.0
+饯	餞	unihan_traditional	Unihan 18.0.0
+饵	餌	unihan_traditional	Unihan 18.0.0
+馁	餒	unihan_traditional	Unihan 18.0.0
+馈	饋	unihan_traditional	Unihan 18.0.0
+馏	餾	unihan_traditional	Unihan 18.0.0
+驭	馭	unihan_traditional	Unihan 18.0.0
+驯	馴	unihan_traditional	Unihan 18.0.0
+骇	駭	unihan_traditional	Unihan 18.0.0
+骋	騁	unihan_traditional	Unihan 18.0.0
+骏	駿	unihan_traditional	Unihan 18.0.0
+骚	騷	unihan_traditional	Unihan 18.0.0
+髓	髄	unihan_jp_new	Unihan 18.0.0
+鲁	魯	unihan_traditional	Unihan 18.0.0
+鲍	鮑	unihan_traditional	Unihan 18.0.0
+鳃	鰓	unihan_traditional	Unihan 18.0.0
+鳖	鱉	unihan_traditional	Unihan 18.0.0
+鳞	鱗	unihan_traditional	Unihan 18.0.0
+鸯	鴦	unihan_traditional	Unihan 18.0.0
+鸳	鴛	unihan_traditional	Unihan 18.0.0
+鸵	鴕	unihan_traditional	Unihan 18.0.0
+鸿	鴻	unihan_traditional	Unihan 18.0.0
+鹏	鵬	unihan_traditional	Unihan 18.0.0
+鹤	鶴	unihan_traditional	Unihan 18.0.0
+黍	⿉	confusable,nfkc_kangxi	Unicode confusables.txt; Unicode 17.0.0 NFKC
+鼎	𪔂 ⿍	unihan_semantic,confusable,nfkc_kangxi	Unihan 18.0.0; Unicode confusables.txt; Unicode 17.0.0 NFKC
+龋	齲	unihan_traditional	Unihan 18.0.0
+龚	龔	unihan_traditional	Unihan 18.0.0

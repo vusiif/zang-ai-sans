@@ -25,11 +25,14 @@ TSV_PATH = ROOT / "pun_dictionary.tsv"
 JSON_PATH = ROOT / "export" / "pun_dictionary.json"
 VALID_CATS = ("chinglish", "slang", "num", "char_phonetic")
 PHRASE_CATS = frozenset({"chinglish", "slang", "num"})
+MIN_PHRASE_COUNT = 300
 CJK_RE = re.compile(r"^[\u4e00-\u9fff]+$")
 _PPA = ((0xE000, 0xF8FF), (0xF0000, 0xFFFFD), (0x100000, 0x10FFFD))
 REQUIRED_ENTRIES: dict[str, tuple[str, list[str]]] = {
     "大步流星": ("chinglish", ["W星"]),
     "看看你的": ("chinglish", ["cancanneed"]),
+    "加油": ("chinglish", ["+U"]),
+    "一生一世": ("num", ["1314"]),
 }
 
 
@@ -124,6 +127,11 @@ def main() -> int:
             if cat in by_cat:
                 by_cat[cat][term] = targets
                 counts[cat] += 1
+
+    if len(phrase_seen) < MIN_PHRASE_COUNT:
+        errors.append(
+            f"词组词条总数不足：期望 >= {MIN_PHRASE_COUNT}，实际 {len(phrase_seen)}"
+        )
 
     for req_term, (req_cat, req_targets) in REQUIRED_ENTRIES.items():
         actual = by_cat.get(req_cat, {}).get(req_term)

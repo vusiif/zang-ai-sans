@@ -1,0 +1,1605 @@
+# hangul_dictionary.tsv —— 谚文视觉形近词库（GPL-3.0-or-later）
+# 注意：本词库依赖韩文字体回退（浏览器/移动端/Windows Malgun Gothic 等），不纳入面向 Windows SimSun 的主词库 own_dictionary.tsv
+# 筛选阈值：首候选 IoU >= 0.40（优先 >= 0.45），次候选 IoU >= 0.42；两阶段全局复用上限 Pass1 <= 1、Pass2 <= 3
+# columns: 原字<TAB>谚文1 谚文2<TAB>最高IoU<TAB>数据来源
+是	틇 튢	0.58	Noto Sans CJK 渲染 IoU
+有	툭 륵	0.44	Noto Sans CJK 渲染 IoU
+他	쌮	0.42	Noto Sans CJK 渲染 IoU
+来	룽	0.42	Noto Sans CJK 渲染 IoU
+地	쌛 쌤	0.42	Noto Sans CJK 渲染 IoU
+著	뙽 쵤	0.50	Noto Sans CJK 渲染 IoU
+着	븋 쁗	0.51	Noto Sans CJK 渲染 IoU
+到	쮀	0.44	Noto Sans CJK 渲染 IoU
+要	퓨 룟	0.44	Noto Sans CJK 渲染 IoU
+里	똧 좇	0.58	Noto Sans CJK 渲染 IoU
+子	꾸 구	0.49	Noto Sans CJK 渲染 IoU
+也	썯	0.42	Noto Sans CJK 渲染 IoU
+去	콨 솠	0.47	Noto Sans CJK 渲染 IoU
+得	읔	0.41	Noto Sans CJK 渲染 IoU
+主	초	0.46	Noto Sans CJK 渲染 IoU
+会	홌 횼	0.45	Noto Sans CJK 渲染 IoU
+出	모 버	0.42	Noto Sans CJK 渲染 IoU
+国	퉠	0.40	Noto Sans CJK 渲染 IoU
+看	릡 툅	0.47	Noto Sans CJK 渲染 IoU
+可	미 비	0.42	Noto Sans CJK 渲染 IoU
+生	츠 툰	0.43	Noto Sans CJK 渲染 IoU
+都	뽻 뾎	0.43	Noto Sans CJK 渲染 IoU
+学	쿻	0.42	Noto Sans CJK 渲染 IoU
+没	쫝	0.40	Noto Sans CJK 渲染 IoU
+天	곬	0.40	Noto Sans CJK 渲染 IoU
+工	고 꼬	0.46	Noto Sans CJK 渲染 IoU
+发	쐋	0.42	Noto Sans CJK 渲染 IoU
+中	초	0.41	Noto Sans CJK 渲染 IoU
+民	돗 못	0.46	Noto Sans CJK 渲染 IoU
+自	티 니	0.46	Noto Sans CJK 渲染 IoU
+样	슎	0.40	Noto Sans CJK 渲染 IoU
+想	쩕	0.40	Noto Sans CJK 渲染 IoU
+面	쮘	0.42	Noto Sans CJK 渲染 IoU
+成	뱫	0.40	Noto Sans CJK 渲染 IoU
+后	툐 토	0.56	Noto Sans CJK 渲染 IoU
+道	뾜 뗠	0.44	Noto Sans CJK 渲染 IoU
+现	뀆 뀇	0.42	Noto Sans CJK 渲染 IoU
+只	묘	0.42	Noto Sans CJK 渲染 IoU
+甚	붎 봀	0.50	Noto Sans CJK 渲染 IoU
+些	쑏 쑘	0.47	Noto Sans CJK 渲染 IoU
+很	떥 괪	0.43	Noto Sans CJK 渲染 IoU
+前	베 해	0.44	Noto Sans CJK 渲染 IoU
+见	모	0.41	Noto Sans CJK 渲染 IoU
+老	끂	0.42	Noto Sans CJK 渲染 IoU
+事	홁 횱	0.48	Noto Sans CJK 渲染 IoU
+分	쓢 쑲	0.43	Noto Sans CJK 渲染 IoU
+于	꿋	0.42	Noto Sans CJK 渲染 IoU
+开	퓴 픁	0.42	Noto Sans CJK 渲染 IoU
+走	호	0.41	Noto Sans CJK 渲染 IoU
+高	흈 흝	0.46	Noto Sans CJK 渲染 IoU
+象	혏	0.40	Noto Sans CJK 渲染 IoU
+三	즈 드	0.55	Noto Sans CJK 渲染 IoU
+当	띰 겪	0.44	Noto Sans CJK 渲染 IoU
+全	슻 숳	0.52	Noto Sans CJK 渲染 IoU
+命	숆	0.40	Noto Sans CJK 渲染 IoU
+正	도 조	0.50	Noto Sans CJK 渲染 IoU
+定	효 흐	0.43	Noto Sans CJK 渲染 IoU
+党	랊	0.40	Noto Sans CJK 渲染 IoU
+手	로 우	0.49	Noto Sans CJK 渲染 IoU
+己	군 금	0.47	Noto Sans CJK 渲染 IoU
+意	훌 흙	0.48	Noto Sans CJK 渲染 IoU
+向	쒬	0.42	Noto Sans CJK 渲染 IoU
+所	뽀	0.40	Noto Sans CJK 渲染 IoU
+等	봎 픺	0.53	Noto Sans CJK 渲染 IoU
+理	짽 펞	0.42	Noto Sans CJK 渲染 IoU
+战	쐤	0.40	Noto Sans CJK 渲染 IoU
+话	퍪	0.40	Noto Sans CJK 渲染 IoU
+候	돐 놇	0.43	Noto Sans CJK 渲染 IoU
+但	떠	0.43	Noto Sans CJK 渲染 IoU
+声	춯 뛱	0.48	Noto Sans CJK 渲染 IoU
+使	뵺	0.41	Noto Sans CJK 渲染 IoU
+打	판	0.40	Noto Sans CJK 渲染 IoU
+叫	빼 뗴	0.52	Noto Sans CJK 渲染 IoU
+罢	픛 둕	0.53	Noto Sans CJK 渲染 IoU
+身	븚 봏	0.48	Noto Sans CJK 渲染 IoU
+重	퇼 릘	0.51	Noto Sans CJK 渲染 IoU
+革	불 웉	0.46	Noto Sans CJK 渲染 IoU
+反	토	0.40	Noto Sans CJK 渲染 IoU
+已	근 끈	0.49	Noto Sans CJK 渲染 IoU
+最	뮶 듒	0.49	Noto Sans CJK 渲染 IoU
+真	혹 훀	0.45	Noto Sans CJK 渲染 IoU
+怎	뷤	0.41	Noto Sans CJK 渲染 IoU
+听	짜	0.40	Noto Sans CJK 渲染 IoU
+先	륬	0.44	Noto Sans CJK 渲染 IoU
+干	곷	0.40	Noto Sans CJK 渲染 IoU
+量	룮 묞	0.44	Noto Sans CJK 渲染 IoU
+五	크 죠	0.52	Noto Sans CJK 渲染 IoU
+政	쟀 잾	0.43	Noto Sans CJK 渲染 IoU
+军	쿠	0.42	Noto Sans CJK 渲染 IoU
+度	븢 봊	0.43	Noto Sans CJK 渲染 IoU
+电	뼢 벂	0.44	Noto Sans CJK 渲染 IoU
+员	듛 쿲	0.49	Noto Sans CJK 渲染 IoU
+第	볶 픢	0.46	Noto Sans CJK 渲染 IoU
+常	붘	0.41	Noto Sans CJK 渲染 IoU
+关	쏙 쏬	0.43	Noto Sans CJK 渲染 IoU
+建	홶	0.42	Noto Sans CJK 渲染 IoU
+争	붂 뿎	0.51	Noto Sans CJK 渲染 IoU
+再	쿸 쿦	0.47	Noto Sans CJK 渲染 IoU
+变	흇 흦	0.44	Noto Sans CJK 渲染 IoU
+果	록 쿪	0.48	Noto Sans CJK 渲染 IoU
+条	추 볽	0.43	Noto Sans CJK 渲染 IoU
+西	쁘	0.42	Noto Sans CJK 渲染 IoU
+思	범 벋	0.48	Noto Sans CJK 渲染 IoU
+由	보 초	0.50	Noto Sans CJK 渲染 IoU
+表	봃 붆	0.45	Noto Sans CJK 渲染 IoU
+总	쏭 씅	0.42	Noto Sans CJK 渲染 IoU
+您	펜	0.40	Noto Sans CJK 渲染 IoU
+合	긁	0.40	Noto Sans CJK 渲染 IoU
+立	쾊	0.42	Noto Sans CJK 渲染 IoU
+百	듥 쥱	0.43	Noto Sans CJK 渲染 IoU
+提	륺	0.41	Noto Sans CJK 渲染 IoU
+完	븐	0.42	Noto Sans CJK 渲染 IoU
+平	문 옷	0.45	Noto Sans CJK 渲染 IoU
+教	봻 퐳	0.44	Noto Sans CJK 渲染 IoU
+科	틱	0.44	Noto Sans CJK 渲染 IoU
+其	복	0.41	Noto Sans CJK 渲染 IoU
+亲	부 횽	0.44	Noto Sans CJK 渲染 IoU
+资	횿	0.41	Noto Sans CJK 渲染 IoU
+者	끌 굴	0.46	Noto Sans CJK 渲染 IoU
+展	류 뚫	0.44	Noto Sans CJK 渲染 IoU
+书	콧	0.41	Noto Sans CJK 渲染 IoU
+更	릌 롴	0.49	Noto Sans CJK 渲染 IoU
+并	쑌	0.42	Noto Sans CJK 渲染 IoU
+导	튜 클	0.58	Noto Sans CJK 渲染 IoU
+白	므 묘	0.46	Noto Sans CJK 渲染 IoU
+造	롭	0.41	Noto Sans CJK 渲染 IoU
+斗	레	0.41	Noto Sans CJK 渲染 IoU
+带	본	0.44	Noto Sans CJK 渲染 IoU
+指	분	0.40	Noto Sans CJK 渲染 IoU
+界	룐 큜	0.48	Noto Sans CJK 渲染 IoU
+直	봍 츌	0.56	Noto Sans CJK 渲染 IoU
+便	뉾	0.40	Noto Sans CJK 渲染 IoU
+日	딬 닠	0.50	Noto Sans CJK 渲染 IoU
+每	홉	0.40	Noto Sans CJK 渲染 IoU
+世	쐄 쏻	0.51	Noto Sans CJK 渲染 IoU
+根	쾞 꽶	0.46	Noto Sans CJK 渲染 IoU
+群	랅	0.42	Noto Sans CJK 渲染 IoU
+数	뻜	0.40	Noto Sans CJK 渲染 IoU
+望	쳴 뀥	0.49	Noto Sans CJK 渲染 IoU
+写	똑 픔	0.48	Noto Sans CJK 渲染 IoU
+处	쑈	0.40	Noto Sans CJK 渲染 IoU
+半	추 궂	0.45	Noto Sans CJK 渲染 IoU
+爱	쫠 쫦	0.47	Noto Sans CJK 渲染 IoU
+或	뱫	0.40	Noto Sans CJK 渲染 IoU
+拿	츟	0.40	Noto Sans CJK 渲染 IoU
+特	뽼	0.40	Noto Sans CJK 渲染 IoU
+设	퓑 푅	0.43	Noto Sans CJK 渲染 IoU
+改	맸 퍴	0.42	Noto Sans CJK 渲染 IoU
+受	퐛 퐞	0.47	Noto Sans CJK 渲染 IoU
+信	툱 틊	0.44	Noto Sans CJK 渲染 IoU
+谁	팞	0.40	Noto Sans CJK 渲染 IoU
+且	르 듽	0.53	Noto Sans CJK 渲染 IoU
+算	촐	0.42	Noto Sans CJK 渲染 IoU
+满	봋	0.41	Noto Sans CJK 渲染 IoU
+早	쿶 둫	0.53	Noto Sans CJK 渲染 IoU
+报	뫣 몺	0.44	Noto Sans CJK 渲染 IoU
+坐	썆	0.42	Noto Sans CJK 渲染 IoU
+期	먜	0.41	Noto Sans CJK 渲染 IoU
+告	꼵 곩	0.46	Noto Sans CJK 渲染 IoU
+够	뺴	0.42	Noto Sans CJK 渲染 IoU
+跑	쀈	0.40	Noto Sans CJK 渲染 IoU
+管	븁 쁍	0.49	Noto Sans CJK 渲染 IoU
+料	리 디	0.43	Noto Sans CJK 渲染 IoU
+感	뎬	0.40	Noto Sans CJK 渲染 IoU
+爸	춤 쑏	0.49	Noto Sans CJK 渲染 IoU
+讲	깕 빒	0.42	Noto Sans CJK 渲染 IoU
+与	듸	0.42	Noto Sans CJK 渲染 IoU
+组	엵	0.43	Noto Sans CJK 渲染 IoU
+爷	춖	0.40	Noto Sans CJK 渲染 IoU
+色	뽄 뼬	0.45	Noto Sans CJK 渲染 IoU
+空	촌 쵼	0.48	Noto Sans CJK 渲染 IoU
+务	봏 붊	0.44	Noto Sans CJK 渲染 IoU
+极	쾺	0.40	Noto Sans CJK 渲染 IoU
+质	퀏 퀒	0.45	Noto Sans CJK 渲染 IoU
+紧	뽬	0.41	Noto Sans CJK 渲染 IoU
+整	뢡 퇥	0.46	Noto Sans CJK 渲染 IoU
+基	흦 훞	0.48	Noto Sans CJK 渲染 IoU
+钱	봱	0.42	Noto Sans CJK 渲染 IoU
+马	곡 묻	0.47	Noto Sans CJK 渲染 IoU
+品	돈 묫	0.43	Noto Sans CJK 渲染 IoU
+刚	뛤	0.40	Noto Sans CJK 渲染 IoU
+土	소	0.42	Noto Sans CJK 渲染 IoU
+劳	첄	0.40	Noto Sans CJK 渲染 IoU
+史	쵸	0.41	Noto Sans CJK 渲染 IoU
+程	꿵 쫺	0.43	Noto Sans CJK 渲染 IoU
+青	촐 촡	0.50	Noto Sans CJK 渲染 IoU
+容	핹 햱	0.42	Noto Sans CJK 渲染 IoU
+清	퀆 퀇	0.42	Noto Sans CJK 渲染 IoU
+错	뿐 쁜	0.45	Noto Sans CJK 渲染 IoU
+字	촌	0.40	Noto Sans CJK 渲染 IoU
+目	브 뮩	0.53	Noto Sans CJK 渲染 IoU
+村	뉡	0.42	Noto Sans CJK 渲染 IoU
+夜	쳱 헍	0.43	Noto Sans CJK 渲染 IoU
+类	캋 둋	0.44	Noto Sans CJK 渲染 IoU
+离	츄	0.41	Noto Sans CJK 渲染 IoU
+底	뾰	0.43	Noto Sans CJK 渲染 IoU
+至	로 꿎	0.49	Noto Sans CJK 渲染 IoU
+备	츧 붋	0.47	Noto Sans CJK 渲染 IoU
+屋	툊 퇒	0.47	Noto Sans CJK 渲染 IoU
+器	뜒 똟	0.47	Noto Sans CJK 渲染 IoU
+集	춬 흩	0.44	Noto Sans CJK 渲染 IoU
+需	롶 룍	0.49	Noto Sans CJK 渲染 IoU
+南	회 뿸	0.44	Noto Sans CJK 渲染 IoU
+胜	뵤	0.40	Noto Sans CJK 渲染 IoU
+病	븆	0.41	Noto Sans CJK 渲染 IoU
+具	툑 튝	0.50	Noto Sans CJK 渲染 IoU
+传	뽄	0.40	Noto Sans CJK 渲染 IoU
+哥	륾 륿	0.59	Noto Sans CJK 渲染 IoU
+房	촞 츥	0.44	Noto Sans CJK 渲染 IoU
+消	궥	0.40	Noto Sans CJK 渲染 IoU
+包	븬 뵌	0.46	Noto Sans CJK 渲染 IoU
+母	긃 글	0.45	Noto Sans CJK 渲染 IoU
+坚	쮲	0.41	Noto Sans CJK 渲染 IoU
+批	퍖	0.41	Noto Sans CJK 渲染 IoU
+何	떄 패	0.42	Noto Sans CJK 渲染 IoU
+黑	푝 퐁	0.48	Noto Sans CJK 渲染 IoU
+睡	쾓 렢	0.44	Noto Sans CJK 渲染 IoU
+速	뵵	0.41	Noto Sans CJK 渲染 IoU
+低	팞	0.40	Noto Sans CJK 渲染 IoU
+精	뭹	0.40	Noto Sans CJK 渲染 IoU
+害	훔 휻	0.55	Noto Sans CJK 渲染 IoU
+答	뵹 툥	0.47	Noto Sans CJK 渲染 IoU
+苦	쑮 꾥	0.45	Noto Sans CJK 渲染 IoU
+击	콫 쿥	0.44	Noto Sans CJK 渲染 IoU
+娘	뉎	0.42	Noto Sans CJK 渲染 IoU
+支	효 흐	0.45	Noto Sans CJK 渲染 IoU
+音	츰 촠	0.53	Noto Sans CJK 渲染 IoU
+句	쉠	0.40	Noto Sans CJK 渲染 IoU
+急	될 묄	0.44	Noto Sans CJK 渲染 IoU
+草	픝 픑	0.48	Noto Sans CJK 渲染 IoU
+艺	첃 쳳	0.42	Noto Sans CJK 渲染 IoU
+帝	본	0.40	Noto Sans CJK 渲染 IoU
+破	쑶	0.40	Noto Sans CJK 渲染 IoU
+单	룩 쿹	0.43	Noto Sans CJK 渲染 IoU
+专	춋	0.40	Noto Sans CJK 渲染 IoU
+持	뵨 븐	0.43	Noto Sans CJK 渲染 IoU
+帮	잮 캒	0.49	Noto Sans CJK 渲染 IoU
+安	륯	0.44	Noto Sans CJK 渲染 IoU
+穿	슿 숗	0.44	Noto Sans CJK 渲染 IoU
+乎	운	0.42	Noto Sans CJK 渲染 IoU
+士	굿	0.42	Noto Sans CJK 渲染 IoU
+请	꿹	0.42	Noto Sans CJK 渲染 IoU
+联	표	0.40	Noto Sans CJK 渲染 IoU
+式	넸	0.43	Noto Sans CJK 渲染 IoU
+伟	븐	0.40	Noto Sans CJK 渲染 IoU
+客	츙 총	0.43	Noto Sans CJK 渲染 IoU
+金	꿑	0.42	Noto Sans CJK 渲染 IoU
+星	롣 톺	0.58	Noto Sans CJK 渲染 IoU
+般	맧	0.41	Noto Sans CJK 渲染 IoU
+商	뻐	0.41	Noto Sans CJK 渲染 IoU
+复	츗 츚	0.43	Noto Sans CJK 渲染 IoU
+虫	므 틬	0.44	Noto Sans CJK 渲染 IoU
+参	큝	0.43	Noto Sans CJK 渲染 IoU
+亮	흩 흈	0.49	Noto Sans CJK 渲染 IoU
+育	츨 촐	0.55	Noto Sans CJK 渲染 IoU
+虽	킃 쿦	0.57	Noto Sans CJK 渲染 IoU
+鱼	봅 뽑	0.48	Noto Sans CJK 渲染 IoU
+则	꿲	0.41	Noto Sans CJK 渲染 IoU
+忽	붣 쳄	0.42	Noto Sans CJK 渲染 IoU
+段	똕	0.40	Noto Sans CJK 渲染 IoU
+卖	븣 뿢	0.44	Noto Sans CJK 渲染 IoU
+台	끌	0.40	Noto Sans CJK 渲染 IoU
+易	튠 륜	0.58	Noto Sans CJK 渲染 IoU
+失	틌	0.41	Noto Sans CJK 渲染 IoU
+材	뉢	0.42	Noto Sans CJK 渲染 IoU
+靠	툐	0.41	Noto Sans CJK 渲染 IoU
+伙	퍦	0.40	Noto Sans CJK 渲染 IoU
+岁	컺	0.41	Noto Sans CJK 渲染 IoU
+皮	빛 빚	0.44	Noto Sans CJK 渲染 IoU
+误	둟 듏	0.42	Noto Sans CJK 渲染 IoU
+停	춙	0.42	Noto Sans CJK 渲染 IoU
+划	쎼	0.40	Noto Sans CJK 渲染 IoU
+局	튜 킅	0.46	Noto Sans CJK 渲染 IoU
+背	뿉 뙅	0.52	Noto Sans CJK 渲染 IoU
+显	퀹 뚽	0.46	Noto Sans CJK 渲染 IoU
+夫	룼 톴	0.43	Noto Sans CJK 渲染 IoU
+引	쪍 쒸	0.46	Noto Sans CJK 渲染 IoU
+息	븧 흠	0.46	Noto Sans CJK 渲染 IoU
+温	떻	0.42	Noto Sans CJK 渲染 IoU
+画	돛	0.40	Noto Sans CJK 渲染 IoU
+食	좔	0.41	Noto Sans CJK 渲染 IoU
+首	튬 툼	0.51	Noto Sans CJK 渲染 IoU
+号	큮 뫃	0.66	Noto Sans CJK 渲染 IoU
+续	붏	0.40	Noto Sans CJK 渲染 IoU
+层	뚉 쿩	0.42	Noto Sans CJK 渲染 IoU
+留	땚 땛	0.44	Noto Sans CJK 渲染 IoU
+敢	렔 롌	0.48	Noto Sans CJK 渲染 IoU
+密	횭 홙	0.43	Noto Sans CJK 渲染 IoU
+旧	때	0.41	Noto Sans CJK 渲染 IoU
+静	븊	0.43	Noto Sans CJK 渲染 IoU
+另	톳 됸	0.51	Noto Sans CJK 渲染 IoU
+掉	픁	0.41	Noto Sans CJK 渲染 IoU
+旁	촘 층	0.51	Noto Sans CJK 渲染 IoU
+查	촖 햘	0.47	Noto Sans CJK 渲染 IoU
+美	봊 룣	0.49	Noto Sans CJK 渲染 IoU
+雪	즑 즒	0.47	Noto Sans CJK 渲染 IoU
+冲	챼	0.40	Noto Sans CJK 渲染 IoU
+医	품	0.40	Noto Sans CJK 渲染 IoU
+存	챦	0.42	Noto Sans CJK 渲染 IoU
+喜	츍 츏	0.49	Noto Sans CJK 渲染 IoU
+渐	졔 제	0.43	Noto Sans CJK 渲染 IoU
+势	뷢 힖	0.46	Noto Sans CJK 渲染 IoU
+弟	킇	0.44	Noto Sans CJK 渲染 IoU
+念	슣	0.40	Noto Sans CJK 渲染 IoU
+古	츠 쵸	0.45	Noto Sans CJK 渲染 IoU
+律	뵽 붙	0.47	Noto Sans CJK 渲染 IoU
+室	춛 뾷	0.50	Noto Sans CJK 渲染 IoU
+唱	툮	0.41	Noto Sans CJK 渲染 IoU
+读	녫	0.40	Noto Sans CJK 渲染 IoU
+简	줴 뒈	0.43	Noto Sans CJK 渲染 IoU
+养	뷸 뷼	0.43	Noto Sans CJK 渲染 IoU
+板	폆	0.42	Noto Sans CJK 渲染 IoU
+县	쿬 쿴	0.50	Noto Sans CJK 渲染 IoU
+烈	쥁	0.41	Noto Sans CJK 渲染 IoU
+章	흩 홑	0.51	Noto Sans CJK 渲染 IoU
+采	옹	0.41	Noto Sans CJK 渲染 IoU
+血	랢 랣	0.44	Noto Sans CJK 渲染 IoU
+姐	띩 띪	0.45	Noto Sans CJK 渲染 IoU
+慢	뭺	0.41	Noto Sans CJK 渲染 IoU
+故	쾠	0.40	Noto Sans CJK 渲染 IoU
+省	쏼 뙬	0.46	Noto Sans CJK 渲染 IoU
+角	쑥 퐃	0.42	Noto Sans CJK 渲染 IoU
+封	챜	0.40	Noto Sans CJK 渲染 IoU
+础	쮀	0.40	Noto Sans CJK 渲染 IoU
+座	쁨	0.40	Noto Sans CJK 渲染 IoU
+担	퇹	0.42	Noto Sans CJK 渲染 IoU
+央	롰	0.43	Noto Sans CJK 渲染 IoU
+竟	횾 홒	0.45	Noto Sans CJK 渲染 IoU
+曾	붽 뿭	0.45	Noto Sans CJK 渲染 IoU
+尽	둣	0.40	Noto Sans CJK 渲染 IoU
+弹	썵	0.40	Noto Sans CJK 渲染 IoU
+哭	뾰	0.42	Noto Sans CJK 渲染 IoU
+窗	휹 횮	0.45	Noto Sans CJK 渲染 IoU
+属	룤 뤚	0.45	Noto Sans CJK 渲染 IoU
+祖	괡	0.41	Noto Sans CJK 渲染 IoU
+责	훛 뢋	0.44	Noto Sans CJK 渲染 IoU
+模	뷚 뮎	0.43	Noto Sans CJK 渲染 IoU
+乱	포	0.40	Noto Sans CJK 渲染 IoU
+菜	씋	0.40	Noto Sans CJK 渲染 IoU
+替	훔 춈	0.46	Noto Sans CJK 渲染 IoU
+黄	혹 홐	0.47	Noto Sans CJK 渲染 IoU
+奇	출 츎	0.52	Noto Sans CJK 渲染 IoU
+岸	룸 릉	0.44	Noto Sans CJK 渲染 IoU
+待	본	0.40	Noto Sans CJK 渲染 IoU
+侵	룮	0.40	Noto Sans CJK 渲染 IoU
+值	븙 봁	0.44	Noto Sans CJK 渲染 IoU
+课	팵	0.42	Noto Sans CJK 渲染 IoU
+卫	코 고	0.48	Noto Sans CJK 渲染 IoU
+嘛	쨔	0.40	Noto Sans CJK 渲染 IoU
+握	튶	0.42	Noto Sans CJK 渲染 IoU
+武	됐	0.41	Noto Sans CJK 渲染 IoU
+益	뇲 푪	0.47	Noto Sans CJK 渲染 IoU
+嫂	쫽	0.41	Noto Sans CJK 渲染 IoU
+考	봄 뽕	0.50	Noto Sans CJK 渲染 IoU
+巨	뜸 퐆	0.46	Noto Sans CJK 渲染 IoU
+营	븇 뭳	0.45	Noto Sans CJK 渲染 IoU
+爬	먲	0.40	Noto Sans CJK 渲染 IoU
+未	숭	0.40	Noto Sans CJK 渲染 IoU
+差	릎 륟	0.52	Noto Sans CJK 渲染 IoU
+春	흉 홍	0.46	Noto Sans CJK 渲染 IoU
+固	돘	0.42	Noto Sans CJK 渲染 IoU
+元	귡	0.40	Noto Sans CJK 渲染 IoU
+普	큡 뺩	0.50	Noto Sans CJK 渲染 IoU
+希	콁	0.40	Noto Sans CJK 渲染 IoU
+含	슑 슐	0.46	Noto Sans CJK 渲染 IoU
+弄	큫 곻	0.50	Noto Sans CJK 渲染 IoU
+型	쮇 풷	0.52	Noto Sans CJK 渲染 IoU
+架	뿌	0.41	Noto Sans CJK 渲染 IoU
+格	뷝	0.40	Noto Sans CJK 渲染 IoU
+射	맴 탥	0.47	Noto Sans CJK 渲染 IoU
+富	촓 촕	0.47	Noto Sans CJK 渲染 IoU
+致	팼 폤	0.42	Noto Sans CJK 渲染 IoU
+副	뢐	0.42	Noto Sans CJK 渲染 IoU
+践	뙜	0.41	Noto Sans CJK 渲染 IoU
+足	르 료	0.44	Noto Sans CJK 渲染 IoU
+司	큽	0.42	Noto Sans CJK 渲染 IoU
+笔	촏	0.40	Noto Sans CJK 渲染 IoU
+伸	때	0.41	Noto Sans CJK 渲染 IoU
+言	븜 뿜	0.54	Noto Sans CJK 渲染 IoU
+朝	븲	0.40	Noto Sans CJK 渲染 IoU
+迫	뤔	0.40	Noto Sans CJK 渲染 IoU
+费	뢪 퇫	0.43	Noto Sans CJK 渲染 IoU
+景	뮿 뜧	0.48	Noto Sans CJK 渲染 IoU
+宣	봘 뽤	0.52	Noto Sans CJK 渲染 IoU
+某	붍 븕	0.46	Noto Sans CJK 渲染 IoU
+掌	후 븋	0.47	Noto Sans CJK 渲染 IoU
+遍	뷾	0.41	Noto Sans CJK 渲染 IoU
+素	훃 훍	0.46	Noto Sans CJK 渲染 IoU
+谢	뗾	0.41	Noto Sans CJK 渲染 IoU
+互	료 트	0.47	Noto Sans CJK 渲染 IoU
+察	뾲 쵾	0.42	Noto Sans CJK 渲染 IoU
+概	뾻	0.41	Noto Sans CJK 渲染 IoU
+桌	홓 훒	0.44	Noto Sans CJK 渲染 IoU
+鼓	랈	0.40	Noto Sans CJK 渲染 IoU
+摸	흖	0.41	Noto Sans CJK 渲染 IoU
+效	혟	0.41	Noto Sans CJK 渲染 IoU
+奋	츷 숮	0.51	Noto Sans CJK 渲染 IoU
+唯	뼧	0.40	Noto Sans CJK 渲染 IoU
+粮	뀂	0.41	Noto Sans CJK 渲染 IoU
+肯	븉 슙	0.53	Noto Sans CJK 渲染 IoU
+楚	쏟 쏨	0.44	Noto Sans CJK 渲染 IoU
+盾	큅 똙	0.48	Noto Sans CJK 渲染 IoU
+矛	쿷	0.41	Noto Sans CJK 渲染 IoU
+王	조 노	0.59	Noto Sans CJK 渲染 IoU
+讨	벒	0.40	Noto Sans CJK 渲染 IoU
+官	븡 뵴	0.51	Noto Sans CJK 渲染 IoU
+摆	뾶	0.42	Noto Sans CJK 渲染 IoU
+杀	존 순	0.44	Noto Sans CJK 渲染 IoU
+袋	록	0.40	Noto Sans CJK 渲染 IoU
+追	뱰	0.40	Noto Sans CJK 渲染 IoU
+列	쩸	0.40	Noto Sans CJK 渲染 IoU
+午	분 롯	0.43	Noto Sans CJK 渲染 IoU
+宝	몊 썦	0.42	Noto Sans CJK 渲染 IoU
+挂	꼕	0.41	Noto Sans CJK 渲染 IoU
+牛	쑤 수	0.43	Noto Sans CJK 渲染 IoU
+置	콝 콞	0.46	Noto Sans CJK 渲染 IoU
+鞋	턁	0.42	Noto Sans CJK 渲染 IoU
+顺	뻬	0.41	Noto Sans CJK 渲染 IoU
+丰	숯	0.42	Noto Sans CJK 渲染 IoU
+墙	뚸	0.40	Noto Sans CJK 渲染 IoU
+投	됝	0.41	Noto Sans CJK 渲染 IoU
+独	퍠	0.42	Noto Sans CJK 渲染 IoU
+语	졹	0.42	Noto Sans CJK 渲染 IoU
+遇	퍵	0.42	Noto Sans CJK 渲染 IoU
+端	늁	0.40	Noto Sans CJK 渲染 IoU
+策	촎 춚	0.42	Noto Sans CJK 渲染 IoU
+幸	쵹 춘	0.46	Noto Sans CJK 渲染 IoU
+案	훃 흫	0.44	Noto Sans CJK 渲染 IoU
+佛	퍍	0.40	Noto Sans CJK 渲染 IoU
+英	꿎	0.42	Noto Sans CJK 渲染 IoU
+努	봺	0.42	Noto Sans CJK 渲染 IoU
+散	퇤 봸	0.46	Noto Sans CJK 渲染 IoU
+男	톤 투	0.50	Noto Sans CJK 渲染 IoU
+鲜	턐	0.42	Noto Sans CJK 渲染 IoU
+骨	툴 퉅	0.58	Noto Sans CJK 渲染 IoU
+枝	켽	0.40	Noto Sans CJK 渲染 IoU
+朵	쭈 푼	0.47	Noto Sans CJK 渲染 IoU
+露	륧	0.40	Noto Sans CJK 渲染 IoU
+限	큓	0.42	Noto Sans CJK 渲染 IoU
+挺	뢎	0.41	Noto Sans CJK 渲染 IoU
+盖	롢 톮	0.53	Noto Sans CJK 渲染 IoU
+项	퍠	0.40	Noto Sans CJK 渲染 IoU
+召	죤	0.40	Noto Sans CJK 渲染 IoU
+堆	파	0.41	Noto Sans CJK 渲染 IoU
+束	촉 총	0.45	Noto Sans CJK 渲染 IoU
+率	뿍 복	0.44	Noto Sans CJK 渲染 IoU
+套	췑 흤	0.44	Noto Sans CJK 渲染 IoU
+哩	팸 펮	0.42	Noto Sans CJK 渲染 IoU
+毫	흏 흁	0.51	Noto Sans CJK 渲染 IoU
+鬼	봎 북	0.45	Noto Sans CJK 渲染 IoU
+勇	룾 쫒	0.52	Noto Sans CJK 渲染 IoU
+巴	곺 곤	0.45	Noto Sans CJK 渲染 IoU
+耐	펅 펆	0.46	Noto Sans CJK 渲染 IoU
+震	륳	0.40	Noto Sans CJK 渲染 IoU
+倍	쏡	0.43	Noto Sans CJK 渲染 IoU
+碰	뫒	0.41	Noto Sans CJK 渲染 IoU
+植	럛 뾟	0.44	Noto Sans CJK 渲染 IoU
+铺	쀄	0.40	Noto Sans CJK 渲染 IoU
+哲	꺔 혎	0.43	Noto Sans CJK 渲染 IoU
+伍	또	0.41	Noto Sans CJK 渲染 IoU
+救	퇤 혨	0.42	Noto Sans CJK 渲染 IoU
+羊	쿡 쭟	0.48	Noto Sans CJK 渲染 IoU
+旗	볆	0.41	Noto Sans CJK 渲染 IoU
+穷	총	0.40	Noto Sans CJK 渲染 IoU
+玻	쪥	0.40	Noto Sans CJK 渲染 IoU
+艰	쾌	0.40	Noto Sans CJK 渲染 IoU
+肩	뵐	0.42	Noto Sans CJK 渲染 IoU
+云	귴 끀	0.43	Noto Sans CJK 渲染 IoU
+混	꼪	0.41	Noto Sans CJK 渲染 IoU
+善	홈 흠	0.53	Noto Sans CJK 渲染 IoU
+钻	포	0.41	Noto Sans CJK 渲染 IoU
+借	튺 튽	0.42	Noto Sans CJK 渲染 IoU
+舞	똶 뵳	0.48	Noto Sans CJK 渲染 IoU
+篇	촡 츹	0.44	Noto Sans CJK 渲染 IoU
+厚	퉟	0.41	Noto Sans CJK 渲染 IoU
+傅	꺦 햲	0.44	Noto Sans CJK 渲染 IoU
+良	봇 봕	0.48	Noto Sans CJK 渲染 IoU
+警	훓 륨	0.46	Noto Sans CJK 渲染 IoU
+升	닥	0.41	Noto Sans CJK 渲染 IoU
+夏	륮 륫	0.45	Noto Sans CJK 渲染 IoU
+夺	슌	0.41	Noto Sans CJK 渲染 IoU
+恶	룧 툫	0.45	Noto Sans CJK 渲染 IoU
+盘	쨤 퐢	0.46	Noto Sans CJK 渲染 IoU
+茶	촌	0.40	Noto Sans CJK 渲染 IoU
+伯	퍠	0.40	Noto Sans CJK 渲染 IoU
+免	뵤	0.40	Noto Sans CJK 渲染 IoU
+弱	쫉 쬴	0.45	Noto Sans CJK 渲染 IoU
+征	흆 춦	0.44	Noto Sans CJK 渲染 IoU
+遭	뼪	0.40	Noto Sans CJK 渲染 IoU
+堂	롬 틈	0.46	Noto Sans CJK 渲染 IoU
+岛	뵼 븤	0.43	Noto Sans CJK 渲染 IoU
+鸟	춛 축	0.42	Noto Sans CJK 渲染 IoU
+鼻	뵿	0.40	Noto Sans CJK 渲染 IoU
+威	쀇	0.41	Noto Sans CJK 渲染 IoU
+帽	툩	0.40	Noto Sans CJK 渲染 IoU
+毒	홓 훎	0.48	Noto Sans CJK 渲染 IoU
+牲	뻰	0.40	Noto Sans CJK 渲染 IoU
+冒	를 롤	0.54	Noto Sans CJK 渲染 IoU
+牙	듌 둜	0.45	Noto Sans CJK 渲染 IoU
+丝	쉗	0.41	Noto Sans CJK 渲染 IoU
+宽	춫 츷	0.43	Noto Sans CJK 渲染 IoU
+灵	퉀 궇	0.47	Noto Sans CJK 渲染 IoU
+居	뚫 둏	0.43	Noto Sans CJK 渲染 IoU
+罪	큺 퓲	0.48	Noto Sans CJK 渲染 IoU
+粗	뺀 뺄	0.43	Noto Sans CJK 渲染 IoU
+膀	뾈	0.40	Noto Sans CJK 渲染 IoU
+若	헭 혥	0.42	Noto Sans CJK 渲染 IoU
+贵	짯 쨧	0.43	Noto Sans CJK 渲染 IoU
+楼	벮 텚	0.43	Noto Sans CJK 渲染 IoU
+耳	뮵	0.41	Noto Sans CJK 渲染 IoU
+票	룫 륩	0.45	Noto Sans CJK 渲染 IoU
+菌	뒘 쥄	0.42	Noto Sans CJK 渲染 IoU
+播	퇘	0.41	Noto Sans CJK 渲染 IoU
+克	츘 츴	0.42	Noto Sans CJK 渲染 IoU
+索	춁 춓	0.43	Noto Sans CJK 渲染 IoU
+肚	표	0.42	Noto Sans CJK 渲染 IoU
+插	봬	0.41	Noto Sans CJK 渲染 IoU
+棵	쩃	0.40	Noto Sans CJK 渲染 IoU
+谓	톹 틑	0.44	Noto Sans CJK 渲染 IoU
+麻	똬	0.42	Noto Sans CJK 渲染 IoU
+慌	븞 붒	0.44	Noto Sans CJK 渲染 IoU
+梁	뽛	0.41	Noto Sans CJK 渲染 IoU
+盆	쐂	0.41	Noto Sans CJK 渲染 IoU
+蛋	뤀 톶	0.47	Noto Sans CJK 渲染 IoU
+趣	뽽	0.40	Noto Sans CJK 渲染 IoU
+累	룕 툢	0.47	Noto Sans CJK 渲染 IoU
+曲	뾰	0.49	Noto Sans CJK 渲染 IoU
+磨	횀	0.40	Noto Sans CJK 渲染 IoU
+赞	빳 뺫	0.43	Noto Sans CJK 渲染 IoU
+弯	춑 춀	0.46	Noto Sans CJK 渲染 IoU
+香	칼 캅	0.48	Noto Sans CJK 渲染 IoU
+付	껂	0.40	Noto Sans CJK 渲染 IoU
+腰	뻩 뼡	0.42	Noto Sans CJK 渲染 IoU
+愤	볺	0.41	Noto Sans CJK 渲染 IoU
+暖	묹	0.40	Noto Sans CJK 渲染 IoU
+吨	패	0.40	Noto Sans CJK 渲染 IoU
+柴	뿌	0.44	Noto Sans CJK 渲染 IoU
+获	휐	0.40	Noto Sans CJK 渲染 IoU
+藏	퓈	0.40	Noto Sans CJK 渲染 IoU
+缓	뫭	0.40	Noto Sans CJK 渲染 IoU
+偏	릂	0.40	Noto Sans CJK 渲染 IoU
+窝	홺	0.40	Noto Sans CJK 渲染 IoU
+晨	몭 묝	0.43	Noto Sans CJK 渲染 IoU
+喂	롟 륷	0.42	Noto Sans CJK 渲染 IoU
+暴	뮻 뮭	0.50	Noto Sans CJK 渲染 IoU
+殖	뾞	0.42	Noto Sans CJK 渲染 IoU
+登	븦 쁖	0.47	Noto Sans CJK 渲染 IoU
+壁	뻽	0.40	Noto Sans CJK 渲染 IoU
+毕	후	0.40	Noto Sans CJK 渲染 IoU
+井	쓔 퓨	0.43	Noto Sans CJK 渲染 IoU
+拼	보	0.40	Noto Sans CJK 渲染 IoU
+滚	뽒	0.40	Noto Sans CJK 渲染 IoU
+荣	포	0.42	Noto Sans CJK 渲染 IoU
+异	큖 뚷	0.52	Noto Sans CJK 渲染 IoU
+麦	흊 홎	0.49	Noto Sans CJK 渲染 IoU
+寒	횶 횲	0.43	Noto Sans CJK 渲染 IoU
+惯	볣	0.41	Noto Sans CJK 渲染 IoU
+丢	똤 몼	0.45	Noto Sans CJK 渲染 IoU
+培	녂	0.40	Noto Sans CJK 渲染 IoU
+宇	홋	0.40	Noto Sans CJK 渲染 IoU
+肃	펅 뮑	0.42	Noto Sans CJK 渲染 IoU
+载	쵌 쳀	0.46	Noto Sans CJK 渲染 IoU
+录	쿩 큵	0.58	Noto Sans CJK 渲染 IoU
+舒	뺚	0.40	Noto Sans CJK 渲染 IoU
+健	뛮 쮚	0.43	Noto Sans CJK 渲染 IoU
+婆	갲	0.40	Noto Sans CJK 渲染 IoU
+禁	봌 쏰	0.45	Noto Sans CJK 渲染 IoU
+寻	뮤 룠	0.58	Noto Sans CJK 渲染 IoU
+拔	릕	0.40	Noto Sans CJK 渲染 IoU
+幕	횸 흒	0.48	Noto Sans CJK 渲染 IoU
+庭	뿁	0.42	Noto Sans CJK 渲染 IoU
+戴	뺎 홼	0.45	Noto Sans CJK 渲染 IoU
+援	뿞 뜑	0.45	Noto Sans CJK 渲染 IoU
+呆	몬 옥	0.51	Noto Sans CJK 渲染 IoU
+猿	횂	0.40	Noto Sans CJK 渲染 IoU
+凭	뚰	0.40	Noto Sans CJK 渲染 IoU
+操	룒	0.42	Noto Sans CJK 渲染 IoU
+闻	쮐	0.41	Noto Sans CJK 渲染 IoU
+讯	비	0.42	Noto Sans CJK 渲染 IoU
+恨	쁪 뇺	0.44	Noto Sans CJK 渲染 IoU
+横	뷹 뷻	0.42	Noto Sans CJK 渲染 IoU
+眉	툪	0.41	Noto Sans CJK 渲染 IoU
+宙	볓 몇	0.43	Noto Sans CJK 渲染 IoU
+卷	큘 쿹	0.47	Noto Sans CJK 渲染 IoU
+氧	홀 휿	0.45	Noto Sans CJK 渲染 IoU
+繁	뼔	0.42	Noto Sans CJK 渲染 IoU
+割	뛤	0.41	Noto Sans CJK 渲染 IoU
+摄	뗡	0.40	Noto Sans CJK 渲染 IoU
+悲	땡 쁍	0.42	Noto Sans CJK 渲染 IoU
+昏	뫎 탊	0.47	Noto Sans CJK 渲染 IoU
+豆	요 됴	0.49	Noto Sans CJK 渲染 IoU
+蓝	촴 촾	0.42	Noto Sans CJK 渲染 IoU
+订	퍕	0.40	Noto Sans CJK 渲染 IoU
+巩	퍄 퍆	0.48	Noto Sans CJK 渲染 IoU
+赛	흋	0.40	Noto Sans CJK 渲染 IoU
+役	퐍	0.43	Noto Sans CJK 渲染 IoU
+惟	큾 팞	0.42	Noto Sans CJK 渲染 IoU
+薄	휃	0.42	Noto Sans CJK 渲染 IoU
+俺	윫	0.40	Noto Sans CJK 渲染 IoU
+兄	둱	0.41	Noto Sans CJK 渲染 IoU
+尊	횦	0.43	Noto Sans CJK 渲染 IoU
+授	룑	0.40	Noto Sans CJK 渲染 IoU
+谋	폃 멿	0.43	Noto Sans CJK 渲染 IoU
+博	쁨 뽐	0.44	Noto Sans CJK 渲染 IoU
+睁	쬄	0.40	Noto Sans CJK 渲染 IoU
+触	뼤	0.43	Noto Sans CJK 渲染 IoU
+匪	즆 줖	0.48	Noto Sans CJK 渲染 IoU
+夹	롰 릈	0.45	Noto Sans CJK 渲染 IoU
+抖	튆	0.41	Noto Sans CJK 渲染 IoU
+揭	튴	0.41	Noto Sans CJK 渲染 IoU
+胞	쀋	0.40	Noto Sans CJK 渲染 IoU
+刑	퍖	0.40	Noto Sans CJK 渲染 IoU
+惜	튽	0.41	Noto Sans CJK 渲染 IoU
+监	삚 똁	0.45	Noto Sans CJK 渲染 IoU
+波	떉	0.40	Noto Sans CJK 渲染 IoU
+塑	밻 밽	0.43	Noto Sans CJK 渲染 IoU
+违	봉	0.40	Noto Sans CJK 渲染 IoU
+玉	조 꽃	0.47	Noto Sans CJK 渲染 IoU
+悉	쫭	0.40	Noto Sans CJK 渲染 IoU
+挨	큕	0.42	Noto Sans CJK 渲染 IoU
+敲	햯 횂	0.42	Noto Sans CJK 渲染 IoU
+蜜	혺 훉	0.46	Noto Sans CJK 渲染 IoU
+啥	뵦	0.41	Noto Sans CJK 渲染 IoU
+残	됁	0.43	Noto Sans CJK 渲染 IoU
+亩	호 흐	0.48	Noto Sans CJK 渲染 IoU
+甲	주 뚜	0.49	Noto Sans CJK 渲染 IoU
+乘	돟	0.40	Noto Sans CJK 渲染 IoU
+串	쁀 춉	0.44	Noto Sans CJK 渲染 IoU
+埋	쫻 쬎	0.45	Noto Sans CJK 渲染 IoU
+抵	펎	0.40	Noto Sans CJK 渲染 IoU
+秒	꽨	0.41	Noto Sans CJK 渲染 IoU
+乏	쿄	0.41	Noto Sans CJK 渲染 IoU
+捕	룎 룢	0.42	Noto Sans CJK 渲染 IoU
+舍	쑴 숨	0.53	Noto Sans CJK 渲染 IoU
+哇	헆	0.40	Noto Sans CJK 渲染 IoU
+寄	홅 홑	0.47	Noto Sans CJK 渲染 IoU
+措	롲 륹	0.43	Noto Sans CJK 渲染 IoU
+狂	쬬	0.42	Noto Sans CJK 渲染 IoU
+典	태 턔	0.48	Noto Sans CJK 渲染 IoU
+唇	뤙 퉝	0.45	Noto Sans CJK 渲染 IoU
+壳	훘 흈	0.43	Noto Sans CJK 渲染 IoU
+德	훈 휸	0.45	Noto Sans CJK 渲染 IoU
+撞	뛅	0.41	Noto Sans CJK 渲染 IoU
+棒	눌	0.41	Noto Sans CJK 渲染 IoU
+滑	톪	0.41	Noto Sans CJK 渲染 IoU
+牵	훅 혺	0.44	Noto Sans CJK 渲染 IoU
+盛	뵾 쁲	0.50	Noto Sans CJK 渲染 IoU
+贡	듳 줂	0.46	Noto Sans CJK 渲染 IoU
+宜	툡 뷴	0.43	Noto Sans CJK 渲染 IoU
+敬	봾 봯	0.44	Noto Sans CJK 渲染 IoU
+斜	톔 텪	0.45	Noto Sans CJK 渲染 IoU
+暂	탤 탵	0.52	Noto Sans CJK 渲染 IoU
+笼	쁏	0.40	Noto Sans CJK 渲染 IoU
+励	랐 탒	0.42	Noto Sans CJK 渲染 IoU
+焊	튶 퉆	0.45	Noto Sans CJK 渲染 IoU
+毁	퀛	0.41	Noto Sans CJK 渲染 IoU
+渠	릏 톻	0.43	Noto Sans CJK 渲染 IoU
+贯	틏 릋	0.54	Noto Sans CJK 渲染 IoU
+雷	콡 륣	0.48	Noto Sans CJK 渲染 IoU
+辛	솣 퉃	0.45	Noto Sans CJK 渲染 IoU
+婚	뻙	0.40	Noto Sans CJK 渲染 IoU
+胃	릍 틀	0.58	Noto Sans CJK 渲染 IoU
+逼	튤 튵	0.44	Noto Sans CJK 渲染 IoU
+垂	퐙 콷	0.52	Noto Sans CJK 渲染 IoU
+塞	횯 횹	0.56	Noto Sans CJK 渲染 IoU
+狼	홿	0.42	Noto Sans CJK 渲染 IoU
+辈	쁰 뿤	0.51	Noto Sans CJK 渲染 IoU
+匠	큪 쿐	0.43	Noto Sans CJK 渲染 IoU
+猴	뛵	0.40	Noto Sans CJK 渲染 IoU
+臂	랧	0.41	Noto Sans CJK 渲染 IoU
+虚	퀣	0.40	Noto Sans CJK 渲染 IoU
+搭	볹 볶	0.44	Noto Sans CJK 渲染 IoU
+森	흌	0.40	Noto Sans CJK 渲染 IoU
+皇	볼 쁥	0.63	Noto Sans CJK 渲染 IoU
+雾	횩	0.41	Noto Sans CJK 渲染 IoU
+尚	뢔	0.40	Noto Sans CJK 渲染 IoU
+振	쁢	0.42	Noto Sans CJK 渲染 IoU
+番	쨝 쨞	0.46	Noto Sans CJK 渲染 IoU
+符	땸	0.40	Noto Sans CJK 渲染 IoU
+舅	쫾	0.41	Noto Sans CJK 渲染 IoU
+递	뵩	0.41	Noto Sans CJK 渲染 IoU
+瘦	뿊	0.41	Noto Sans CJK 渲染 IoU
+塘	뷈 퓀	0.46	Noto Sans CJK 渲染 IoU
+尘	호	0.43	Noto Sans CJK 渲染 IoU
+焦	븩 툲	0.43	Noto Sans CJK 渲染 IoU
+衡	훚	0.40	Noto Sans CJK 渲染 IoU
+竞	뵻 븚	0.43	Noto Sans CJK 渲染 IoU
+售	붢 츜	0.44	Noto Sans CJK 渲染 IoU
+康	훙	0.41	Noto Sans CJK 渲染 IoU
+拱	벍	0.40	Noto Sans CJK 渲染 IoU
+疲	쵽	0.41	Noto Sans CJK 渲染 IoU
+盒	뢒 홢	0.43	Noto Sans CJK 渲染 IoU
+坦	떠 뛷	0.42	Noto Sans CJK 渲染 IoU
+斯	매	0.41	Noto Sans CJK 渲染 IoU
+盟	뺋 뻃	0.47	Noto Sans CJK 渲染 IoU
+瞪	꽾	0.40	Noto Sans CJK 渲染 IoU
+轰	뿕 믎	0.48	Noto Sans CJK 渲染 IoU
+享	횪 훆	0.49	Noto Sans CJK 渲染 IoU
+嘿	퐼	0.40	Noto Sans CJK 渲染 IoU
+挣	뵪 볺	0.43	Noto Sans CJK 渲染 IoU
+签	뵵 춥	0.42	Noto Sans CJK 渲染 IoU
+宿	츷 춊	0.44	Noto Sans CJK 渲染 IoU
+棍	쎞 쩺	0.43	Noto Sans CJK 渲染 IoU
+篮	춒 츞	0.46	Noto Sans CJK 渲染 IoU
+宫	븜 붐	0.49	Noto Sans CJK 渲染 IoU
+窑	혼 횬	0.51	Noto Sans CJK 渲染 IoU
+聚	뽀	0.40	Noto Sans CJK 渲染 IoU
+脖	픂 픞	0.43	Noto Sans CJK 渲染 IoU
+隶	춝 뙲	0.47	Noto Sans CJK 渲染 IoU
+摊	볘	0.42	Noto Sans CJK 渲染 IoU
+昆	쿷 꾾	0.49	Noto Sans CJK 渲染 IoU
+池	꺂	0.40	Noto Sans CJK 渲染 IoU
+猎	분	0.41	Noto Sans CJK 渲染 IoU
+臭	틪 힃	0.48	Noto Sans CJK 渲染 IoU
+轨	넨	0.41	Noto Sans CJK 渲染 IoU
+亏	끃	0.42	Noto Sans CJK 渲染 IoU
+智	걜 띨	0.43	Noto Sans CJK 渲染 IoU
+苗	챾 챆	0.45	Noto Sans CJK 渲染 IoU
+锋	홑	0.41	Noto Sans CJK 渲染 IoU
+届	뜦 듚	0.45	Noto Sans CJK 渲染 IoU
+岗	뼤	0.40	Noto Sans CJK 渲染 IoU
+岩	퀡 킃	0.42	Noto Sans CJK 渲染 IoU
+慰	뤹 퉬	0.47	Noto Sans CJK 渲染 IoU
+盐	쑖 쏦	0.47	Noto Sans CJK 渲染 IoU
+乌	븍 툭	0.44	Noto Sans CJK 渲染 IoU
+凑	횢	0.42	Noto Sans CJK 渲染 IoU
+厘	퇮 쮗	0.46	Noto Sans CJK 渲染 IoU
+奖	꿎	0.40	Noto Sans CJK 渲染 IoU
+妻	훐 튖	0.46	Noto Sans CJK 渲染 IoU
+径	뎚	0.41	Noto Sans CJK 渲染 IoU
+苍	춛 춍	0.43	Noto Sans CJK 渲染 IoU
+荷	뢰 첆	0.43	Noto Sans CJK 渲染 IoU
+辑	뾐 뵄	0.43	Noto Sans CJK 渲染 IoU
+瓷	흃 송	0.45	Noto Sans CJK 渲染 IoU
+锁	뙌	0.42	Noto Sans CJK 渲染 IoU
+傲	뵮	0.41	Noto Sans CJK 渲染 IoU
+宗	뿅	0.40	Noto Sans CJK 渲染 IoU
+拨	눖	0.40	Noto Sans CJK 渲染 IoU
+寂	뵀	0.40	Noto Sans CJK 渲染 IoU
+恳	몸 몽	0.43	Noto Sans CJK 渲染 IoU
+晃	굺	0.42	Noto Sans CJK 渲染 IoU
+歪	졷 솜	0.46	Noto Sans CJK 渲染 IoU
+鲸	뺴	0.42	Noto Sans CJK 渲染 IoU
+扁	붖 븆	0.46	Noto Sans CJK 渲染 IoU
+莫	흧 힂	0.45	Noto Sans CJK 渲染 IoU
+拢	뚡	0.40	Noto Sans CJK 渲染 IoU
+牢	퍼	0.40	Noto Sans CJK 渲染 IoU
+猫	뷙	0.40	Noto Sans CJK 渲染 IoU
+蚕	뚗 몾	0.44	Noto Sans CJK 渲染 IoU
+搜	놽	0.40	Noto Sans CJK 渲染 IoU
+彼	뎭	0.40	Noto Sans CJK 渲染 IoU
+敏	뙋 뷊	0.42	Noto Sans CJK 渲染 IoU
+漫	쩆	0.42	Noto Sans CJK 渲染 IoU
+吊	목 믄	0.49	Noto Sans CJK 渲染 IoU
+拒	폆	0.41	Noto Sans CJK 渲染 IoU
+旱	룪 툮	0.64	Noto Sans CJK 渲染 IoU
+琴	롳 룏	0.43	Noto Sans CJK 渲染 IoU
+舌	르 꿁	0.48	Noto Sans CJK 渲染 IoU
+蔽	훿 췏	0.45	Noto Sans CJK 渲染 IoU
+钉	놘	0.41	Noto Sans CJK 渲染 IoU
+驾	븋	0.40	Noto Sans CJK 渲染 IoU
+丘	봀	0.42	Noto Sans CJK 渲染 IoU
+审	촉 촢	0.43	Noto Sans CJK 渲染 IoU
+币	버	0.40	Noto Sans CJK 渲染 IoU
+拦	보 브	0.44	Noto Sans CJK 渲染 IoU
+撕	쀄 뛔	0.45	Noto Sans CJK 渲染 IoU
+赏	혽	0.40	Noto Sans CJK 渲染 IoU
+晶	룾 퉂	0.56	Noto Sans CJK 渲染 IoU
+蛙	뼾	0.43	Noto Sans CJK 渲染 IoU
+宪	홋 휸	0.43	Noto Sans CJK 渲染 IoU
+描	쁎	0.41	Noto Sans CJK 渲染 IoU
+柔	루	0.41	Noto Sans CJK 渲染 IoU
+瞎	쀆	0.40	Noto Sans CJK 渲染 IoU
+裳	홐 흕	0.43	Noto Sans CJK 渲染 IoU
+倡	름	0.40	Noto Sans CJK 渲染 IoU
+哀	휴	0.46	Noto Sans CJK 渲染 IoU
+堤	톷 툧	0.43	Noto Sans CJK 渲染 IoU
+崇	툙	0.41	Noto Sans CJK 渲染 IoU
+庙	내	0.40	Noto Sans CJK 渲染 IoU
+童	훁 홅	0.52	Noto Sans CJK 渲染 IoU
+耕	턘	0.41	Noto Sans CJK 渲染 IoU
+勃	췗 헮	0.42	Noto Sans CJK 渲染 IoU
+孤	퐪 홵	0.43	Noto Sans CJK 渲染 IoU
+栽	쵃 좼	0.47	Noto Sans CJK 渲染 IoU
+荒	춤	0.40	Noto Sans CJK 渲染 IoU
+亭	훌 휼	0.54	Noto Sans CJK 渲染 IoU
+填	뗘	0.40	Noto Sans CJK 渲染 IoU
+妥	뙷 뙺	0.44	Noto Sans CJK 渲染 IoU
+患	휨 픤	0.45	Noto Sans CJK 渲染 IoU
+截	젰 햀	0.45	Noto Sans CJK 渲染 IoU
+攀	붂 봛	0.42	Noto Sans CJK 渲染 IoU
+烛	예	0.41	Noto Sans CJK 渲染 IoU
+督	훁 훝	0.50	Noto Sans CJK 渲染 IoU
+逢	춑 춅	0.42	Noto Sans CJK 渲染 IoU
+魔	흋 홏	0.43	Noto Sans CJK 渲染 IoU
+悬	믉 믍	0.47	Noto Sans CJK 渲染 IoU
+戚	뽽	0.41	Noto Sans CJK 渲染 IoU
+煮	퓈	0.40	Noto Sans CJK 渲染 IoU
+盗	춞 츒	0.42	Noto Sans CJK 渲染 IoU
+肺	퀘	0.40	Noto Sans CJK 渲染 IoU
+哨	뫢	0.41	Noto Sans CJK 渲染 IoU
+岂	꾿 꿒	0.46	Noto Sans CJK 渲染 IoU
+弃	휴	0.44	Noto Sans CJK 渲染 IoU
+港	봄	0.40	Noto Sans CJK 渲染 IoU
+租	픩 푉	0.44	Noto Sans CJK 渲染 IoU
+窜	뢬 톀	0.44	Noto Sans CJK 渲染 IoU
+刊	쮐 쥄	0.43	Noto Sans CJK 渲染 IoU
+墨	릅 틉	0.44	Noto Sans CJK 渲染 IoU
+盏	뽇 뽶	0.46	Noto Sans CJK 渲染 IoU
+肖	츔 측	0.50	Noto Sans CJK 渲染 IoU
+塔	븎 뷲	0.43	Noto Sans CJK 渲染 IoU
+惹	뙐	0.41	Noto Sans CJK 渲染 IoU
+筐	춡 츭	0.49	Noto Sans CJK 渲染 IoU
+紫	뽬 뽣	0.42	Noto Sans CJK 渲染 IoU
+罩	튷 륳	0.44	Noto Sans CJK 渲染 IoU
+萄	혴 뙗	0.43	Noto Sans CJK 渲染 IoU
+葡	췖 휇	0.44	Noto Sans CJK 渲染 IoU
+冤	굶 굹	0.43	Noto Sans CJK 渲染 IoU
+厨	퇫	0.40	Noto Sans CJK 渲染 IoU
+妄	뷰 룟	0.45	Noto Sans CJK 渲染 IoU
+姿	횻	0.41	Noto Sans CJK 渲染 IoU
+屁	뵤 큐	0.43	Noto Sans CJK 渲染 IoU
+甩	띅 떢	0.43	Noto Sans CJK 渲染 IoU
+览	쑟	0.40	Noto Sans CJK 渲染 IoU
+鞭	횂 뽮	0.42	Noto Sans CJK 渲染 IoU
+频	빼	0.41	Noto Sans CJK 渲染 IoU
+仓	숧	0.41	Noto Sans CJK 渲染 IoU
+傍	쵿 춈	0.43	Noto Sans CJK 渲染 IoU
+壶	뿚 쁇	0.46	Noto Sans CJK 渲染 IoU
+泉	붌 뿔	0.47	Noto Sans CJK 渲染 IoU
+窄	혼	0.40	Noto Sans CJK 渲染 IoU
+瓦	푽 픉	0.42	Noto Sans CJK 渲染 IoU
+裹	훖	0.40	Noto Sans CJK 渲染 IoU
+魂	퐤 뎨	0.43	Noto Sans CJK 渲染 IoU
+卧	표 퓨	0.44	Noto Sans CJK 渲染 IoU
+膊	궴 뽿	0.42	Noto Sans CJK 渲染 IoU
+昂	룭 툤	0.48	Noto Sans CJK 渲染 IoU
+餐	퉻	0.40	Noto Sans CJK 渲染 IoU
+兜	땐 떈	0.43	Noto Sans CJK 渲染 IoU
+夸	롱 통	0.46	Noto Sans CJK 渲染 IoU
+崖	뾭 쁼	0.49	Noto Sans CJK 渲染 IoU
+斧	춢	0.40	Noto Sans CJK 渲染 IoU
+胖	똎	0.40	Noto Sans CJK 渲染 IoU
+丹	믁 뮥	0.48	Noto Sans CJK 渲染 IoU
+戒	룏	0.41	Noto Sans CJK 渲染 IoU
+袱	뢊	0.40	Noto Sans CJK 渲染 IoU
+裁	쵔 쵅	0.50	Noto Sans CJK 渲染 IoU
+譬	뺠	0.40	Noto Sans CJK 渲染 IoU
+铝	로	0.41	Noto Sans CJK 渲染 IoU
+鼠	큢 닚	0.43	Noto Sans CJK 渲染 IoU
+催	쓦	0.41	Noto Sans CJK 渲染 IoU
+渔	츉	0.41	Noto Sans CJK 渲染 IoU
+熊	쁘	0.40	Noto Sans CJK 渲染 IoU
+盲	붑 븝	0.55	Noto Sans CJK 渲染 IoU
+筷	얝	0.41	Noto Sans CJK 渲染 IoU
+予	푸	0.44	Noto Sans CJK 渲染 IoU
+兼	툟 룖	0.48	Noto Sans CJK 渲染 IoU
+兽	볽 붿	0.43	Noto Sans CJK 渲染 IoU
+呈	둔 든	0.63	Noto Sans CJK 渲染 IoU
+娶	뿘	0.41	Noto Sans CJK 渲染 IoU
+慧	퉡 뤨	0.44	Noto Sans CJK 渲染 IoU
+殿	벣	0.40	Noto Sans CJK 渲染 IoU
+剪	띠 맥	0.48	Noto Sans CJK 渲染 IoU
+叠	룚 쬼	0.45	Noto Sans CJK 渲染 IoU
+碧	릠 꿷	0.48	Noto Sans CJK 渲染 IoU
+耸	쑻 쑠	0.43	Noto Sans CJK 渲染 IoU
+蝇	퉤	0.40	Noto Sans CJK 渲染 IoU
+豫	팛	0.40	Noto Sans CJK 渲染 IoU
+蹬	꿢	0.40	Noto Sans CJK 渲染 IoU
+尝	쿬 쿮	0.44	Noto Sans CJK 渲染 IoU
+皂	텀 팀	0.55	Noto Sans CJK 渲染 IoU
+脊	뇰 쫱	0.49	Noto Sans CJK 渲染 IoU
+诧	퍭	0.40	Noto Sans CJK 渲染 IoU
+雕	뻞	0.41	Noto Sans CJK 渲染 IoU
+霉	훊	0.40	Noto Sans CJK 渲染 IoU
+勉	뛛	0.40	Noto Sans CJK 渲染 IoU
+巷	햽 룦	0.44	Noto Sans CJK 渲染 IoU
+愧	팻	0.42	Noto Sans CJK 渲染 IoU
+闺	쌬	0.40	Noto Sans CJK 渲染 IoU
+弓	무 꿂	0.43	Noto Sans CJK 渲染 IoU
+旦	귳 읒	0.44	Noto Sans CJK 渲染 IoU
+李	츟 춏	0.44	Noto Sans CJK 渲染 IoU
+烤	뵫	0.40	Noto Sans CJK 渲染 IoU
+粪	륙	0.42	Noto Sans CJK 渲染 IoU
+耻	돪 탊	0.43	Noto Sans CJK 渲染 IoU
+誉	졿 줗	0.43	Noto Sans CJK 渲染 IoU
+贸	폿	0.41	Noto Sans CJK 渲染 IoU
+铸	밺	0.41	Noto Sans CJK 渲染 IoU
+寞	흋 흛	0.47	Noto Sans CJK 渲染 IoU
+框	팝	0.40	Noto Sans CJK 渲染 IoU
+甭	톡 롞	0.52	Noto Sans CJK 渲染 IoU
+畜	뵭 볾	0.49	Noto Sans CJK 渲染 IoU
+籍	촕 춅	0.42	Noto Sans CJK 渲染 IoU
+芒	볻 쑨	0.44	Noto Sans CJK 渲染 IoU
+蝶	봲	0.40	Noto Sans CJK 渲染 IoU
+豪	횴 횺	0.43	Noto Sans CJK 渲染 IoU
+邻	쐠 쒜	0.42	Noto Sans CJK 渲染 IoU
+倚	씉	0.40	Noto Sans CJK 渲染 IoU
+僵	럚 턞	0.42	Noto Sans CJK 渲染 IoU
+凿	쿀	0.43	Noto Sans CJK 渲染 IoU
+君	끜 삙	0.45	Noto Sans CJK 渲染 IoU
+宴	휴 홆	0.48	Noto Sans CJK 渲染 IoU
+宵	흑 휵	0.49	Noto Sans CJK 渲染 IoU
+崭	봼	0.40	Noto Sans CJK 渲染 IoU
+扇	춭 츐	0.43	Noto Sans CJK 渲染 IoU
+挫	볝	0.42	Noto Sans CJK 渲染 IoU
+蔬	쪼	0.40	Noto Sans CJK 渲染 IoU
+讶	쏴	0.40	Noto Sans CJK 渲染 IoU
+鉴	뾛	0.41	Noto Sans CJK 渲染 IoU
+雀	펕 뼅	0.49	Noto Sans CJK 渲染 IoU
+缠	뛔	0.40	Noto Sans CJK 渲染 IoU
+苇	푂 푁	0.49	Noto Sans CJK 渲染 IoU
+丑	퓠 뒸	0.46	Noto Sans CJK 渲染 IoU
+俘	퍋	0.40	Noto Sans CJK 渲染 IoU
+刹	줸	0.40	Noto Sans CJK 渲染 IoU
+梢	뫡	0.40	Noto Sans CJK 渲染 IoU
+芽	료 첊	0.44	Noto Sans CJK 渲染 IoU
+辅	붺	0.41	Noto Sans CJK 渲染 IoU
+逝	뱲 벭	0.42	Noto Sans CJK 渲染 IoU
+吞	토	0.40	Noto Sans CJK 渲染 IoU
+烫	돛	0.40	Noto Sans CJK 渲染 IoU
+竖	뻪 굪	0.49	Noto Sans CJK 渲染 IoU
+竿	추	0.45	Noto Sans CJK 渲染 IoU
+绷	뺦	0.41	Noto Sans CJK 渲染 IoU
+艘	뾁	0.41	Noto Sans CJK 渲染 IoU
+谊	볇	0.42	Noto Sans CJK 渲染 IoU
+贪	뵷 봣	0.47	Noto Sans CJK 渲染 IoU
+遣	뿰 뤝	0.43	Noto Sans CJK 渲染 IoU
+华	후	0.40	Noto Sans CJK 渲染 IoU
+堪	쁾 멾	0.44	Noto Sans CJK 渲染 IoU
+昼	들 똩	0.54	Noto Sans CJK 渲染 IoU
+毯	쫸	0.40	Noto Sans CJK 渲染 IoU
+耍	쿛 콫	0.44	Noto Sans CJK 渲染 IoU
+膛	뗼	0.42	Noto Sans CJK 渲染 IoU
+茂	쳋	0.42	Noto Sans CJK 渲染 IoU
+贱	땠	0.40	Noto Sans CJK 渲染 IoU
+倦	뚤 물	0.45	Noto Sans CJK 渲染 IoU
+嘲	쏆	0.41	Noto Sans CJK 渲染 IoU
+囱	떄	0.40	Noto Sans CJK 渲染 IoU
+圣	꾳 쪼	0.42	Noto Sans CJK 渲染 IoU
+垄	쁩	0.40	Noto Sans CJK 渲染 IoU
+垒	뤂 룯	0.44	Noto Sans CJK 渲染 IoU
+寡	횽 홈	0.43	Noto Sans CJK 渲染 IoU
+巢	뮟	0.40	Noto Sans CJK 渲染 IoU
+氛	홂	0.40	Noto Sans CJK 渲染 IoU
+荔	컾 겊	0.45	Noto Sans CJK 渲染 IoU
+赖	뺴	0.40	Noto Sans CJK 渲染 IoU
+锣	봱	0.41	Noto Sans CJK 渲染 IoU
+忠	띵 띱	0.45	Noto Sans CJK 渲染 IoU
+署	륍 롧	0.52	Noto Sans CJK 渲染 IoU
+脯	뽿 쀋	0.42	Noto Sans CJK 渲染 IoU
+覆	햻	0.41	Noto Sans CJK 渲染 IoU
+亚	뚀 됴	0.48	Noto Sans CJK 渲染 IoU
+劣	멂	0.40	Noto Sans CJK 渲染 IoU
+奏	횿 눛	0.52	Noto Sans CJK 渲染 IoU
+奠	횆 뿿	0.46	Noto Sans CJK 渲染 IoU
+搏	봌 븤	0.42	Noto Sans CJK 渲染 IoU
+猩	튶 룓	0.43	Noto Sans CJK 渲染 IoU
+盔	촏 츺	0.44	Noto Sans CJK 渲染 IoU
+窟	칌	0.43	Noto Sans CJK 渲染 IoU
+纽	탧	0.40	Noto Sans CJK 渲染 IoU
+郊	에	0.41	Noto Sans CJK 渲染 IoU
+剿	뛤	0.42	Noto Sans CJK 渲染 IoU
+奉	눌 뉼	0.47	Noto Sans CJK 渲染 IoU
+揍	혾 휺	0.44	Noto Sans CJK 渲染 IoU
+搂	볦 톒	0.42	Noto Sans CJK 渲染 IoU
+磺	쁅	0.40	Noto Sans CJK 渲染 IoU
+萝	푳 푵	0.44	Noto Sans CJK 渲染 IoU
+誓	콛 깙	0.43	Noto Sans CJK 渲染 IoU
+雇	뵸 퇘	0.42	Noto Sans CJK 渲染 IoU
+剖	팖	0.40	Noto Sans CJK 渲染 IoU
+坝	봬 페	0.42	Noto Sans CJK 渲染 IoU
+垫	붇 뷛	0.44	Noto Sans CJK 渲染 IoU
+堡	큹	0.41	Noto Sans CJK 渲染 IoU
+惭	붸	0.40	Noto Sans CJK 渲染 IoU
+慕	횫 흓	0.43	Noto Sans CJK 渲染 IoU
+羡	햿	0.41	Noto Sans CJK 渲染 IoU
+蓬	홀	0.40	Noto Sans CJK 渲染 IoU
+躇	뙎	0.40	Noto Sans CJK 渲染 IoU
+墓	렽 쟽	0.44	Noto Sans CJK 渲染 IoU
+惑	뷜	0.40	Noto Sans CJK 渲染 IoU
+捣	뽓	0.40	Noto Sans CJK 渲染 IoU
+搓	륝 릆	0.45	Noto Sans CJK 渲染 IoU
+档	쎉	0.40	Noto Sans CJK 渲染 IoU
+澡	쿚	0.42	Noto Sans CJK 渲染 IoU
+磕	홺 뫰	0.43	Noto Sans CJK 渲染 IoU
+篷	훁	0.40	Noto Sans CJK 渲染 IoU
+翼	륯 뤃	0.42	Noto Sans CJK 渲染 IoU
+丧	볹 븑	0.49	Noto Sans CJK 渲染 IoU
+俯	햼	0.40	Noto Sans CJK 渲染 IoU
+奈	부 첅	0.44	Noto Sans CJK 渲染 IoU
+廓	쀓	0.42	Noto Sans CJK 渲染 IoU
+捂	뜭 똕	0.43	Noto Sans CJK 渲染 IoU
+氨	툃	0.41	Noto Sans CJK 渲染 IoU
+汞	동	0.41	Noto Sans CJK 渲染 IoU
+煎	메 헀	0.43	Noto Sans CJK 渲染 IoU
+躬	쁘	0.42	Noto Sans CJK 渲染 IoU
+辱	둎 뚁	0.42	Noto Sans CJK 渲染 IoU
+锄	뽡	0.42	Noto Sans CJK 渲染 IoU
+佳	꺥 몑	0.42	Noto Sans CJK 渲染 IoU
+册	뭧 큋	0.43	Noto Sans CJK 渲染 IoU
+啸	뮓	0.40	Noto Sans CJK 渲染 IoU
+敷	뻾	0.41	Noto Sans CJK 渲染 IoU
+棋	벾 벽	0.43	Noto Sans CJK 渲染 IoU
+涛	뿖 뿕	0.44	Noto Sans CJK 渲染 IoU
+畔	뢔	0.40	Noto Sans CJK 渲染 IoU
+膏	퍜 쨬	0.43	Noto Sans CJK 渲染 IoU
+谎	촚 츲	0.42	Noto Sans CJK 渲染 IoU
+趋	뽼	0.40	Noto Sans CJK 渲染 IoU
+轧	퇘	0.41	Noto Sans CJK 渲染 IoU
+骡	풎	0.41	Noto Sans CJK 渲染 IoU
+侍	뵨	0.40	Noto Sans CJK 渲染 IoU
+寿	쁄 쁳	0.51	Noto Sans CJK 渲染 IoU
+慈	뾘	0.40	Noto Sans CJK 渲染 IoU
+捷	홿	0.41	Noto Sans CJK 渲染 IoU
+榜	뵴	0.40	Noto Sans CJK 渲染 IoU
+津	블 뷡	0.45	Noto Sans CJK 渲染 IoU
+猾	볢 릚	0.44	Noto Sans CJK 渲染 IoU
+申	뱪 얚	0.45	Noto Sans CJK 渲染 IoU
+畏	톥 롡	0.60	Noto Sans CJK 渲染 IoU
+穗	휂	0.41	Noto Sans CJK 渲染 IoU
+簇	촢 춮	0.42	Noto Sans CJK 渲染 IoU
+翁	룘	0.40	Noto Sans CJK 渲染 IoU
+茸	팤 픜	0.47	Noto Sans CJK 渲染 IoU
+谨	횰 뀉	0.45	Noto Sans CJK 渲染 IoU
+闸	쎆	0.42	Noto Sans CJK 渲染 IoU
+哮	뵾	0.40	Noto Sans CJK 渲染 IoU
+寇	츕 춃	0.43	Noto Sans CJK 渲染 IoU
+崩	륚	0.41	Noto Sans CJK 渲染 IoU
+憋	뻅	0.40	Noto Sans CJK 渲染 IoU
+捎	꽨	0.40	Noto Sans CJK 渲染 IoU
+敞	뙋 퐶	0.42	Noto Sans CJK 渲染 IoU
+晕	뿈 묰	0.47	Noto Sans CJK 渲染 IoU
+熏	뢡 뢢	0.42	Noto Sans CJK 渲染 IoU
+舀	뛵	0.40	Noto Sans CJK 渲染 IoU
+荐	쵆	0.41	Noto Sans CJK 渲染 IoU
+蔼	훿	0.41	Noto Sans CJK 渲染 IoU
+衰	흌 훜	0.44	Noto Sans CJK 渲染 IoU
+谣	먦 팲	0.42	Noto Sans CJK 渲染 IoU
+俱	퇵 틕	0.46	Noto Sans CJK 渲染 IoU
+叙	뫲	0.41	Noto Sans CJK 渲染 IoU
+摩	쀑	0.41	Noto Sans CJK 渲染 IoU
+梗	팲 팵	0.42	Noto Sans CJK 渲染 IoU
+滥	쪎	0.41	Noto Sans CJK 渲染 IoU
+狐	뫥 퐩	0.42	Noto Sans CJK 渲染 IoU
+狸	쫹 괝	0.44	Noto Sans CJK 渲染 IoU
+绢	둘	0.40	Noto Sans CJK 渲染 IoU
+菩	뿀 폼	0.54	Noto Sans CJK 渲染 IoU
+萤	퐂 똦	0.46	Noto Sans CJK 渲染 IoU
+镀	봱 녪	0.44	Noto Sans CJK 渲染 IoU
+劈	빶	0.41	Noto Sans CJK 渲染 IoU
+厦	쭻	0.42	Noto Sans CJK 渲染 IoU
+屉	쿞 쿙	0.46	Noto Sans CJK 渲染 IoU
+徘	뫎	0.40	Noto Sans CJK 渲染 IoU
+捍	튣 툳	0.44	Noto Sans CJK 渲染 IoU
+毙	뿆 뿡	0.47	Noto Sans CJK 渲染 IoU
+瘩	혽	0.40	Noto Sans CJK 渲染 IoU
+茅	홂 홃	0.42	Noto Sans CJK 渲染 IoU
+薪	흚 휾	0.45	Noto Sans CJK 渲染 IoU
+凄	쿂 쩢	0.43	Noto Sans CJK 渲染 IoU
+凰	퉼 뤸	0.47	Noto Sans CJK 渲染 IoU
+尿	뱅	0.40	Noto Sans CJK 渲染 IoU
+惧	뿨 톰	0.42	Noto Sans CJK 渲染 IoU
+挎	툠 톧	0.44	Noto Sans CJK 渲染 IoU
+樟	뷿	0.40	Noto Sans CJK 渲染 IoU
+珊	뽸 뛬	0.46	Noto Sans CJK 渲染 IoU
+瞥	뺨	0.42	Noto Sans CJK 渲染 IoU
+砰	뭬	0.40	Noto Sans CJK 渲染 IoU
+硝	꿲	0.41	Noto Sans CJK 渲染 IoU
+葵	횇 쑛	0.43	Noto Sans CJK 渲染 IoU
+鹃	휶	0.42	Noto Sans CJK 渲染 IoU
+咀	펽	0.40	Noto Sans CJK 渲染 IoU
+噪	툖	0.41	Noto Sans CJK 渲染 IoU
+娱	뙪 뜮	0.42	Noto Sans CJK 渲染 IoU
+屠	툯 튟	0.50	Noto Sans CJK 渲染 IoU
+惩	퇨 횀	0.42	Noto Sans CJK 渲染 IoU
+捐	들	0.40	Noto Sans CJK 渲染 IoU
+捶	녜 뫺	0.43	Noto Sans CJK 渲染 IoU
+碟	궬	0.40	Noto Sans CJK 渲染 IoU
+秤	꽨	0.41	Noto Sans CJK 渲染 IoU
+笆	굳 옆	0.42	Noto Sans CJK 渲染 IoU
+篱	쁓	0.42	Noto Sans CJK 渲染 IoU
+茎	촏 쵇	0.47	Noto Sans CJK 渲染 IoU
+褂	볔	0.41	Noto Sans CJK 渲染 IoU
+贺	삣	0.42	Noto Sans CJK 渲染 IoU
+锤	봳 뽾	0.42	Noto Sans CJK 渲染 IoU
+雹	롵 룥	0.46	Noto Sans CJK 渲染 IoU
+哺	붜	0.41	Noto Sans CJK 渲染 IoU
+唾	쾦 횊	0.43	Noto Sans CJK 渲染 IoU
+嗅	폊	0.43	Noto Sans CJK 渲染 IoU
+嘶	폐 페	0.44	Noto Sans CJK 渲染 IoU
+抿	뿂	0.43	Noto Sans CJK 渲染 IoU
+搔	뢙	0.41	Noto Sans CJK 渲染 IoU
+搪	뷈 뉌	0.42	Noto Sans CJK 渲染 IoU
+桅	붎 봂	0.42	Noto Sans CJK 渲染 IoU
+梨	꺃	0.40	Noto Sans CJK 渲染 IoU
+泵	록 론	0.46	Noto Sans CJK 渲染 IoU
+矗	튦	0.42	Noto Sans CJK 渲染 IoU
+硅	댡	0.41	Noto Sans CJK 渲染 IoU
+茧	코 젟	0.44	Noto Sans CJK 渲染 IoU
+莹	푿 풒	0.50	Noto Sans CJK 渲染 IoU
+蕉	풬 퓣	0.42	Noto Sans CJK 渲染 IoU
+蕴	죃	0.41	Noto Sans CJK 渲染 IoU
+诬	깭	0.41	Noto Sans CJK 渲染 IoU
+诵	뮨	0.40	Noto Sans CJK 渲染 IoU
+贩	뼧	0.40	Noto Sans CJK 渲染 IoU
+镁	륞 쁹	0.44	Noto Sans CJK 渲染 IoU
+镰	뽘	0.41	Noto Sans CJK 渲染 IoU
+伊	트	0.40	Noto Sans CJK 渲染 IoU
+勒	펢 펣	0.43	Noto Sans CJK 渲染 IoU
+匙	뤥 퉺	0.42	Noto Sans CJK 渲染 IoU
+卑	븝 볷	0.44	Noto Sans CJK 渲染 IoU
+呻	패	0.43	Noto Sans CJK 渲染 IoU
+坠	떌	0.40	Noto Sans CJK 渲染 IoU
+姜	픐 픒	0.47	Noto Sans CJK 渲染 IoU
+宰	누 쵹	0.43	Noto Sans CJK 渲染 IoU
+帚	룱 륡	0.59	Noto Sans CJK 渲染 IoU
+廉	몌 붻	0.42	Noto Sans CJK 渲染 IoU
+惶	뿗 쁕	0.42	Noto Sans CJK 渲染 IoU
+慷	떄	0.40	Noto Sans CJK 渲染 IoU
+暑	뛀 뭴	0.47	Noto Sans CJK 渲染 IoU
+桑	죸 툫	0.42	Noto Sans CJK 渲染 IoU
+氢	춟	0.40	Noto Sans CJK 渲染 IoU
+犀	쿌	0.44	Noto Sans CJK 渲染 IoU
+秃	캈	0.40	Noto Sans CJK 渲染 IoU
+舟	룹 솝	0.42	Noto Sans CJK 渲染 IoU
+薯	휍 뤰	0.46	Noto Sans CJK 渲染 IoU
+襟	볹 뽅	0.42	Noto Sans CJK 渲染 IoU
+郁	홰 뢔	0.44	Noto Sans CJK 渲染 IoU
+俄	퍖	0.41	Noto Sans CJK 渲染 IoU
+剔	뢒 롿	0.43	Noto Sans CJK 渲染 IoU
+埠	배	0.41	Noto Sans CJK 渲染 IoU
+峭	웪	0.40	Noto Sans CJK 渲染 IoU
+揣	툔	0.40	Noto Sans CJK 渲染 IoU
+撂	튥	0.42	Noto Sans CJK 渲染 IoU
+槐	쌙 썑	0.42	Noto Sans CJK 渲染 IoU
+汛	미	0.43	Noto Sans CJK 渲染 IoU
+琐	몖 몗	0.43	Noto Sans CJK 渲染 IoU
+甫	봄 틎	0.47	Noto Sans CJK 渲染 IoU
+窖	홈 혿	0.59	Noto Sans CJK 渲染 IoU
+蔑	랥 렕	0.42	Noto Sans CJK 渲染 IoU
+蘑	뛜 쭬	0.42	Noto Sans CJK 渲染 IoU
+鲤	뼆	0.41	Noto Sans CJK 渲染 IoU
+寓	훑 훌	0.45	Noto Sans CJK 渲染 IoU
+恋	첌	0.40	Noto Sans CJK 渲染 IoU
+悼	묱	0.41	Noto Sans CJK 渲染 IoU
+瓢	쮎	0.40	Noto Sans CJK 渲染 IoU
+眺	뻬	0.42	Noto Sans CJK 渲染 IoU
+碾	맮	0.40	Noto Sans CJK 渲染 IoU
+笛	븣 쁯	0.45	Noto Sans CJK 渲染 IoU
+腥	툪 틒	0.45	Noto Sans CJK 渲染 IoU
+芝	췡	0.40	Noto Sans CJK 渲染 IoU
+菊	햶 햷	0.46	Noto Sans CJK 渲染 IoU
+蓄	횰 횳	0.47	Noto Sans CJK 渲染 IoU
+衅	빢	0.40	Noto Sans CJK 渲染 IoU
+靴	깖 먊	0.44	Noto Sans CJK 渲染 IoU
+颖	뾇	0.40	Noto Sans CJK 渲染 IoU
+龟	쑫 뎌	0.43	Noto Sans CJK 渲染 IoU
+咸	릈	0.40	Noto Sans CJK 渲染 IoU
+垦	룿 몹	0.48	Noto Sans CJK 渲染 IoU
+屏	킂 큭	0.45	Noto Sans CJK 渲染 IoU
+泄	팭 퍥	0.43	Noto Sans CJK 渲染 IoU
+犁	셑 젵	0.42	Noto Sans CJK 渲染 IoU
+痹	붶	0.42	Noto Sans CJK 渲染 IoU
+皆	봠 봔	0.44	Noto Sans CJK 渲染 IoU
+羔	킇	0.40	Noto Sans CJK 渲染 IoU
+蔗	쬌	0.42	Noto Sans CJK 渲染 IoU
+蛆	뺀 뺌	0.42	Noto Sans CJK 渲染 IoU
+鹿	뙏 됃	0.46	Noto Sans CJK 渲染 IoU
+宾	븈 붔	0.44	Noto Sans CJK 渲染 IoU
+庸	탴	0.41	Noto Sans CJK 渲染 IoU
+棺	쌖	0.40	Noto Sans CJK 渲染 IoU
+磊	콪 륛	0.50	Noto Sans CJK 渲染 IoU
+箩	불 쁱	0.44	Noto Sans CJK 渲染 IoU
+舆	뗘 뙉	0.43	Noto Sans CJK 渲染 IoU
+茁	모	0.40	Noto Sans CJK 渲染 IoU
+葱	죁	0.42	Noto Sans CJK 渲染 IoU
+蒜	픙	0.40	Noto Sans CJK 渲染 IoU
+辜	흍 휽	0.51	Noto Sans CJK 渲染 IoU
+愚	뮮 뮱	0.43	Noto Sans CJK 渲染 IoU
+乔	캈 켔	0.44	Noto Sans CJK 渲染 IoU
+乞	뵨	0.40	Noto Sans CJK 渲染 IoU
+乾	뷞	0.41	Noto Sans CJK 渲染 IoU
+亨	흣 흥	0.49	Noto Sans CJK 渲染 IoU
+仑	숭 슝	0.43	Noto Sans CJK 渲染 IoU
+佯	큠	0.42	Noto Sans CJK 渲染 IoU
+侄	멵	0.41	Noto Sans CJK 渲染 IoU
+侥	볉	0.40	Noto Sans CJK 渲染 IoU
+侩	트	0.41	Noto Sans CJK 渲染 IoU
+侯	믆 듢	0.50	Noto Sans CJK 渲染 IoU
+俏	뫡	0.40	Noto Sans CJK 渲染 IoU
+俞	숅	0.41	Noto Sans CJK 渲染 IoU
+傀	뾵	0.42	Noto Sans CJK 渲染 IoU
+傣	뿛	0.41	Noto Sans CJK 渲染 IoU
+僧	롊	0.41	Noto Sans CJK 渲染 IoU
+僳	뫊	0.40	Noto Sans CJK 渲染 IoU
+僻	쨟	0.41	Noto Sans CJK 渲染 IoU
+儒	튡 푡	0.42	Noto Sans CJK 渲染 IoU
+儡	팷	0.40	Noto Sans CJK 渲染 IoU
+兰	쏜	0.41	Noto Sans CJK 渲染 IoU
+冀	뽖	0.40	Noto Sans CJK 渲染 IoU
+冉	머 몀	0.45	Noto Sans CJK 渲染 IoU
+冕	뚖 죶	0.46	Noto Sans CJK 渲染 IoU
+券	킇 늫	0.45	Noto Sans CJK 渲染 IoU
+剁	쪰	0.40	Noto Sans CJK 渲染 IoU
+剐	쮂	0.40	Noto Sans CJK 渲染 IoU
+募	횸 홤	0.42	Noto Sans CJK 渲染 IoU
+匡	큽	0.40	Noto Sans CJK 渲染 IoU
+匣	룬 른	0.47	Noto Sans CJK 渲染 IoU
+匿	쭡 쯀	0.48	Noto Sans CJK 渲染 IoU
+卒	챾 쳮	0.42	Noto Sans CJK 渲染 IoU
+卓	뛸 뜉	0.47	Noto Sans CJK 渲染 IoU
+卿	빢 빸	0.42	Noto Sans CJK 渲染 IoU
+厄	묘	0.40	Noto Sans CJK 渲染 IoU
+厩	롮	0.40	Noto Sans CJK 渲染 IoU
+叁	큩 골	0.48	Noto Sans CJK 渲染 IoU
+吏	츳 촋	0.48	Noto Sans CJK 渲染 IoU
+吕	몬 묜	0.50	Noto Sans CJK 渲染 IoU
+吝	촑	0.42	Noto Sans CJK 渲染 IoU
+吴	믛 똫	0.61	Noto Sans CJK 渲染 IoU
+吾	쿧 큑	0.58	Noto Sans CJK 渲染 IoU
+咎	쑑 뫮	0.44	Noto Sans CJK 渲染 IoU
+咨	촑 촒	0.42	Noto Sans CJK 渲染 IoU
+咯	휘	0.41	Noto Sans CJK 渲染 IoU
+哉	퐧 핷	0.43	Noto Sans CJK 渲染 IoU
+唐	붬 흼	0.46	Noto Sans CJK 渲染 IoU
+喧	륄	0.40	Noto Sans CJK 渲染 IoU
+喳	붵	0.41	Noto Sans CJK 渲染 IoU
+嗜	훠	0.40	Noto Sans CJK 渲染 IoU
+嘉	퇾 틞	0.46	Noto Sans CJK 渲染 IoU
+囊	륧	0.40	Noto Sans CJK 渲染 IoU
+圭	큧 볃	0.47	Noto Sans CJK 渲染 IoU
+坍	뙥 뜀	0.45	Noto Sans CJK 渲染 IoU
+坤	페	0.43	Noto Sans CJK 渲染 IoU
+坪	네 몌	0.42	Noto Sans CJK 渲染 IoU
+坷	벡 엒	0.43	Noto Sans CJK 渲染 IoU
+垣	뙴	0.40	Noto Sans CJK 渲染 IoU
+埔	폐 튞	0.43	Noto Sans CJK 渲染 IoU
+堑	쵒 왮	0.46	Noto Sans CJK 渲染 IoU
+堕	뺍 뀁	0.43	Noto Sans CJK 渲染 IoU
+墅	뺥 뺣	0.46	Noto Sans CJK 渲染 IoU
+壬	붓	0.44	Noto Sans CJK 渲染 IoU
+壹	츝 숄	0.49	Noto Sans CJK 渲染 IoU
+夷	홐 뿙	0.47	Noto Sans CJK 渲染 IoU
+奄	쿨 꼴	0.45	Noto Sans CJK 渲染 IoU
+奎	훋 흎	0.44	Noto Sans CJK 渲染 IoU
+契	뿣	0.42	Noto Sans CJK 渲染 IoU
+奢	뵬 뾸	0.51	Noto Sans CJK 渲染 IoU
+奥	뾪 촟	0.46	Noto Sans CJK 渲染 IoU
+妊	뵰	0.40	Noto Sans CJK 渲染 IoU
+娜	빮	0.41	Noto Sans CJK 渲染 IoU
+娟	둘 뚵	0.42	Noto Sans CJK 渲染 IoU
+婪	뺦 뺡	0.42	Noto Sans CJK 渲染 IoU
+婿	뼊	0.40	Noto Sans CJK 渲染 IoU
+孕	줡	0.40	Noto Sans CJK 渲染 IoU
+孝	쁟 뿓	0.45	Noto Sans CJK 渲染 IoU
+孟	폱 돉	0.45	Noto Sans CJK 渲染 IoU
+孪	츋 츶	0.43	Noto Sans CJK 渲染 IoU
+孰	횆 폔	0.43	Noto Sans CJK 渲染 IoU
+孺	쫁	0.40	Noto Sans CJK 渲染 IoU
+孽	꿭	0.40	Noto Sans CJK 渲染 IoU
+宦	봅 츱	0.57	Noto Sans CJK 渲染 IoU
+寅	봏 븥	0.50	Noto Sans CJK 渲染 IoU
+寝	훪 훭	0.42	Noto Sans CJK 渲染 IoU
+寨	흫 춪	0.46	Noto Sans CJK 渲染 IoU
+寺	뷰 쀼	0.47	Noto Sans CJK 渲染 IoU
+尉	탦 텖	0.47	Noto Sans CJK 渲染 IoU
+尧	첢 칢	0.42	Noto Sans CJK 渲染 IoU
+尹	꿁 뀱	0.42	Noto Sans CJK 渲染 IoU
+屡	릊 륶	0.44	Noto Sans CJK 渲染 IoU
+屯	볖	0.41	Noto Sans CJK 渲染 IoU
+岳	도 둇	0.46	Noto Sans CJK 渲染 IoU
+崔	룩 륻	0.44	Noto Sans CJK 渲染 IoU
+巫	도 쪼	0.50	Noto Sans CJK 渲染 IoU
+巳	귿 긒	0.46	Noto Sans CJK 渲染 IoU
+帛	붉 븕	0.47	Noto Sans CJK 渲染 IoU
+帧	뺐	0.40	Noto Sans CJK 渲染 IoU
+幂	륭 퉁	0.46	Noto Sans CJK 渲染 IoU
+幢	뷿 쁋	0.42	Noto Sans CJK 渲染 IoU
+庚	녖 뷧	0.43	Noto Sans CJK 渲染 IoU
+廷	궫	0.41	Noto Sans CJK 渲染 IoU
+弗	첆 쳚	0.44	Noto Sans CJK 渲染 IoU
+弛	쐔 쫸	0.42	Noto Sans CJK 渲染 IoU
+忌	킁 콤	0.46	Noto Sans CJK 渲染 IoU
+忻	파	0.42	Noto Sans CJK 渲染 IoU
+怂	쏘	0.41	Noto Sans CJK 渲染 IoU
+怠	튄	0.43	Noto Sans CJK 渲染 IoU
+恕	갠	0.40	Noto Sans CJK 渲染 IoU
+恩	뙫 룁	0.42	Noto Sans CJK 渲染 IoU
+恿	륑 릥	0.43	Noto Sans CJK 渲染 IoU
+悍	튿 틈	0.44	Noto Sans CJK 渲染 IoU
+惠	툍 틭	0.47	Noto Sans CJK 渲染 IoU
+惫	홀	0.40	Noto Sans CJK 渲染 IoU
+惺	쮆	0.40	Noto Sans CJK 渲染 IoU
+抉	퇞	0.41	Noto Sans CJK 渲染 IoU
+拷	붐 븀	0.43	Noto Sans CJK 渲染 IoU
+拽	뾙 뿄	0.42	Noto Sans CJK 渲染 IoU
+挚	춽 쁗	0.43	Noto Sans CJK 渲染 IoU
+挛	춀 춑	0.44	Noto Sans CJK 渲染 IoU
+挪	팚 퍒	0.44	Noto Sans CJK 渲染 IoU
+捅	룞 륟	0.42	Noto Sans CJK 渲染 IoU
+掣	휅 퐿	0.43	Noto Sans CJK 渲染 IoU
+揖	뢬 퇰	0.43	Noto Sans CJK 渲染 IoU
+搐	봆	0.41	Noto Sans CJK 渲染 IoU
+摈	뽒 뵶	0.43	Noto Sans CJK 渲染 IoU
+摹	훖	0.40	Noto Sans CJK 渲染 IoU
+撰	톰	0.41	Noto Sans CJK 渲染 IoU
+擅	춂 춆	0.42	Noto Sans CJK 渲染 IoU
+擎	먷	0.41	Noto Sans CJK 渲染 IoU
+攫	뽒	0.40	Noto Sans CJK 渲染 IoU
+敖	첷 헧	0.45	Noto Sans CJK 渲染 IoU
+敛	뵀	0.40	Noto Sans CJK 渲染 IoU
+敝	뽻 쪣	0.43	Noto Sans CJK 渲染 IoU
+敦	혰 헸	0.46	Noto Sans CJK 渲染 IoU
+斋	춗 춙	0.52	Noto Sans CJK 渲染 IoU
+斑	미	0.40	Noto Sans CJK 渲染 IoU
+斟	떼 춰	0.45	Noto Sans CJK 渲染 IoU
+斡	쌃	0.40	Noto Sans CJK 渲染 IoU
+旨	뽐 뽁	0.53	Noto Sans CJK 渲染 IoU
+昌	틐 툕	0.65	Noto Sans CJK 渲染 IoU
+昔	름 룡	0.48	Noto Sans CJK 渲染 IoU
+晋	톥 톸	0.53	Noto Sans CJK 渲染 IoU
+暮	흄 훯	0.46	Noto Sans CJK 渲染 IoU
+曙	롵	0.40	Noto Sans CJK 渲染 IoU
+曳	뾧 봿	0.50	Noto Sans CJK 渲染 IoU
+曹	흅 툂	0.49	Noto Sans CJK 渲染 IoU
+曼	룢 뽖	0.48	Noto Sans CJK 渲染 IoU
+朱	쑹	0.41	Noto Sans CJK 渲染 IoU
+杏	볊	0.40	Noto Sans CJK 渲染 IoU
+柑	벼 여	0.43	Noto Sans CJK 渲染 IoU
+柒	쿟	0.40	Noto Sans CJK 渲染 IoU
+柬	횽 쀪	0.42	Noto Sans CJK 渲染 IoU
+柯	띎 딂	0.44	Noto Sans CJK 渲染 IoU
+栅	쎄 쪠	0.43	Noto Sans CJK 渲染 IoU
+栓	켡	0.40	Noto Sans CJK 渲染 IoU
+栗	푸 쿭	0.51	Noto Sans CJK 渲染 IoU
+桂	썑 쨵	0.44	Noto Sans CJK 渲染 IoU
+梧	쾲	0.42	Noto Sans CJK 渲染 IoU
+棕	뷴	0.42	Noto Sans CJK 渲染 IoU
+棠	롷 틓	0.44	Noto Sans CJK 渲染 IoU
+椎	퍔	0.42	Noto Sans CJK 渲染 IoU
+椰	뻬	0.40	Noto Sans CJK 渲染 IoU
+椿	혽	0.40	Noto Sans CJK 渲染 IoU
+楔	팑	0.40	Noto Sans CJK 渲染 IoU
+楞	똖 뚣	0.42	Noto Sans CJK 渲染 IoU
+楷	뱳	0.40	Noto Sans CJK 渲染 IoU
+榆	듎	0.40	Noto Sans CJK 渲染 IoU
+樊	퍚 퍛	0.44	Noto Sans CJK 渲染 IoU
+橇	뿂	0.41	Noto Sans CJK 渲染 IoU
+橙	묂	0.40	Noto Sans CJK 渲染 IoU
+檀	뽊	0.41	Noto Sans CJK 渲染 IoU
+檄	뫎	0.40	Noto Sans CJK 渲染 IoU
+歹	죳	0.41	Noto Sans CJK 渲染 IoU
+殷	몏 밳	0.42	Noto Sans CJK 渲染 IoU
+毋	틯 륁	0.43	Noto Sans CJK 渲染 IoU
+氦	퇆	0.41	Noto Sans CJK 渲染 IoU
+氰	퇊	0.40	Noto Sans CJK 渲染 IoU
+汲	먒	0.40	Noto Sans CJK 渲染 IoU
+沮	뗨 귉	0.44	Noto Sans CJK 渲染 IoU
+泰	붛 뿋	0.49	Noto Sans CJK 渲染 IoU
+洱	뗘 띫	0.42	Noto Sans CJK 渲染 IoU
+洼	곉	0.41	Noto Sans CJK 渲染 IoU
+浙	몌 렒	0.42	Noto Sans CJK 渲染 IoU
+浦	컈	0.40	Noto Sans CJK 渲染 IoU
+涅	딶	0.40	Noto Sans CJK 渲染 IoU
+淆	퀕	0.41	Noto Sans CJK 渲染 IoU
+淖	맱	0.40	Noto Sans CJK 渲染 IoU
+渤	빲	0.41	Noto Sans CJK 渲染 IoU
+湍	늁	0.40	Noto Sans CJK 渲染 IoU
+滞	래	0.42	Noto Sans CJK 渲染 IoU
+漳	붩	0.41	Noto Sans CJK 渲染 IoU
+潘	맯 먤	0.42	Noto Sans CJK 渲染 IoU
+澄	뜊	0.42	Noto Sans CJK 渲染 IoU
+烹	훟	0.40	Noto Sans CJK 渲染 IoU
+焉	툘 튾	0.43	Noto Sans CJK 渲染 IoU
+焚	뺯	0.40	Noto Sans CJK 渲染 IoU
+爵	큞	0.41	Noto Sans CJK 渲染 IoU
+牟	쑥 쭉	0.45	Noto Sans CJK 渲染 IoU
+犊	붏	0.40	Noto Sans CJK 渲染 IoU
+狙	뙭 띍	0.46	Noto Sans CJK 渲染 IoU
+狰	뺌	0.40	Noto Sans CJK 渲染 IoU
+琅	궧	0.41	Noto Sans CJK 渲染 IoU
+琳	퍄 봐	0.44	Noto Sans CJK 渲染 IoU
+琵	끚 긎	0.44	Noto Sans CJK 渲染 IoU
+琶	욷 움	0.49	Noto Sans CJK 渲染 IoU
+瑟	쿻 뭏	0.45	Noto Sans CJK 渲染 IoU
+瑰	뫶	0.42	Noto Sans CJK 渲染 IoU
+瓮	욛 옫	0.47	Noto Sans CJK 渲染 IoU
+甄	맼	0.41	Noto Sans CJK 渲染 IoU
+畦	썓	0.41	Noto Sans CJK 渲染 IoU
+畴	뿕 뿥	0.42	Noto Sans CJK 渲染 IoU
+疽	뵢 븜	0.42	Noto Sans CJK 渲染 IoU
+痈	뵘	0.40	Noto Sans CJK 渲染 IoU
+痉	뵩 붅	0.43	Noto Sans CJK 渲染 IoU
+痊	츋	0.40	Noto Sans CJK 渲染 IoU
+痔	뵥 뵪	0.43	Noto Sans CJK 渲染 IoU
+痪	뷶 붆	0.43	Noto Sans CJK 渲染 IoU
+瘁	복	0.40	Noto Sans CJK 渲染 IoU
+瘟	붤	0.41	Noto Sans CJK 渲染 IoU
+瘤	혊	0.43	Noto Sans CJK 渲染 IoU
+瘫	봌	0.40	Noto Sans CJK 渲染 IoU
+瘸	쮀	0.40	Noto Sans CJK 渲染 IoU
+癣	훜 흨	0.43	Noto Sans CJK 渲染 IoU
+癸	끟	0.41	Noto Sans CJK 渲染 IoU
+皋	훕 흡	0.50	Noto Sans CJK 渲染 IoU
+皑	뺃 뺖	0.45	Noto Sans CJK 渲染 IoU
+皿	꾜 끄	0.48	Noto Sans CJK 渲染 IoU
+盂	퓖 퓛	0.42	Noto Sans CJK 渲染 IoU
+盅	볋 뿲	0.45	Noto Sans CJK 渲染 IoU
+盈	쫊 쬺	0.43	Noto Sans CJK 渲染 IoU
+盎	짬 썀	0.48	Noto Sans CJK 渲染 IoU
+眷	뢑 뢀	0.47	Noto Sans CJK 渲染 IoU
+睦	좯 퐾	0.43	Noto Sans CJK 渲染 IoU
+瞳	횥 쀁	0.43	Noto Sans CJK 渲染 IoU
+矢	봈	0.40	Noto Sans CJK 渲染 IoU
+矣	씇 쯫	0.50	Noto Sans CJK 渲染 IoU
+砒	맠 먋	0.43	Noto Sans CJK 渲染 IoU
+碴	뷀	0.42	Noto Sans CJK 渲染 IoU
+磐	먵 맽	0.45	Noto Sans CJK 渲染 IoU
+祟	봚 봝	0.48	Noto Sans CJK 渲染 IoU
+祭	뾹 쁡	0.44	Noto Sans CJK 渲染 IoU
+祷	뾞	0.40	Noto Sans CJK 渲染 IoU
+禹	멑 벌	0.43	Noto Sans CJK 渲染 IoU
+秉	릢 톩	0.44	Noto Sans CJK 渲染 IoU
+秦	훃 횷	0.47	Noto Sans CJK 渲染 IoU
+秸	펡	0.40	Noto Sans CJK 渲染 IoU
+稗	뵵	0.40	Noto Sans CJK 渲染 IoU
+窍	출	0.40	Noto Sans CJK 渲染 IoU
+窒	횯 흗	0.52	Noto Sans CJK 渲染 IoU
+窘	뎝	0.41	Noto Sans CJK 渲染 IoU
+窥	흕 쵍	0.42	Noto Sans CJK 渲染 IoU
+笋	봊 북	0.52	Noto Sans CJK 渲染 IoU
+筏	촍	0.40	Noto Sans CJK 渲染 IoU
+筹	쀂	0.41	Noto Sans CJK 渲染 IoU
+箍	츭	0.41	Noto Sans CJK 渲染 IoU
+篆	횵	0.40	Noto Sans CJK 渲染 IoU
+篓	횭 훂	0.42	Noto Sans CJK 渲染 IoU
+簧	붗 튳	0.44	Noto Sans CJK 渲染 IoU
+粟	쿯 뱋	0.43	Noto Sans CJK 渲染 IoU
+粤	띝 삍	0.50	Noto Sans CJK 渲染 IoU
+紊	춤 춐	0.44	Noto Sans CJK 渲染 IoU
+絮	첎	0.41	Noto Sans CJK 渲染 IoU
+罕	풏 쭣	0.49	Noto Sans CJK 渲染 IoU
+罗	퐃 뜿	0.44	Noto Sans CJK 渲染 IoU
+羌	롣 룜	0.50	Noto Sans CJK 渲染 IoU
+羞	률 륥	0.57	Noto Sans CJK 渲染 IoU
+羹	퐟 촻	0.44	Noto Sans CJK 渲染 IoU
+翌	쀼 꿆	0.43	Noto Sans CJK 渲染 IoU
+翟	뽙 돝	0.45	Noto Sans CJK 渲染 IoU
+翠	쯇 쭕	0.49	Noto Sans CJK 渲染 IoU
+翱	쬄	0.40	Noto Sans CJK 渲染 IoU
+耪	볻 븓	0.42	Noto Sans CJK 渲染 IoU
+耶	배 뱨	0.43	Noto Sans CJK 渲染 IoU
+聂	믌 뭀	0.45	Noto Sans CJK 渲染 IoU
+聋	촙	0.42	Noto Sans CJK 渲染 IoU
+聘	퀨 퀟	0.46	Noto Sans CJK 渲染 IoU
+肄	뾑	0.40	Noto Sans CJK 渲染 IoU
+肆	뤠	0.40	Noto Sans CJK 渲染 IoU
+肇	뿧	0.40	Noto Sans CJK 渲染 IoU
+肛	프	0.41	Noto Sans CJK 渲染 IoU
+肾	뺰 휼	0.45	Noto Sans CJK 渲染 IoU
+胚	쬬 쑈	0.47	Noto Sans CJK 渲染 IoU
+腆	빠 뺘	0.43	Noto Sans CJK 渲染 IoU
+腑	뼤 뻄	0.43	Noto Sans CJK 渲染 IoU
+膘	릊	0.40	Noto Sans CJK 渲染 IoU
+膳	뼐	0.41	Noto Sans CJK 渲染 IoU
+臀	죨	0.41	Noto Sans CJK 渲染 IoU
+臃	뻋	0.41	Noto Sans CJK 渲染 IoU
+臼	뜨	0.41	Noto Sans CJK 渲染 IoU
+舜	쫬	0.41	Noto Sans CJK 渲染 IoU
+芋	첅 쳵	0.44	Noto Sans CJK 渲染 IoU
+芍	첍	0.41	Noto Sans CJK 渲染 IoU
+芜	촛	0.40	Noto Sans CJK 渲染 IoU
+芥	츄	0.40	Noto Sans CJK 渲染 IoU
+芭	첕 쳂	0.46	Noto Sans CJK 渲染 IoU
+芳	환	0.40	Noto Sans CJK 渲染 IoU
+苑	첆 첇	0.42	Noto Sans CJK 渲染 IoU
+苔	츩 츪	0.48	Noto Sans CJK 渲染 IoU
+苛	촵 톱	0.46	Noto Sans CJK 渲染 IoU
+苞	쀧 쁿	0.46	Noto Sans CJK 渲染 IoU
+苟	쟮 쟯	0.43	Noto Sans CJK 渲染 IoU
+苫	햺 햂	0.44	Noto Sans CJK 渲染 IoU
+茨	꼣	0.41	Noto Sans CJK 渲染 IoU
+茬	첉 햹	0.42	Noto Sans CJK 渲染 IoU
+茵	혬 휑	0.43	Noto Sans CJK 渲染 IoU
+荤	뺗 쑱	0.44	Noto Sans CJK 渲染 IoU
+莆	톨 퐕	0.47	Noto Sans CJK 渲染 IoU
+莉	좸 췐	0.48	Noto Sans CJK 渲染 IoU
+莱	홍	0.40	Noto Sans CJK 渲染 IoU
+莲	폳 푣	0.46	Noto Sans CJK 渲染 IoU
+莽	퐥	0.41	Noto Sans CJK 渲染 IoU
+菏	뢰	0.40	Noto Sans CJK 渲染 IoU
+菱	븇 쓫	0.42	Noto Sans CJK 渲染 IoU
+萌	퐦 퐴	0.46	Noto Sans CJK 渲染 IoU
+萍	젝	0.41	Noto Sans CJK 渲染 IoU
+萎	쪚 켲	0.43	Noto Sans CJK 渲染 IoU
+萧	퀚	0.40	Noto Sans CJK 渲染 IoU
+葛	좵 푍	0.42	Noto Sans CJK 渲染 IoU
+董	휄 훨	0.47	Noto Sans CJK 渲染 IoU
+蒂	둌 뚘	0.48	Noto Sans CJK 渲染 IoU
+蒲	뙒	0.41	Noto Sans CJK 渲染 IoU
+蓉	좯 꽫	0.45	Noto Sans CJK 渲染 IoU
+蓑	흟	0.41	Noto Sans CJK 渲染 IoU
+蓖	횆 랣	0.43	Noto Sans CJK 渲染 IoU
+蓟	뭼 훼	0.43	Noto Sans CJK 渲染 IoU
+蔓	튲 홫	0.43	Noto Sans CJK 渲染 IoU
+蔡	퐦 쫨	0.43	Noto Sans CJK 渲染 IoU
+蔫	휔	0.41	Noto Sans CJK 渲染 IoU
+蔷	똚 폶	0.47	Noto Sans CJK 渲染 IoU
+蕾	휋 꿽	0.44	Noto Sans CJK 渲染 IoU
+藉	퐽	0.41	Noto Sans CJK 渲染 IoU
+藕	췙 췞	0.42	Noto Sans CJK 渲染 IoU
+藩	뾺	0.41	Noto Sans CJK 渲染 IoU
+藻	휒	0.40	Noto Sans CJK 渲染 IoU
+虐	퀠 퀱	0.44	Noto Sans CJK 渲染 IoU
+虱	끀 끜	0.42	Noto Sans CJK 渲染 IoU
+蚤	룾 퉄	0.48	Noto Sans CJK 渲染 IoU
+蛊	봎 븦	0.60	Noto Sans CJK 渲染 IoU
+蛮	흧 휺	0.47	Noto Sans CJK 渲染 IoU
+蛰	횏 흯	0.43	Noto Sans CJK 渲染 IoU
+蜀	릌 툨	0.50	Noto Sans CJK 渲染 IoU
+蝎	륰	0.40	Noto Sans CJK 渲染 IoU
+螺	뫸	0.40	Noto Sans CJK 渲染 IoU
+蟹	빪 풀	0.45	Noto Sans CJK 渲染 IoU
+蠢	뛭 쮙	0.44	Noto Sans CJK 渲染 IoU
+衷	춠 춣	0.46	Noto Sans CJK 渲染 IoU
+袁	흊 휷	0.42	Noto Sans CJK 渲染 IoU
+裔	휰 츜	0.44	Noto Sans CJK 渲染 IoU
+裸	쌔	0.40	Noto Sans CJK 渲染 IoU
+褒	풵	0.40	Noto Sans CJK 渲染 IoU
+襄	뾿 쁁	0.43	Noto Sans CJK 渲染 IoU
+觅	퇏	0.41	Noto Sans CJK 渲染 IoU
+誊	뷷 츓	0.45	Noto Sans CJK 渲染 IoU
+诅	껽 틝	0.42	Noto Sans CJK 渲染 IoU
+诣	츲	0.40	Noto Sans CJK 渲染 IoU
+诽	꽈	0.40	Noto Sans CJK 渲染 IoU
+谍	뱷 꺶	0.43	Noto Sans CJK 渲染 IoU
+谐	뗿	0.40	Noto Sans CJK 渲染 IoU
+谤	춉	0.40	Noto Sans CJK 渲染 IoU
+谱	멺	0.40	Noto Sans CJK 渲染 IoU
+豢	룛 툶	0.42	Noto Sans CJK 渲染 IoU
+贰	쀘	0.43	Noto Sans CJK 渲染 IoU
+贷	쿗	0.41	Noto Sans CJK 渲染 IoU
+贾	룻 툣	0.51	Noto Sans CJK 渲染 IoU
+赁	릇 툿	0.46	Noto Sans CJK 渲染 IoU
+赘	퇫	0.40	Noto Sans CJK 渲染 IoU
+赠	빼	0.40	Noto Sans CJK 渲染 IoU
+赦	쳱 쳯	0.42	Noto Sans CJK 渲染 IoU
+踊	폽	0.40	Noto Sans CJK 渲染 IoU
+轩	돠	0.40	Noto Sans CJK 渲染 IoU
+辖	뷈 쀔	0.44	Noto Sans CJK 渲染 IoU
+辗	뵅	0.41	Noto Sans CJK 渲染 IoU
+辰	큨 큒	0.43	Noto Sans CJK 渲染 IoU
+迪	퍤	0.44	Noto Sans CJK 渲染 IoU
+迸	밥	0.40	Noto Sans CJK 渲染 IoU
+逞	듙 뜔	0.43	Noto Sans CJK 渲染 IoU
+遁	똉	0.40	Noto Sans CJK 渲染 IoU
+遂	효	0.41	Noto Sans CJK 渲染 IoU
+邑	굼 꿈	0.46	Noto Sans CJK 渲染 IoU
+邢	폞	0.40	Noto Sans CJK 渲染 IoU
+邯	베 벸	0.44	Noto Sans CJK 渲染 IoU
+邱	배	0.40	Noto Sans CJK 渲染 IoU
+邹	땎 떆	0.43	Noto Sans CJK 渲染 IoU
+郎	애 했	0.43	Noto Sans CJK 渲染 IoU
+郝	촆	0.42	Noto Sans CJK 渲染 IoU
+郭	홷 홽	0.44	Noto Sans CJK 渲染 IoU
+郸	뛥	0.41	Noto Sans CJK 渲染 IoU
+鄂	뼂	0.40	Noto Sans CJK 渲染 IoU
+酉	뙠 죀	0.43	Noto Sans CJK 渲染 IoU
+酋	툦	0.40	Noto Sans CJK 渲染 IoU
+酣	뽀	0.43	Noto Sans CJK 渲染 IoU
+醛	뚀 뽚	0.43	Noto Sans CJK 渲染 IoU
+釜	츻 춢	0.49	Noto Sans CJK 渲染 IoU
+锗	뙌	0.40	Noto Sans CJK 渲染 IoU
+锚	쀥	0.41	Noto Sans CJK 渲染 IoU
+镍	햱	0.41	Noto Sans CJK 渲染 IoU
+镑	뾴	0.40	Noto Sans CJK 渲染 IoU
+阉	쮐	0.41	Noto Sans CJK 渲染 IoU
+阑	쮊	0.40	Noto Sans CJK 渲染 IoU
+阜	븉 뷽	0.54	Noto Sans CJK 渲染 IoU
+隅	툒	0.40	Noto Sans CJK 渲染 IoU
+雁	똤	0.40	Noto Sans CJK 渲染 IoU
+雅	꼲	0.40	Noto Sans CJK 渲染 IoU
+雍	햛	0.40	Noto Sans CJK 渲染 IoU
+雏	뺚	0.40	Noto Sans CJK 渲染 IoU
+霍	횰 흘	0.42	Noto Sans CJK 渲染 IoU
+霹	톯	0.41	Noto Sans CJK 渲染 IoU
+鞘	뛛	0.40	Noto Sans CJK 渲染 IoU
+韦	부	0.44	Noto Sans CJK 渲染 IoU
+韭	큪 윺	0.43	Noto Sans CJK 渲染 IoU
+饯	벥	0.40	Noto Sans CJK 渲染 IoU
+骋	쾜	0.41	Noto Sans CJK 渲染 IoU
+骚	퓤	0.40	Noto Sans CJK 渲染 IoU
+魁	편 펀	0.45	Noto Sans CJK 渲染 IoU
+魏	뽼	0.40	Noto Sans CJK 渲染 IoU
+鲁	퓚 륊	0.45	Noto Sans CJK 渲染 IoU
+鳖	뼖	0.41	Noto Sans CJK 渲染 IoU
+鸯	뛐 쮘	0.42	Noto Sans CJK 渲染 IoU
+鹤	춒	0.40	Noto Sans CJK 渲染 IoU
+麓	쨽 쪑	0.44	Noto Sans CJK 渲染 IoU
+龚	흌	0.41	Noto Sans CJK 渲染 IoU

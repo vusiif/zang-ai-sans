@@ -1,0 +1,1046 @@
+# own_dictionary_ext_sources.tsv -- per-writing provenance
+# SPDX-License-Identifier: GPL-3.0-or-later
+# columns: 原字<TAB>写法<TAB>来源类型<TAB>数据来源及版本
+廿	卄	异体	Unihan 18.0.0 kSemanticVariant
+廿	卋	加偏旁	chise/ids @705448fa
+廿	炗	加偏旁	chise/ids @705448fa
+匾	㔱	形近	Noto Sans CJK 渲染 IoU
+匾	㔸	形近	Noto Sans CJK 渲染 IoU
+匾	㦚	谐音	Unihan 18.0.0 kMandarin
+偎	愄	形近	Noto Sans CJK 渲染 IoU
+偎	渨	形近	Noto Sans CJK 渲染 IoU
+偎	㛱	换偏旁	chise/ids @705448fa
+凫	鳧	异体	Unihan 18.0.0 kTraditionalVariant
+凫	鳬	异体	Unihan 18.0.0 kTraditionalVariant
+凫	㚕	谐音	Unihan 18.0.0 kMandarin
+耷	㿴	加偏旁	chise/ids @705448fa
+耷	䐛	加偏旁	chise/ids @705448fa
+耷	㙮	谐音	Unihan 18.0.0 kMandarin
+攥	䤸	谐音	Unihan 18.0.0 kMandarin
+攥	鑚	谐音	Unihan 18.0.0 kMandarin
+攥	㩧	形近	Noto Sans CJK 渲染 IoU
+吆	㭃	换偏旁	chise/ids @705448fa
+吆	㙘	谐音	Unihan 18.0.0 kMandarin
+吆	䌁	谐音	Unihan 18.0.0 kMandarin
+呃	阨	形近	Noto Sans CJK 渲染 IoU
+呃	昵	形近	Noto Sans CJK 渲染 IoU
+呃	䝈	换偏旁	chise/ids @705448fa
+呗	唝	形近	Noto Sans CJK 渲染 IoU
+呗	㖽	形近	Noto Sans CJK 渲染 IoU
+呗	贠	换偏旁	chise/ids @705448fa
+咂	唖	形近	Noto Sans CJK 渲染 IoU
+咂	唡	形近	Noto Sans CJK 渲染 IoU
+咂	㧜	换偏旁	chise/ids @705448fa
+咛	嚀	异体	Unihan 18.0.0 kTraditionalVariant
+咛	眝	形近	Noto Sans CJK 渲染 IoU
+咛	㤖	换偏旁	chise/ids @705448fa
+咧	㤡	换偏旁	chise/ids @705448fa
+咧	䅀	换偏旁	chise/ids @705448fa
+咧	䟩	谐音	Unihan 18.0.0 kMandarin
+咦	眱	形近	Noto Sans CJK 渲染 IoU
+咦	嗼	形近	Noto Sans CJK 渲染 IoU
+咦	㯩	换偏旁	chise/ids @705448fa
+哏	呡	形近	Noto Sans CJK 渲染 IoU
+哏	唄	形近	Noto Sans CJK 渲染 IoU
+哏	㸧	换偏旁	chise/ids @705448fa
+哧	㤸	换偏旁	chise/ids @705448fa
+哧	䤲	换偏旁	chise/ids @705448fa
+哧	㰞	谐音	Unihan 18.0.0 kMandarin
+哽	㛐	换偏旁	chise/ids @705448fa
+哽	㹴	换偏旁	chise/ids @705448fa
+哽	㾘	谐音	Unihan 18.0.0 kMandarin
+唰	㕞	谐音	Unihan 18.0.0 kMandarin
+唰	啁	形近	Noto Sans CJK 渲染 IoU
+喃	諵	异体	Unihan 18.0.0 kSemanticVariant
+喃	㣮	形近	Noto Sans CJK 渲染 IoU
+喃	㓓	换偏旁	chise/ids @705448fa
+啾	湫	形近	Noto Sans CJK 渲染 IoU
+啾	䋺	换偏旁	chise/ids @705448fa
+啾	䎿	换偏旁	chise/ids @705448fa
+喽	嘍	异体	Unihan 18.0.0 kTraditionalVariant
+喽	䁖	形近	Noto Sans CJK 渲染 IoU
+喽	㥪	换偏旁	chise/ids @705448fa
+喔	喅	形近	Noto Sans CJK 渲染 IoU
+喔	啒	形近	Noto Sans CJK 渲染 IoU
+喔	䌂	换偏旁	chise/ids @705448fa
+嗬	㰤	谐音	Unihan 18.0.0 kMandarin
+嗬	㿣	谐音	Unihan 18.0.0 kMandarin
+嗬	哬	形近	Noto Sans CJK 渲染 IoU
+嗦	溹	形近	Noto Sans CJK 渲染 IoU
+嗦	嗉	形近	Noto Sans CJK 渲染 IoU
+嗦	㮦	换偏旁	chise/ids @705448fa
+嗯	䅰	换偏旁	chise/ids @705448fa
+嗯	煾	换偏旁	chise/ids @705448fa
+嗯	喱	形近	Noto Sans CJK 渲染 IoU
+嗨	㨟	谐音	Unihan 18.0.0 kMandarin
+嗨	㰧	谐音	Unihan 18.0.0 kMandarin
+嗨	黣	形近	Noto Sans CJK 渲染 IoU
+嘈	䜊	异体	Unihan 18.0.0 kSemanticVariant
+嘈	漕	形近	Noto Sans CJK 渲染 IoU
+嘈	㜖	换偏旁	chise/ids @705448fa
+嘀	䁤	形近	Noto Sans CJK 渲染 IoU
+嘀	㹍	形近	Noto Sans CJK 渲染 IoU
+嘀	㒀	换偏旁	chise/ids @705448fa
+噢	隩	形近	Noto Sans CJK 渲染 IoU
+噢	墺	形近	Noto Sans CJK 渲染 IoU
+噢	㜩	换偏旁	chise/ids @705448fa
+岖	嶇	异体	Unihan 18.0.0 kTraditionalVariant
+岖	妪	形近	Noto Sans CJK 渲染 IoU
+岖	䝙	换偏旁	chise/ids @705448fa
+崽	罳	形近	Noto Sans CJK 渲染 IoU
+崽	嵬	形近	Noto Sans CJK 渲染 IoU
+崽	㩄	加偏旁	chise/ids @705448fa
+猬	蝟	异体	Unihan 18.0.0 kTraditionalVariant
+猬	䁌	形近	Noto Sans CJK 渲染 IoU
+猬	㙕	换偏旁	chise/ids @705448fa
+怦	伻	形近	Noto Sans CJK 渲染 IoU
+怦	垀	形近	Noto Sans CJK 渲染 IoU
+怦	㛁	换偏旁	chise/ids @705448fa
+惚	锪	形近	Noto Sans CJK 渲染 IoU
+惚	愡	形近	Noto Sans CJK 渲染 IoU
+惚	㧾	换偏旁	chise/ids @705448fa
+愕	㮙	形近	Noto Sans CJK 渲染 IoU
+愕	偔	形近	Noto Sans CJK 渲染 IoU
+愕	㗁	换偏旁	chise/ids @705448fa
+愣	塄	形近	Noto Sans CJK 渲染 IoU
+愣	㗄	换偏旁	chise/ids @705448fa
+愣	䮚	谐音	Unihan 18.0.0 kMandarin
+憬	撔	形近	Noto Sans CJK 渲染 IoU
+憬	燝	形近	Noto Sans CJK 渲染 IoU
+憬	䭘	换偏旁	chise/ids @705448fa
+憧	燑	形近	Noto Sans CJK 渲染 IoU
+憧	慞	形近	Noto Sans CJK 渲染 IoU
+憧	㠉	换偏旁	chise/ids @705448fa
+漩	湤	形近	Noto Sans CJK 渲染 IoU
+漩	㯀	换偏旁	chise/ids @705448fa
+漩	䁢	换偏旁	chise/ids @705448fa
+姊	姉	异体	Unihan 18.0.0 kSemanticVariant
+姊	柹	形近	Noto Sans CJK 渲染 IoU
+姊	泲	换偏旁	chise/ids @705448fa
+缰	繮	异体	Unihan 18.0.0 kTraditionalVariant
+缰	韁	异体	Unihan 18.0.0 kTraditionalVariant
+缰	㩖	换偏旁	chise/ids @705448fa
+珑	瓏	异体	Unihan 18.0.0 kTraditionalVariant
+珑	垅	形近	Noto Sans CJK 渲染 IoU
+珑	眬	换偏旁	chise/ids @705448fa
+桦	樺	异体	Unihan 18.0.0 kTraditionalVariant
+桦	铧	形近	Noto Sans CJK 渲染 IoU
+桦	㟆	换偏旁	chise/ids @705448fa
+榕	搈	形近	Noto Sans CJK 渲染 IoU
+榕	褣	形近	Noto Sans CJK 渲染 IoU
+榕	䡥	换偏旁	chise/ids @705448fa
+橘	橌	形近	Noto Sans CJK 渲染 IoU
+橘	譎	形近	Noto Sans CJK 渲染 IoU
+橘	䤎	换偏旁	chise/ids @705448fa
+檐	擔	形近	Noto Sans CJK 渲染 IoU
+檐	簷	异体	Unihan 18.0.0 kSemanticVariant
+檐	㜬	换偏旁	chise/ids @705448fa
+暄	睻	形近	Noto Sans CJK 渲染 IoU
+暄	瑄	形近	Noto Sans CJK 渲染 IoU
+暄	䙋	换偏旁	chise/ids @705448fa
+牦	氂	异体	Unihan 18.0.0 kTraditionalVariant
+牦	枆	形近	Noto Sans CJK 渲染 IoU
+牦	㸨	换偏旁	chise/ids @705448fa
+掰	搿	形近	Noto Sans CJK 渲染 IoU
+掰	㓦	谐音	Unihan 18.0.0 kMandarin
+掰	䪹	谐音	Unihan 18.0.0 kMandarin
+胧	朧	异体	Unihan 18.0.0 kTraditionalVariant
+胧	胈	形近	Noto Sans CJK 渲染 IoU
+胧	昽	换偏旁	chise/ids @705448fa
+腈	䐀	形近	Noto Sans CJK 渲染 IoU
+腈	聙	形近	Noto Sans CJK 渲染 IoU
+腈	䑶	换偏旁	chise/ids @705448fa
+朦	䑃	形近	Noto Sans CJK 渲染 IoU
+朦	獴	形近	Noto Sans CJK 渲染 IoU
+朦	㠓	换偏旁	chise/ids @705448fa
+瞌	溘	形近	Noto Sans CJK 渲染 IoU
+瞌	㥺	换偏旁	chise/ids @705448fa
+瞌	䐦	换偏旁	chise/ids @705448fa
+钴	鈷	异体	Unihan 18.0.0 kTraditionalVariant
+钴	跍	形近	Noto Sans CJK 渲染 IoU
+钴	㱠	换偏旁	chise/ids @705448fa
+铛	鐺	异体	Unihan 18.0.0 kTraditionalVariant
+铛	锆	形近	Noto Sans CJK 渲染 IoU
+铛	垱	换偏旁	chise/ids @705448fa
+黏	䵑	换偏旁	chise/ids @705448fa
+黏	䵒	换偏旁	chise/ids @705448fa
+黏	䄭	谐音	Unihan 18.0.0 kMandarin
+鹂	鸝	异体	Unihan 18.0.0 kTraditionalVariant
+鹂	彨	换偏旁	chise/ids @705448fa
+鹂	郦	换偏旁	chise/ids @705448fa
+鹌	鵪	异体	Unihan 18.0.0 kTraditionalVariant
+鹌	鹩	形近	Noto Sans CJK 渲染 IoU
+鹌	㪑	换偏旁	chise/ids @705448fa
+鹑	鶉	异体	Unihan 18.0.0 kTraditionalVariant
+鹑	㝄	换偏旁	chise/ids @705448fa
+鹑	㝇	换偏旁	chise/ids @705448fa
+蚣	蚡	形近	Noto Sans CJK 渲染 IoU
+蚣	㕬	换偏旁	chise/ids @705448fa
+蚣	㳂	换偏旁	chise/ids @705448fa
+蚪	虬	异体	Unihan 18.0.0 kSemanticVariant
+蚪	㘰	换偏旁	chise/ids @705448fa
+蚪	㞳	换偏旁	chise/ids @705448fa
+蚓	螾	异体	Unihan 18.0.0 kSemanticVariant
+蚓	鈏	形近	Noto Sans CJK 渲染 IoU
+蚓	㽼	换偏旁	chise/ids @705448fa
+蚩	䖭	形近	Noto Sans CJK 渲染 IoU
+蚩	畕	形近	Noto Sans CJK 渲染 IoU
+蚩	㺈	加偏旁	chise/ids @705448fa
+蚯	㚱	换偏旁	chise/ids @705448fa
+蚯	㳋	换偏旁	chise/ids @705448fa
+蚯	㐀	谐音	Unihan 18.0.0 kMandarin
+蜓	鋌	形近	Noto Sans CJK 渲染 IoU
+蜓	綎	形近	Noto Sans CJK 渲染 IoU
+蜓	㹶	换偏旁	chise/ids @705448fa
+蜈	祦	形近	Noto Sans CJK 渲染 IoU
+蜈	悮	形近	Noto Sans CJK 渲染 IoU
+蜈	俁	换偏旁	chise/ids @705448fa
+蜻	棈	形近	Noto Sans CJK 渲染 IoU
+蜻	䞍	形近	Noto Sans CJK 渲染 IoU
+蜻	䝼	换偏旁	chise/ids @705448fa
+蝠	䗉	形近	Noto Sans CJK 渲染 IoU
+蝠	鲾	形近	Noto Sans CJK 渲染 IoU
+蝠	㽬	换偏旁	chise/ids @705448fa
+蝌	犐	形近	Noto Sans CJK 渲染 IoU
+蝌	䌀	形近	Noto Sans CJK 渲染 IoU
+蝌	㸯	谐音	Unihan 18.0.0 kMandarin
+蝙	犏	形近	Noto Sans CJK 渲染 IoU
+蝙	蹁	形近	Noto Sans CJK 渲染 IoU
+蝙	㴜	换偏旁	chise/ids @705448fa
+蟆	镆	形近	Noto Sans CJK 渲染 IoU
+蟆	䮬	形近	Noto Sans CJK 渲染 IoU
+蟆	㵹	换偏旁	chise/ids @705448fa
+蟋	蟠	形近	Noto Sans CJK 渲染 IoU
+蟋	䊝	形近	Noto Sans CJK 渲染 IoU
+蟋	㗭	换偏旁	chise/ids @705448fa
+蟀	蜶	异体	Unihan 18.0.0 kSemanticVariant
+蟀	繂	形近	Noto Sans CJK 渲染 IoU
+蟀	㻭	换偏旁	chise/ids @705448fa
+竽	䇡	形近	Noto Sans CJK 渲染 IoU
+竽	芉	形近	Noto Sans CJK 渲染 IoU
+竽	穻	换偏旁	chise/ids @705448fa
+箫	簫	异体	Unihan 18.0.0 kTraditionalVariant
+箫	㕺	谐音	Unihan 18.0.0 kMandarin
+箫	㚠	谐音	Unihan 18.0.0 kMandarin
+簸	㝿	谐音	Unihan 18.0.0 kMandarin
+簸	箥	谐音	Unihan 18.0.0 kMandarin
+簸	箙	形近	Noto Sans CJK 渲染 IoU
+粜	糶	异体	Unihan 18.0.0 kTraditionalVariant
+粜	桒	形近	Noto Sans CJK 渲染 IoU
+粜	絩	谐音	Unihan 18.0.0 kMandarin
+跛	铍	形近	Noto Sans CJK 渲染 IoU
+跛	耚	形近	Noto Sans CJK 渲染 IoU
+跛	㢰	换偏旁	chise/ids @705448fa
+踮	踣	形近	Noto Sans CJK 渲染 IoU
+踮	䛸	换偏旁	chise/ids @705448fa
+踮	㸃	谐音	Unihan 18.0.0 kMandarin
+踱	蹠	形近	Noto Sans CJK 渲染 IoU
+踱	踜	形近	Noto Sans CJK 渲染 IoU
+踱	䩲	换偏旁	chise/ids @705448fa
+霎	孁	形近	Noto Sans CJK 渲染 IoU
+霎	䨦	形近	Noto Sans CJK 渲染 IoU
+霎	䈉	换偏旁	chise/ids @705448fa
+鳄	鰐	异体	Unihan 18.0.0 kTraditionalVariant
+鳄	鱷	异体	Unihan 18.0.0 kTraditionalVariant
+鳄	堮	换偏旁	chise/ids @705448fa
+骼	賂	形近	Noto Sans CJK 渲染 IoU
+骼	辂	形近	Noto Sans CJK 渲染 IoU
+骼	䀩	换偏旁	chise/ids @705448fa
+髦	髻	形近	Noto Sans CJK 渲染 IoU
+髦	髯	形近	Noto Sans CJK 渲染 IoU
+髦	䭮	换偏旁	chise/ids @705448fa
+黯	䤃	形近	Noto Sans CJK 渲染 IoU
+黯	㛺	换偏旁	chise/ids @705448fa
+黯	䅧	换偏旁	chise/ids @705448fa
+哒	噠	异体	Unihan 18.0.0 kTraditionalVariant
+哒	㳠	换偏旁	chise/ids @705448fa
+哒	垯	换偏旁	chise/ids @705448fa
+喵	喢	形近	Noto Sans CJK 渲染 IoU
+喵	喏	形近	Noto Sans CJK 渲染 IoU
+喵	䅦	换偏旁	chise/ids @705448fa
+囧	囵	形近	Noto Sans CJK 渲染 IoU
+囧	囼	形近	Noto Sans CJK 渲染 IoU
+囧	㴄	加偏旁	chise/ids @705448fa
+怼	懟	异体	Unihan 18.0.0 kTraditionalVariant
+怼	㙂	谐音	Unihan 18.0.0 kMandarin
+怼	㟋	谐音	Unihan 18.0.0 kMandarin
+炫	玹	形近	Noto Sans CJK 渲染 IoU
+炫	妶	形近	Noto Sans CJK 渲染 IoU
+炫	䝮	换偏旁	chise/ids @705448fa
+呦	眑	形近	Noto Sans CJK 渲染 IoU
+呦	㑃	换偏旁	chise/ids @705448fa
+呦	㶭	换偏旁	chise/ids @705448fa
+嘟	喐	形近	Noto Sans CJK 渲染 IoU
+嘟	㞘	谐音	Unihan 18.0.0 kMandarin
+嘟	䦠	谐音	Unihan 18.0.0 kMandarin
+嗷	隞	形近	Noto Sans CJK 渲染 IoU
+嗷	㬚	形近	Noto Sans CJK 渲染 IoU
+嗷	㜜	换偏旁	chise/ids @705448fa
+噗	䧤	形近	Noto Sans CJK 渲染 IoU
+噗	瞨	形近	Noto Sans CJK 渲染 IoU
+噗	㹒	换偏旁	chise/ids @705448fa
+靓	靚	异体	Unihan 18.0.0 kTraditionalVariant
+靓	靘	形近	Noto Sans CJK 渲染 IoU
+靓	䩄	换偏旁	chise/ids @705448fa
+飙	飆	异体	Unihan 18.0.0 kTraditionalVariant
+飙	㶾	谐音	Unihan 18.0.0 kMandarin
+飙	䁃	谐音	Unihan 18.0.0 kMandarin
+氪	氬	形近	Noto Sans CJK 渲染 IoU
+氪	㕉	谐音	Unihan 18.0.0 kMandarin
+氪	㕎	谐音	Unihan 18.0.0 kMandarin
+嗑	䗘	换偏旁	chise/ids @705448fa
+嗑	搕	换偏旁	chise/ids @705448fa
+嗑	䈖	谐音	Unihan 18.0.0 kMandarin
+侃	諐	加偏旁	chise/ids @705448fa
+侃	㙳	谐音	Unihan 18.0.0 kMandarin
+侃	䖔	谐音	Unihan 18.0.0 kMandarin
+唠	嘮	异体	Unihan 18.0.0 kTraditionalVariant
+唠	嗙	形近	Noto Sans CJK 渲染 IoU
+唠	鿲	换偏旁	chise/ids @705448fa
+叨	旫	形近	Noto Sans CJK 渲染 IoU
+叨	䬭	加偏旁	chise/ids @705448fa
+叨	㓛	换偏旁	chise/ids @705448fa
+懵	懜	异体	Unihan 18.0.0 kSemanticVariant
+懵	㜴	形近	Noto Sans CJK 渲染 IoU
+懵	䲛	换偏旁	chise/ids @705448fa
+飒	颯	异体	Unihan 18.0.0 kTraditionalVariant
+飒	砜	形近	Noto Sans CJK 渲染 IoU
+飒	㐽	换偏旁	chise/ids @705448fa
+糗	䠗	形近	Noto Sans CJK 渲染 IoU
+糗	䍹	形近	Noto Sans CJK 渲染 IoU
+糗	㱗	换偏旁	chise/ids @705448fa
+尬	㝼	换偏旁	chise/ids @705448fa
+尬	㝽	换偏旁	chise/ids @705448fa
+尬	魀	谐音	Unihan 18.0.0 kMandarin
+惆	㨄	形近	Noto Sans CJK 渲染 IoU
+惆	禂	形近	Noto Sans CJK 渲染 IoU
+惆	㚋	换偏旁	chise/ids @705448fa
+怅	悵	异体	Unihan 18.0.0 kTraditionalVariant
+怅	枨	形近	Noto Sans CJK 渲染 IoU
+怅	伥	换偏旁	chise/ids @705448fa
+彷	徬	异体	Unihan 18.0.0 kSemanticVariant
+彷	髣	异体	Unihan 18.0.0 kSemanticVariant
+彷	㕫	换偏旁	chise/ids @705448fa
+徨	偟	形近	Noto Sans CJK 渲染 IoU
+徨	䊗	形近	Noto Sans CJK 渲染 IoU
+徨	䅣	换偏旁	chise/ids @705448fa
+璀	墔	形近	Noto Sans CJK 渲染 IoU
+璀	熣	形近	Noto Sans CJK 渲染 IoU
+璀	㜠	换偏旁	chise/ids @705448fa
+璨	儏	形近	Noto Sans CJK 渲染 IoU
+璨	殩	换偏旁	chise/ids @705448fa
+璨	澯	换偏旁	chise/ids @705448fa
+斓	斕	异体	Unihan 18.0.0 kTraditionalVariant
+斓	镧	形近	Noto Sans CJK 渲染 IoU
+斓	襕	换偏旁	chise/ids @705448fa
+潋	瀲	异体	Unihan 18.0.0 kTraditionalVariant
+潋	漵	形近	Noto Sans CJK 渲染 IoU
+潋	㜃	谐音	Unihan 18.0.0 kMandarin
+滟	灧	异体	Unihan 18.0.0 kTraditionalVariant
+滟	㛪	谐音	Unihan 18.0.0 kMandarin
+滟	㢛	谐音	Unihan 18.0.0 kMandarin
+旖	㫏	形近	Noto Sans CJK 渲染 IoU
+旖	旝	形近	Noto Sans CJK 渲染 IoU
+旖	檹	加偏旁	chise/ids @705448fa
+旎	旄	形近	Noto Sans CJK 渲染 IoU
+旎	㫉	形近	Noto Sans CJK 渲染 IoU
+旎	痆	换偏旁	chise/ids @705448fa
+婀	娿	异体	Unihan 18.0.0 kSemanticVariant
+婀	锕	形近	Noto Sans CJK 渲染 IoU
+婀	䋪	换偏旁	chise/ids @705448fa
+娉	姱	形近	Noto Sans CJK 渲染 IoU
+娉	妲	形近	Noto Sans CJK 渲染 IoU
+娉	䀻	换偏旁	chise/ids @705448fa
+婷	㷚	形近	Noto Sans CJK 渲染 IoU
+婷	䁎	形近	Noto Sans CJK 渲染 IoU
+婷	揨	换偏旁	chise/ids @705448fa
+妩	嫵	异体	Unihan 18.0.0 kTraditionalVariant
+妩	妧	形近	Noto Sans CJK 渲染 IoU
+妩	䥻	换偏旁	chise/ids @705448fa
+嗔	瞋	形近	Noto Sans CJK 渲染 IoU
+嗔	傎	形近	Noto Sans CJK 渲染 IoU
+嗔	㒹	换偏旁	chise/ids @705448fa
+慵	墉	形近	Noto Sans CJK 渲染 IoU
+慵	傭	形近	Noto Sans CJK 渲染 IoU
+慵	㟾	换偏旁	chise/ids @705448fa
+惬	愜	异体	Unihan 18.0.0 kTraditionalVariant
+惬	愝	形近	Noto Sans CJK 渲染 IoU
+惬	㓶	谐音	Unihan 18.0.0 kMandarin
+潇	瀟	异体	Unihan 18.0.0 kTraditionalVariant
+潇	蟏	换偏旁	chise/ids @705448fa
+潇	㩋	谐音	Unihan 18.0.0 kMandarin
+逍	逋	形近	Noto Sans CJK 渲染 IoU
+逍	趙	换偏旁	chise/ids @705448fa
+逍	颵	换偏旁	chise/ids @705448fa
+冽	洌	形近	Noto Sans CJK 渲染 IoU
+冽	䮋	换偏旁	chise/ids @705448fa
+冽	峢	换偏旁	chise/ids @705448fa
+氤	絪	异体	Unihan 18.0.0 kSemanticVariant
+氤	氞	形近	Noto Sans CJK 渲染 IoU
+氤	㧢	谐音	Unihan 18.0.0 kMandarin
+氲	氳	异体	Unihan 18.0.0 kTraditionalVariant
+氲	氥	形近	Noto Sans CJK 渲染 IoU
+氲	㚃	谐音	Unihan 18.0.0 kMandarin
+袅	裊	异体	Unihan 18.0.0 kTraditionalVariant
+袅	㒟	谐音	Unihan 18.0.0 kMandarin
+袅	㜵	谐音	Unihan 18.0.0 kMandarin
+忐	㫖	换偏旁	chise/ids @705448fa
+忐	䶶	换偏旁	chise/ids @705448fa
+忐	㫜	谐音	Unihan 18.0.0 kMandarin
+忑	乤	换偏旁	chise/ids @705448fa
+忑	颪	换偏旁	chise/ids @705448fa
+忑	㥂	谐音	Unihan 18.0.0 kMandarin
+唏	晞	形近	Noto Sans CJK 渲染 IoU
+唏	睎	形近	Noto Sans CJK 渲染 IoU
+唏	㛓	换偏旁	chise/ids @705448fa
+喟	嗗	形近	Noto Sans CJK 渲染 IoU
+喟	㗃	形近	Noto Sans CJK 渲染 IoU
+喟	㥜	换偏旁	chise/ids @705448fa
+啜	欼	异体	Unihan 18.0.0 kSemanticVariant
+啜	歠	异体	Unihan 18.0.0 kSemanticVariant
+啜	㙍	换偏旁	chise/ids @705448fa
+叽	嘰	异体	Unihan 18.0.0 kTraditionalVariant
+叽	㞦	换偏旁	chise/ids @705448fa
+叽	㲹	换偏旁	chise/ids @705448fa
+嗒	㗳	异体	Unihan 18.0.0 kSemanticVariant
+嗒	㜓	换偏旁	chise/ids @705448fa
+嗒	㟷	换偏旁	chise/ids @705448fa
+咚	昸	形近	Noto Sans CJK 渲染 IoU
+咚	㚵	换偏旁	chise/ids @705448fa
+咚	㠽	换偏旁	chise/ids @705448fa
+咔	拤	换偏旁	chise/ids @705448fa
+咔	鉲	换偏旁	chise/ids @705448fa
+咔	䘔	谐音	Unihan 18.0.0 kMandarin
+嚓	䃰	换偏旁	chise/ids @705448fa
+嚓	聺	换偏旁	chise/ids @705448fa
+嚓	䌨	谐音	Unihan 18.0.0 kMandarin
+咪	䋛	换偏旁	chise/ids @705448fa
+咪	䱊	换偏旁	chise/ids @705448fa
+咪	瞇	谐音	Unihan 18.0.0 kMandarin
+咩	哶	异体	Unihan 18.0.0 kSemanticVariant
+咩	眻	形近	Noto Sans CJK 渲染 IoU
+咩	㟄	换偏旁	chise/ids @705448fa
+哞	桙	形近	Noto Sans CJK 渲染 IoU
+哞	㛌	换偏旁	chise/ids @705448fa
+哞	䏬	换偏旁	chise/ids @705448fa
+呱	㧓	换偏旁	chise/ids @705448fa
+呱	㼊	换偏旁	chise/ids @705448fa
+呱	䉉	谐音	Unihan 18.0.0 kMandarin
+嘤	嚶	异体	Unihan 18.0.0 kTraditionalVariant
+嘤	撄	换偏旁	chise/ids @705448fa
+嘤	璎	换偏旁	chise/ids @705448fa
+啧	嘖	异体	Unihan 18.0.0 kTraditionalVariant
+啧	瞆	形近	Noto Sans CJK 渲染 IoU
+啧	帻	换偏旁	chise/ids @705448fa
+嚯	曤	形近	Noto Sans CJK 渲染 IoU
+嚯	矐	形近	Noto Sans CJK 渲染 IoU
+嚯	㰌	换偏旁	chise/ids @705448fa
+呔	㑀	换偏旁	chise/ids @705448fa
+呔	㣖	换偏旁	chise/ids @705448fa
+呔	懛	谐音	Unihan 18.0.0 kMandarin
+嘞	㗢	形近	Noto Sans CJK 渲染 IoU
+嘞	鰳	换偏旁	chise/ids @705448fa
+嘞	鳓	换偏旁	chise/ids @705448fa
+唔	㹳	换偏旁	chise/ids @705448fa
+唔	䎸	换偏旁	chise/ids @705448fa
+唔	㷻	谐音	Unihan 18.0.0 kMandarin
+恁	㶵	换偏旁	chise/ids @705448fa
+恁	䋕	换偏旁	chise/ids @705448fa
+恁	㜛	谐音	Unihan 18.0.0 kMandarin
+侬	儂	异体	Unihan 18.0.0 kTraditionalVariant
+侬	㶶	换偏旁	chise/ids @705448fa
+侬	䙶	换偏旁	chise/ids @705448fa
+仨	仼	形近	Noto Sans CJK 渲染 IoU
+仨	㭅	换偏旁	chise/ids @705448fa
+仨	挱	谐音	Unihan 18.0.0 kMandarin
+孬	䒵	换偏旁	chise/ids @705448fa
+煦	喣	形近	Noto Sans CJK 渲染 IoU
+煦	㐨	谐音	Unihan 18.0.0 kMandarin
+煦	㕛	谐音	Unihan 18.0.0 kMandarin
+炖	饨	形近	Noto Sans CJK 渲染 IoU
+炖	杶	形近	Noto Sans CJK 渲染 IoU
+炖	㹠	换偏旁	chise/ids @705448fa
+焖	燜	异体	Unihan 18.0.0 kTraditionalVariant
+焖	㦖	谐音	Unihan 18.0.0 kMandarin
+焖	㱪	谐音	Unihan 18.0.0 kMandarin
+涮	䧠	谐音	Unihan 18.0.0 kMandarin
+涮	腨	谐音	Unihan 18.0.0 kMandarin
+涮	漍	形近	Noto Sans CJK 渲染 IoU
+腌	腤	形近	Noto Sans CJK 渲染 IoU
+腌	膣	形近	Noto Sans CJK 渲染 IoU
+腌	㡋	换偏旁	chise/ids @705448fa
+煲	㷛	换偏旁	chise/ids @705448fa
+煲	賲	换偏旁	chise/ids @705448fa
+煲	佨	谐音	Unihan 18.0.0 kMandarin
+啖	㗖	异体	Unihan 18.0.0 kSemanticVariant
+啖	啗	异体	Unihan 18.0.0 kSemanticVariant
+啖	㷋	换偏旁	chise/ids @705448fa
+饕	㙱	换偏旁	chise/ids @705448fa
+饕	㣠	谐音	Unihan 18.0.0 kMandarin
+饕	㫦	谐音	Unihan 18.0.0 kMandarin
+餮	餥	形近	Noto Sans CJK 渲染 IoU
+餮	䴴	谐音	Unihan 18.0.0 kMandarin
+餮	䵿	谐音	Unihan 18.0.0 kMandarin
+醺	醵	形近	Noto Sans CJK 渲染 IoU
+醺	醝	形近	Noto Sans CJK 渲染 IoU
+醺	䗼	换偏旁	chise/ids @705448fa
+盹	旽	形近	Noto Sans CJK 渲染 IoU
+盹	䁆	形近	Noto Sans CJK 渲染 IoU
+盹	䣩	换偏旁	chise/ids @705448fa
+魇	魘	异体	Unihan 18.0.0 kTraditionalVariant
+魇	黡	换偏旁	chise/ids @705448fa
+魇	厣	换偏旁	chise/ids @705448fa
+撸	擼	异体	Unihan 18.0.0 kTraditionalVariant
+撸	橹	形近	Noto Sans CJK 渲染 IoU
+撸	镥	换偏旁	chise/ids @705448fa
+嗖	瞍	形近	Noto Sans CJK 渲染 IoU
+嗖	㖬	形近	Noto Sans CJK 渲染 IoU
+嗖	㮴	换偏旁	chise/ids @705448fa
+噔	隥	形近	Noto Sans CJK 渲染 IoU
+噔	㡠	换偏旁	chise/ids @705448fa
+噔	䗳	换偏旁	chise/ids @705448fa
+嘭	㱶	换偏旁	chise/ids @705448fa
+嘭	憉	换偏旁	chise/ids @705448fa
+嘭	㠮	谐音	Unihan 18.0.0 kMandarin
+嘣	塴	形近	Noto Sans CJK 渲染 IoU
+嘣	䙖	换偏旁	chise/ids @705448fa
+嘣	傰	换偏旁	chise/ids @705448fa
+咣	晄	形近	Noto Sans CJK 渲染 IoU
+咣	㿠	形近	Noto Sans CJK 渲染 IoU
+咣	㹰	换偏旁	chise/ids @705448fa
+嗝	㬏	形近	Noto Sans CJK 渲染 IoU
+嗝	㣂	换偏旁	chise/ids @705448fa
+嗝	䃒	换偏旁	chise/ids @705448fa
+诓	誆	异体	Unihan 18.0.0 kTraditionalVariant
+诓	洭	形近	Noto Sans CJK 渲染 IoU
+诓	䖱	换偏旁	chise/ids @705448fa
+踹	跴	异体	Unihan 18.0.0 kSemanticVariant
+踹	鍴	形近	Noto Sans CJK 渲染 IoU
+踹	㙐	换偏旁	chise/ids @705448fa
+铐	銬	异体	Unihan 18.0.0 kTraditionalVariant
+铐	栲	形近	Noto Sans CJK 渲染 IoU
+铐	鮳	换偏旁	chise/ids @705448fa
+戟	㦸	形近	Noto Sans CJK 渲染 IoU
+戟	戦	形近	Noto Sans CJK 渲染 IoU
+戟	撠	加偏旁	chise/ids @705448fa
+弩	拏	形近	Noto Sans CJK 渲染 IoU
+弩	㐐	换偏旁	chise/ids @705448fa
+弩	䋈	换偏旁	chise/ids @705448fa
+镖	鏢	异体	Unihan 18.0.0 kTraditionalVariant
+镖	褾	形近	Noto Sans CJK 渲染 IoU
+镖	䅺	换偏旁	chise/ids @705448fa
+暧	曖	异体	Unihan 18.0.0 kTraditionalVariant
+暧	䁔	形近	Noto Sans CJK 渲染 IoU
+暧	嫒	换偏旁	chise/ids @705448fa
+羁	羈	异体	Unihan 18.0.0 kTraditionalVariant
+羁	㛷	谐音	Unihan 18.0.0 kMandarin
+羁	㦘	谐音	Unihan 18.0.0 kMandarin
+邂	㒠	谐音	Unihan 18.0.0 kMandarin
+邂	㓔	谐音	Unihan 18.0.0 kMandarin
+邂	䢤	形近	Noto Sans CJK 渲染 IoU
+逅	迴	形近	Noto Sans CJK 渲染 IoU
+逅	䞧	换偏旁	chise/ids @705448fa
+逅	㫗	谐音	Unihan 18.0.0 kMandarin
+癫	癲	异体	Unihan 18.0.0 kTraditionalVariant
+癫	厧	谐音	Unihan 18.0.0 kMandarin
+癫	嵮	谐音	Unihan 18.0.0 kMandarin
+谑	謔	异体	Unihan 18.0.0 kTraditionalVariant
+谑	㖸	换偏旁	chise/ids @705448fa
+谑	㕰	谐音	Unihan 18.0.0 kMandarin
+揶	捓	异体	Unihan 18.0.0 kSemanticVariant
+揶	倻	形近	Noto Sans CJK 渲染 IoU
+揶	㖿	换偏旁	chise/ids @705448fa
+揄	䄖	形近	Noto Sans CJK 渲染 IoU
+揄	褕	形近	Noto Sans CJK 渲染 IoU
+揄	䃋	换偏旁	chise/ids @705448fa
+魅	鬽	异体	Unihan 18.0.0 kSemanticVariant
+魅	䰠	形近	Noto Sans CJK 渲染 IoU
+魅	㭑	谐音	Unihan 18.0.0 kMandarin
+狷	獧	异体	Unihan 18.0.0 kSemanticVariant
+狷	弲	形近	Noto Sans CJK 渲染 IoU
+狷	䧎	换偏旁	chise/ids @705448fa
+魑	䰧	形近	Noto Sans CJK 渲染 IoU
+魑	䰫	形近	Noto Sans CJK 渲染 IoU
+魑	䬜	换偏旁	chise/ids @705448fa
+魍	䰨	形近	Noto Sans CJK 渲染 IoU
+魍	㓁	谐音	Unihan 18.0.0 kMandarin
+魍	㲿	谐音	Unihan 18.0.0 kMandarin
+魉	魎	异体	Unihan 18.0.0 kTraditionalVariant
+魉	䰣	形近	Noto Sans CJK 渲染 IoU
+魉	㒳	谐音	Unihan 18.0.0 kMandarin
+珀	㕷	换偏旁	chise/ids @705448fa
+珀	㿟	换偏旁	chise/ids @705448fa
+珀	㛘	谐音	Unihan 18.0.0 kMandarin
+琥	㙈	形近	Noto Sans CJK 渲染 IoU
+琥	䖊	换偏旁	chise/ids @705448fa
+琥	䖎	换偏旁	chise/ids @705448fa
+玺	璽	异体	Unihan 18.0.0 kTraditionalVariant
+玺	䢄	谐音	Unihan 18.0.0 kMandarin
+玺	囍	谐音	Unihan 18.0.0 kMandarin
+珏	玨	形近	Noto Sans CJK 渲染 IoU
+珏	砡	换偏旁	chise/ids @705448fa
+珏	鈺	换偏旁	chise/ids @705448fa
+瑛	煐	形近	Noto Sans CJK 渲染 IoU
+瑛	碤	形近	Noto Sans CJK 渲染 IoU
+瑛	㡕	换偏旁	chise/ids @705448fa
+琪	㙋	形近	Noto Sans CJK 渲染 IoU
+琪	㥍	形近	Noto Sans CJK 渲染 IoU
+琪	䃆	换偏旁	chise/ids @705448fa
+琦	犄	形近	Noto Sans CJK 渲染 IoU
+琦	䄎	形近	Noto Sans CJK 渲染 IoU
+琦	㚡	换偏旁	chise/ids @705448fa
+瑜	堬	形近	Noto Sans CJK 渲染 IoU
+瑜	崳	形近	Noto Sans CJK 渲染 IoU
+瑜	䜽	换偏旁	chise/ids @705448fa
+璇	璿	异体	Unihan 18.0.0 kSemanticVariant
+璇	镟	形近	Noto Sans CJK 渲染 IoU
+璇	䲂	换偏旁	chise/ids @705448fa
+璞	襆	形近	Noto Sans CJK 渲染 IoU
+璞	樸	形近	Noto Sans CJK 渲染 IoU
+璞	䑑	换偏旁	chise/ids @705448fa
+曦	䂀	形近	Noto Sans CJK 渲染 IoU
+曦	㙿	形近	Noto Sans CJK 渲染 IoU
+曦	㰕	换偏旁	chise/ids @705448fa
+曜	燿	异体	Unihan 18.0.0 kSemanticVariant
+曜	矅	形近	Noto Sans CJK 渲染 IoU
+曜	㒛	换偏旁	chise/ids @705448fa
+昕	盺	形近	Noto Sans CJK 渲染 IoU
+昕	㪽	加偏旁	chise/ids @705448fa
+昕	㠼	换偏旁	chise/ids @705448fa
+昱	䗑	加偏旁	chise/ids @705448fa
+昱	䇒	换偏旁	chise/ids @705448fa
+昱	㚜	谐音	Unihan 18.0.0 kMandarin
+煜	煴	形近	Noto Sans CJK 渲染 IoU
+煜	熤	形近	Noto Sans CJK 渲染 IoU
+煜	㠨	谐音	Unihan 18.0.0 kMandarin
+烨	燁	异体	Unihan 18.0.0 kTraditionalVariant
+烨	晔	换偏旁	chise/ids @705448fa
+烨	骅	换偏旁	chise/ids @705448fa
+熠	漝	形近	Noto Sans CJK 渲染 IoU
+熠	慴	形近	Noto Sans CJK 渲染 IoU
+熠	㗩	换偏旁	chise/ids @705448fa
+焱	㲭	加偏旁	chise/ids @705448fa
+焱	歘	加偏旁	chise/ids @705448fa
+焱	㦔	谐音	Unihan 18.0.0 kMandarin
+燚	㐹	谐音	Unihan 18.0.0 kMandarin
+燚	㑊	谐音	Unihan 18.0.0 kMandarin
+燚	燅	形近	Noto Sans CJK 渲染 IoU
+燊	㑗	谐音	Unihan 18.0.0 kMandarin
+燊	㕥	谐音	Unihan 18.0.0 kMandarin
+燊	槖	形近	Noto Sans CJK 渲染 IoU
+瀚	瀭	形近	Noto Sans CJK 渲染 IoU
+瀚	㑵	谐音	Unihan 18.0.0 kMandarin
+瀚	㒈	谐音	Unihan 18.0.0 kMandarin
+漪	㙠	谐音	Unihan 18.0.0 kMandarin
+漪	㛄	谐音	Unihan 18.0.0 kMandarin
+漪	觭	形近	Noto Sans CJK 渲染 IoU
+湄	淈	形近	Noto Sans CJK 渲染 IoU
+湄	淍	形近	Noto Sans CJK 渲染 IoU
+湄	堳	换偏旁	chise/ids @705448fa
+泫	伭	形近	Noto Sans CJK 渲染 IoU
+泫	怰	形近	Noto Sans CJK 渲染 IoU
+泫	㹡	换偏旁	chise/ids @705448fa
+淼	㵘	换偏旁	chise/ids @705448fa
+淼	㦝	谐音	Unihan 18.0.0 kMandarin
+淼	篎	谐音	Unihan 18.0.0 kMandarin
+潺	僝	形近	Noto Sans CJK 渲染 IoU
+潺	㻵	换偏旁	chise/ids @705448fa
+潺	樼	换偏旁	chise/ids @705448fa
+涓	䅌	换偏旁	chise/ids @705448fa
+涓	䣺	换偏旁	chise/ids @705448fa
+涓	勬	谐音	Unihan 18.0.0 kMandarin
+泠	霗	加偏旁	chise/ids @705448fa
+泠	㱓	换偏旁	chise/ids @705448fa
+泠	㖫	谐音	Unihan 18.0.0 kMandarin
+芊	䒩	形近	Noto Sans CJK 渲染 IoU
+芊	芓	形近	Noto Sans CJK 渲染 IoU
+芊	秊	换偏旁	chise/ids @705448fa
+芷	䇛	形近	Noto Sans CJK 渲染 IoU
+芷	茊	形近	Noto Sans CJK 渲染 IoU
+芷	淽	加偏旁	chise/ids @705448fa
+蓁	䔬	形近	Noto Sans CJK 渲染 IoU
+蓁	䓴	形近	Noto Sans CJK 渲染 IoU
+蓁	㖘	谐音	Unihan 18.0.0 kMandarin
+薇	藢	形近	Noto Sans CJK 渲染 IoU
+薇	嶶	形近	Noto Sans CJK 渲染 IoU
+薇	霺	换偏旁	chise/ids @705448fa
+葳	蒧	形近	Noto Sans CJK 渲染 IoU
+葳	蕆	形近	Noto Sans CJK 渲染 IoU
+葳	㕒	谐音	Unihan 18.0.0 kMandarin
+蕙	寭	形近	Noto Sans CJK 渲染 IoU
+蕙	㜇	谐音	Unihan 18.0.0 kMandarin
+蕙	㞧	谐音	Unihan 18.0.0 kMandarin
+菁	䔭	形近	Noto Sans CJK 渲染 IoU
+菁	寈	形近	Noto Sans CJK 渲染 IoU
+菁	䨝	换偏旁	chise/ids @705448fa
+茜	蒨	异体	Unihan 18.0.0 kSemanticVariant
+茜	茴	形近	Noto Sans CJK 渲染 IoU
+茜	㐸	谐音	Unihan 18.0.0 kMandarin
+莓	苺	异体	Unihan 18.0.0 kSemanticVariant
+莓	䍙	换偏旁	chise/ids @705448fa
+莓	㙁	谐音	Unihan 18.0.0 kMandarin
+萱	萲	异体	Unihan 18.0.0 kSemanticVariant
+萱	蕿	异体	Unihan 18.0.0 kSemanticVariant
+萱	箮	换偏旁	chise/ids @705448fa
+薰	薫	形近	Noto Sans CJK 渲染 IoU
+薰	䕒	形近	Noto Sans CJK 渲染 IoU
+薰	䌲	加偏旁	chise/ids @705448fa
+翎	翖	形近	Noto Sans CJK 渲染 IoU
+翎	翗	形近	Noto Sans CJK 渲染 IoU
+翎	刢	换偏旁	chise/ids @705448fa
+翩	䎘	形近	Noto Sans CJK 渲染 IoU
+翩	㓲	换偏旁	chise/ids @705448fa
+翩	㲢	换偏旁	chise/ids @705448fa
+鸾	鸞	异体	Unihan 18.0.0 kTraditionalVariant
+鸾	㝈	谐音	Unihan 18.0.0 kMandarin
+鸾	㡩	谐音	Unihan 18.0.0 kMandarin
+鸢	鳶	异体	Unihan 18.0.0 kTraditionalVariant
+鸢	䬥	换偏旁	chise/ids @705448fa
+鸢	貣	换偏旁	chise/ids @705448fa
+鹭	鷺	异体	Unihan 18.0.0 kTraditionalVariant
+鹭	鸶	形近	Noto Sans CJK 渲染 IoU
+鹭	㖨	谐音	Unihan 18.0.0 kMandarin
+欸	欵	形近	Noto Sans CJK 渲染 IoU
+欸	㰸	形近	Noto Sans CJK 渲染 IoU
+欸	㢊	谐音	Unihan 18.0.0 kMandarin
+哔	嗶	异体	Unihan 18.0.0 kTraditionalVariant
+哔	㕩	形近	Noto Sans CJK 渲染 IoU
+哔	跸	换偏旁	chise/ids @705448fa
+噼	隦	形近	Noto Sans CJK 渲染 IoU
+噼	䁹	形近	Noto Sans CJK 渲染 IoU
+噼	㱸	换偏旁	chise/ids @705448fa
+嘁	喴	形近	Noto Sans CJK 渲染 IoU
+嘁	䗩	换偏旁	chise/ids @705448fa
+嘁	䙘	换偏旁	chise/ids @705448fa
+嗟	暛	形近	Noto Sans CJK 渲染 IoU
+嗟	㽨	换偏旁	chise/ids @705448fa
+嗟	䁟	换偏旁	chise/ids @705448fa
+噫	瞕	形近	Noto Sans CJK 渲染 IoU
+噫	暲	形近	Noto Sans CJK 渲染 IoU
+噫	䖁	换偏旁	chise/ids @705448fa
+兮	㿽	加偏旁	chise/ids @705448fa
+兮	䒊	加偏旁	chise/ids @705448fa
+兮	㓾	谐音	Unihan 18.0.0 kMandarin
+踝	腂	形近	Noto Sans CJK 渲染 IoU
+踝	稞	形近	Noto Sans CJK 渲染 IoU
+踝	㚌	换偏旁	chise/ids @705448fa
+胱	絖	形近	Noto Sans CJK 渲染 IoU
+胱	㬶	形近	Noto Sans CJK 渲染 IoU
+胱	䯑	换偏旁	chise/ids @705448fa
+囡	園	形近	Noto Sans CJK 渲染 IoU
+囡	団	形近	Noto Sans CJK 渲染 IoU
+囡	㘟	换偏旁	chise/ids @705448fa
+妞	娪	形近	Noto Sans CJK 渲染 IoU
+妞	妍	形近	Noto Sans CJK 渲染 IoU
+妞	㺲	换偏旁	chise/ids @705448fa
+伢	㤉	形近	Noto Sans CJK 渲染 IoU
+伢	㧎	形近	Noto Sans CJK 渲染 IoU
+伢	䄰	换偏旁	chise/ids @705448fa
+鬟	䰋	形近	Noto Sans CJK 渲染 IoU
+鬟	鬌	形近	Noto Sans CJK 渲染 IoU
+鬟	寰	换偏旁	chise/ids @705448fa
+噜	嚕	异体	Unihan 18.0.0 kTraditionalVariant
+噜	澛	形近	Noto Sans CJK 渲染 IoU
+噜	穞	换偏旁	chise/ids @705448fa
+嗤	䧝	形近	Noto Sans CJK 渲染 IoU
+嗤	啫	形近	Noto Sans CJK 渲染 IoU
+嗤	䥀	换偏旁	chise/ids @705448fa
+嘹	暸	形近	Noto Sans CJK 渲染 IoU
+嘹	瞭	形近	Noto Sans CJK 渲染 IoU
+嘹	㙩	换偏旁	chise/ids @705448fa
+噩	䫷	加偏旁	chise/ids @705448fa
+噩	櫮	加偏旁	chise/ids @705448fa
+噩	㓵	谐音	Unihan 18.0.0 kMandarin
+嘚	呥	形近	Noto Sans CJK 渲染 IoU
+嗲	㦅	谐音	Unihan 18.0.0 kMandarin
+嗲	䪓	谐音	Unihan 18.0.0 kMandarin
+嗲	嘙	形近	Noto Sans CJK 渲染 IoU
+嗫	囁	异体	Unihan 18.0.0 kTraditionalVariant
+嗫	䯅	换偏旁	chise/ids @705448fa
+嗫	滠	换偏旁	chise/ids @705448fa
+嗳	噯	异体	Unihan 18.0.0 kTraditionalVariant
+嗳	喛	形近	Noto Sans CJK 渲染 IoU
+嗳	叆	换偏旁	chise/ids @705448fa
+嘬	嚗	形近	Noto Sans CJK 渲染 IoU
+嘬	暻	形近	Noto Sans CJK 渲染 IoU
+嘬	㵊	换偏旁	chise/ids @705448fa
+噌	㬝	形近	Noto Sans CJK 渲染 IoU
+噌	䁬	形近	Noto Sans CJK 渲染 IoU
+噌	㬟	换偏旁	chise/ids @705448fa
+啬	嗇	异体	Unihan 18.0.0 kTraditionalVariant
+啬	嫱	加偏旁	chise/ids @705448fa
+啬	樯	加偏旁	chise/ids @705448fa
+啰	囉	异体	Unihan 18.0.0 kTraditionalVariant
+啰	㑩	换偏旁	chise/ids @705448fa
+啰	椤	换偏旁	chise/ids @705448fa
+啵	晪	形近	Noto Sans CJK 渲染 IoU
+唧	㑡	换偏旁	chise/ids @705448fa
+唧	䐚	换偏旁	chise/ids @705448fa
+唧	㚻	谐音	Unihan 18.0.0 kMandarin
+哝	噥	异体	Unihan 18.0.0 kTraditionalVariant
+哝	秾	换偏旁	chise/ids @705448fa
+哝	㺜	谐音	Unihan 18.0.0 kMandarin
+搡	槡	形近	Noto Sans CJK 渲染 IoU
+搡	褬	形近	Noto Sans CJK 渲染 IoU
+搡	䡦	换偏旁	chise/ids @705448fa
+摁	揌	形近	Noto Sans CJK 渲染 IoU
+摁	攂	形近	Noto Sans CJK 渲染 IoU
+摁	䬶	谐音	Unihan 18.0.0 kMandarin
+摞	樏	形近	Noto Sans CJK 渲染 IoU
+摞	㹎	形近	Noto Sans CJK 渲染 IoU
+摞	䐯	换偏旁	chise/ids @705448fa
+撺	攛	异体	Unihan 18.0.0 kTraditionalVariant
+撺	愇	形近	Noto Sans CJK 渲染 IoU
+撺	镩	换偏旁	chise/ids @705448fa
+拗	抝	异体	Unihan 18.0.0 kSemanticVariant
+拗	柪	形近	Noto Sans CJK 渲染 IoU
+拗	䱂	换偏旁	chise/ids @705448fa
+捋	㭩	形近	Noto Sans CJK 渲染 IoU
+捋	埒	形近	Noto Sans CJK 渲染 IoU
+捋	㸹	换偏旁	chise/ids @705448fa
+捺	㖠	换偏旁	chise/ids @705448fa
+捺	㮈	换偏旁	chise/ids @705448fa
+捺	㨥	谐音	Unihan 18.0.0 kMandarin
+摒	偋	形近	Noto Sans CJK 渲染 IoU
+摒	塀	形近	Noto Sans CJK 渲染 IoU
+摒	竮	换偏旁	chise/ids @705448fa
+忖	㵱	换偏旁	chise/ids @705448fa
+忖	䖞	换偏旁	chise/ids @705448fa
+忖	刌	谐音	Unihan 18.0.0 kMandarin
+忡	怞	形近	Noto Sans CJK 渲染 IoU
+忡	㧆	形近	Noto Sans CJK 渲染 IoU
+忡	浺	加偏旁	chise/ids @705448fa
+怵	㺷	形近	Noto Sans CJK 渲染 IoU
+怵	炢	形近	Noto Sans CJK 渲染 IoU
+怵	䘤	换偏旁	chise/ids @705448fa
+恸	慟	异体	Unihan 18.0.0 kTraditionalVariant
+恸	怮	形近	Noto Sans CJK 渲染 IoU
+恸	憅	谐音	Unihan 18.0.0 kMandarin
+悻	倖	形近	Noto Sans CJK 渲染 IoU
+悻	涬	形近	Noto Sans CJK 渲染 IoU
+悻	䁄	换偏旁	chise/ids @705448fa
+惘	㥃	形近	Noto Sans CJK 渲染 IoU
+惘	㤯	形近	Noto Sans CJK 渲染 IoU
+惘	䃃	换偏旁	chise/ids @705448fa
+愠	慍	异体	Unihan 18.0.0 kTraditionalVariant
+愠	悓	形近	Noto Sans CJK 渲染 IoU
+愠	㬈	换偏旁	chise/ids @705448fa
+憔	顦	异体	Unihan 18.0.0 kSemanticVariant
+憔	撨	形近	Noto Sans CJK 渲染 IoU
+憔	㺘	换偏旁	chise/ids @705448fa
+赧	頳	形近	Noto Sans CJK 渲染 IoU
+赧	叝	换偏旁	chise/ids @705448fa
+赧	報	换偏旁	chise/ids @705448fa
+臊	繰	形近	Noto Sans CJK 渲染 IoU
+臊	榺	形近	Noto Sans CJK 渲染 IoU
+臊	䆆	换偏旁	chise/ids @705448fa
+婊	脿	形近	Noto Sans CJK 渲染 IoU
+婊	裱	形近	Noto Sans CJK 渲染 IoU
+婊	䱪	换偏旁	chise/ids @705448fa
+娴	嫻	异体	Unihan 18.0.0 kTraditionalVariant
+娴	婟	形近	Noto Sans CJK 渲染 IoU
+娴	㘅	谐音	Unihan 18.0.0 kMandarin
+嫖	縹	形近	Noto Sans CJK 渲染 IoU
+嫖	缥	形近	Noto Sans CJK 渲染 IoU
+嫖	㬓	换偏旁	chise/ids @705448fa
+嫣	䗡	形近	Noto Sans CJK 渲染 IoU
+嫣	㥼	换偏旁	chise/ids @705448fa
+嫣	㯊	换偏旁	chise/ids @705448fa
+嬉	熺	形近	Noto Sans CJK 渲染 IoU
+嬉	㵙	形近	Noto Sans CJK 渲染 IoU
+嬉	䵱	换偏旁	chise/ids @705448fa
+嬴	䇔	形近	Noto Sans CJK 渲染 IoU
+嬴	羸	形近	Noto Sans CJK 渲染 IoU
+嬴	㜲	加偏旁	chise/ids @705448fa
+媲	婫	形近	Noto Sans CJK 渲染 IoU
+媲	㚾	形近	Noto Sans CJK 渲染 IoU
+媲	㡙	换偏旁	chise/ids @705448fa
+媾	購	形近	Noto Sans CJK 渲染 IoU
+媾	䃓	形近	Noto Sans CJK 渲染 IoU
+媾	㗕	换偏旁	chise/ids @705448fa
+嫦	龦	形近	Noto Sans CJK 渲染 IoU
+嫦	瑺	形近	Noto Sans CJK 渲染 IoU
+嫦	蟐	换偏旁	chise/ids @705448fa
+潸	㡎	谐音	Unihan 18.0.0 kMandarin
+潸	㰑	谐音	Unihan 18.0.0 kMandarin
+潸	濋	形近	Noto Sans CJK 渲染 IoU
+猥	猑	形近	Noto Sans CJK 渲染 IoU
+猥	㙗	形近	Noto Sans CJK 渲染 IoU
+猥	㟪	换偏旁	chise/ids @705448fa
+獗	䙠	形近	Noto Sans CJK 渲染 IoU
+獗	橛	形近	Noto Sans CJK 渲染 IoU
+獗	㙭	换偏旁	chise/ids @705448fa
+獠	䝤	异体	Unihan 18.0.0 kSemanticVariant
+獠	橑	形近	Noto Sans CJK 渲染 IoU
+獠	䜍	换偏旁	chise/ids @705448fa
+瘾	癮	异体	Unihan 18.0.0 kTraditionalVariant
+瘾	癃	形近	Noto Sans CJK 渲染 IoU
+瘾	㐆	谐音	Unihan 18.0.0 kMandarin
+癖	廦	换偏旁	chise/ids @705448fa
+癖	䚰	谐音	Unihan 18.0.0 kMandarin
+癖	䚹	谐音	Unihan 18.0.0 kMandarin
+瞟	䧣	形近	Noto Sans CJK 渲染 IoU
+瞟	嘌	形近	Noto Sans CJK 渲染 IoU
+瞟	㟽	换偏旁	chise/ids @705448fa
+瞰	矙	异体	Unihan 18.0.0 kSemanticVariant
+瞰	䧩	形近	Noto Sans CJK 渲染 IoU
+瞰	㜟	换偏旁	chise/ids @705448fa
+眸	恈	换偏旁	chise/ids @705448fa
+眸	洠	换偏旁	chise/ids @705448fa
+眸	㭌	谐音	Unihan 18.0.0 kMandarin
+睐	睞	异体	Unihan 18.0.0 kTraditionalVariant
+睐	唻	形近	Noto Sans CJK 渲染 IoU
+睐	俫	换偏旁	chise/ids @705448fa
+蹂	腬	形近	Noto Sans CJK 渲染 IoU
+蹂	媃	形近	Noto Sans CJK 渲染 IoU
+蹂	㑱	换偏旁	chise/ids @705448fa
+蹶	㜧	换偏旁	chise/ids @705448fa
+蹶	㵐	换偏旁	chise/ids @705448fa
+蹶	㔃	谐音	Unihan 18.0.0 kMandarin
+蹑	躡	异体	Unihan 18.0.0 kTraditionalVariant
+蹑	䟾	形近	Noto Sans CJK 渲染 IoU
+蹑	㖏	谐音	Unihan 18.0.0 kMandarin
+蹼	贌	形近	Noto Sans CJK 渲染 IoU
+蹼	幞	形近	Noto Sans CJK 渲染 IoU
+蹼	䗱	换偏旁	chise/ids @705448fa
+褶	襵	异体	Unihan 18.0.0 kSemanticVariant
+褶	槢	形近	Noto Sans CJK 渲染 IoU
+褶	䌌	换偏旁	chise/ids @705448fa
+衩	杈	形近	Noto Sans CJK 渲染 IoU
+衩	扠	形近	Noto Sans CJK 渲染 IoU
+衩	㣾	换偏旁	chise/ids @705448fa
+颚	顎	异体	Unihan 18.0.0 kTraditionalVariant
+颚	卾	换偏旁	chise/ids @705448fa
+颚	覨	换偏旁	chise/ids @705448fa
+馍	饃	异体	Unihan 18.0.0 kTraditionalVariant
+馍	謨	形近	Noto Sans CJK 渲染 IoU
+馍	㷬	换偏旁	chise/ids @705448fa
+饪	飪	异体	Unihan 18.0.0 kTraditionalVariant
+饪	䏕	换偏旁	chise/ids @705448fa
+饪	䚾	换偏旁	chise/ids @705448fa
+鲨	鯊	异体	Unihan 18.0.0 kTraditionalVariant
+鲨	㲚	换偏旁	chise/ids @705448fa
+鲨	㸺	换偏旁	chise/ids @705448fa
+鳅	鰍	异体	Unihan 18.0.0 kTraditionalVariant
+鳅	䐐	换偏旁	chise/ids @705448fa
+鳅	偢	换偏旁	chise/ids @705448fa
+鳍	鰭	异体	Unihan 18.0.0 kTraditionalVariant
+鳍	鲭	形近	Noto Sans CJK 渲染 IoU
+鳍	䅲	换偏旁	chise/ids @705448fa
+鲫	鯽	异体	Unihan 18.0.0 kTraditionalVariant
+鲫	鲡	形近	Noto Sans CJK 渲染 IoU
+鲫	揤	换偏旁	chise/ids @705448fa
+鲈	鱸	异体	Unihan 18.0.0 kTraditionalVariant
+鲈	舻	形近	Noto Sans CJK 渲染 IoU
+鲈	垆	换偏旁	chise/ids @705448fa
+鲢	鰱	异体	Unihan 18.0.0 kTraditionalVariant
+鲢	梿	换偏旁	chise/ids @705448fa
+鲢	琏	换偏旁	chise/ids @705448fa
+霏	霑	形近	Noto Sans CJK 渲染 IoU
+霏	䨿	换偏旁	chise/ids @705448fa
+霏	暃	换偏旁	chise/ids @705448fa
+徜	惝	形近	Noto Sans CJK 渲染 IoU
+徜	埫	形近	Noto Sans CJK 渲染 IoU
+徜	㫾	换偏旁	chise/ids @705448fa
+沐	泍	形近	Noto Sans CJK 渲染 IoU
+沐	沭	形近	Noto Sans CJK 渲染 IoU
+沐	莯	加偏旁	chise/ids @705448fa
+浒	滸	异体	Unihan 18.0.0 kTraditionalVariant
+浒	䗂	谐音	Unihan 18.0.0 kMandarin
+浒	乕	谐音	Unihan 18.0.0 kMandarin
+渲	淔	形近	Noto Sans CJK 渲染 IoU
+渲	塇	形近	Noto Sans CJK 渲染 IoU
+渲	媗	换偏旁	chise/ids @705448fa
+漉	㜙	换偏旁	chise/ids @705448fa
+漉	㦇	换偏旁	chise/ids @705448fa
+漉	㓐	谐音	Unihan 18.0.0 kMandarin
+绮	綺	异体	Unihan 18.0.0 kTraditionalVariant
+绮	猗	形近	Noto Sans CJK 渲染 IoU
+绮	㥓	换偏旁	chise/ids @705448fa
+缤	繽	异体	Unihan 18.0.0 kTraditionalVariant
+缤	嫔	形近	Noto Sans CJK 渲染 IoU
+缤	㺍	换偏旁	chise/ids @705448fa
+缭	繚	异体	Unihan 18.0.0 kTraditionalVariant
+缭	嶛	形近	Noto Sans CJK 渲染 IoU
+缭	䩍	换偏旁	chise/ids @705448fa
+聆	耹	形近	Noto Sans CJK 渲染 IoU
+聆	朎	形近	Noto Sans CJK 渲染 IoU
+聆	䉁	加偏旁	chise/ids @705448fa
+聒	䏦	形近	Noto Sans CJK 渲染 IoU
+聒	聉	形近	Noto Sans CJK 渲染 IoU
+聒	㓉	换偏旁	chise/ids @705448fa
+肴	餚	异体	Unihan 18.0.0 kTraditionalVariant
+肴	䒴	形近	Noto Sans CJK 渲染 IoU
+肴	㮁	加偏旁	chise/ids @705448fa
+茉	苿	异体	Unihan 18.0.0 kZVariant
+茉	芾	形近	Noto Sans CJK 渲染 IoU
+茉	㭆	换偏旁	chise/ids @705448fa
+荟	薈	异体	Unihan 18.0.0 kTraditionalVariant
+荟	荅	形近	Noto Sans CJK 渲染 IoU
+荟	㑹	谐音	Unihan 18.0.0 kMandarin
+莠	萫	形近	Noto Sans CJK 渲染 IoU
+莠	璓	加偏旁	chise/ids @705448fa
+莠	㮋	谐音	Unihan 18.0.0 kMandarin
+萦	縈	异体	Unihan 18.0.0 kTraditionalVariant
+萦	潆	加偏旁	chise/ids @705448fa
+萦	蒏	换偏旁	chise/ids @705448fa
+虔	䖍	异体	Unihan 18.0.0 kSemanticVariant
+虔	虙	形近	Noto Sans CJK 渲染 IoU
+虔	㓺	加偏旁	chise/ids @705448fa
+螃	縍	形近	Noto Sans CJK 渲染 IoU
+螃	鎊	形近	Noto Sans CJK 渲染 IoU
+螃	㥬	换偏旁	chise/ids @705448fa
+谄	諂	异体	Unihan 18.0.0 kTraditionalVariant
+谄	惂	形近	Noto Sans CJK 渲染 IoU
+谄	㡊	换偏旁	chise/ids @705448fa
+赭	䐗	形近	Noto Sans CJK 渲染 IoU
+赭	䚂	换偏旁	chise/ids @705448fa
+赭	䞑	换偏旁	chise/ids @705448fa
+遐	蕸	加偏旁	chise/ids @705448fa
+遐	㗇	谐音	Unihan 18.0.0 kMandarin
+遐	㘡	谐音	Unihan 18.0.0 kMandarin
+遛	飀	换偏旁	chise/ids @705448fa
+遛	飗	换偏旁	chise/ids @705448fa
+遛	㙀	谐音	Unihan 18.0.0 kMandarin
+邃	㒸	谐音	Unihan 18.0.0 kMandarin
+邃	㞸	谐音	Unihan 18.0.0 kMandarin
+邃	䢖	形近	Noto Sans CJK 渲染 IoU
+邋	㲱	换偏旁	chise/ids @705448fa
+邋	㕇	谐音	Unihan 18.0.0 kMandarin
+邋	㡴	谐音	Unihan 18.0.0 kMandarin
+阱	穽	异体	Unihan 18.0.0 kSemanticVariant
+阱	䧆	形近	Noto Sans CJK 渲染 IoU
+阱	㐩	换偏旁	chise/ids @705448fa
+阙	闕	异体	Unihan 18.0.0 kTraditionalVariant
+阙	缼	谐音	Unihan 18.0.0 kMandarin
+阙	蒛	谐音	Unihan 18.0.0 kMandarin
+雳	靂	异体	Unihan 18.0.0 kTraditionalVariant
+雳	霌	形近	Noto Sans CJK 渲染 IoU
+雳	苈	换偏旁	chise/ids @705448fa
+霆	䨟	形近	Noto Sans CJK 渲染 IoU
+霆	筳	换偏旁	chise/ids @705448fa
+霆	莛	换偏旁	chise/ids @705448fa
+鬓	鬢	异体	Unihan 18.0.0 kTraditionalVariant
+鬓	擯	谐音	Unihan 18.0.0 kMandarin
+鬓	殯	谐音	Unihan 18.0.0 kMandarin
+唷	啨	形近	Noto Sans CJK 渲染 IoU
+唷	淯	形近	Noto Sans CJK 渲染 IoU
+唷	㛩	换偏旁	chise/ids @705448fa
+喙	湪	形近	Noto Sans CJK 渲染 IoU
+喙	猭	形近	Noto Sans CJK 渲染 IoU
+喙	㑰	换偏旁	chise/ids @705448fa
+佞	俀	形近	Noto Sans CJK 渲染 IoU
+佞	㣷	谐音	Unihan 18.0.0 kMandarin
+佞	㿦	谐音	Unihan 18.0.0 kMandarin
+偕	瑎	形近	Noto Sans CJK 渲染 IoU
+偕	堦	形近	Noto Sans CJK 渲染 IoU
+偕	䃈	换偏旁	chise/ids @705448fa
+卦	啩	加偏旁	chise/ids @705448fa
+卦	掛	加偏旁	chise/ids @705448fa
+卦	坬	谐音	Unihan 18.0.0 kMandarin
+叱	㕾	加偏旁	chise/ids @705448fa
+叱	㖋	加偏旁	chise/ids @705448fa
+叱	㒆	谐音	Unihan 18.0.0 kMandarin
+拮	祮	形近	Noto Sans CJK 渲染 IoU
+拮	袺	形近	Noto Sans CJK 渲染 IoU
+拮	䂒	换偏旁	chise/ids @705448fa
