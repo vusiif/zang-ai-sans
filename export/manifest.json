@@ -1,6 +1,6 @@
 {
   "project": "zang-ai-sans",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "license": "GPL-3.0-or-later",
   "repository": "https://github.com/vusiif/zang-ai-sans",
   "style_layer_isolation": true,
@@ -20,21 +20,21 @@
       "name": "主词库（GB2312 一级字一对一）",
       "direction": "1->1",
       "entries": 3749,
-      "mappings": 7967,
+      "mappings": 7771,
       "tsv": {
         "path": "own_dictionary.tsv",
-        "bytes": 47259,
-        "sha256": "36a7fdbee037fc5e7d98385db00f304899f7b6d9884a093a7653ebfa544a11b3"
+        "bytes": 46475,
+        "sha256": "ace71a9bb6696463c616f13123f51796d20141a55bdd2273dde75f37f185e2be"
       },
       "sources": {
         "path": "own_dictionary_sources.tsv",
-        "bytes": 328145,
-        "sha256": "b40114f79f775e16d67e05690fb39ed3b1fbee42bf501cc9959251c1cb05840b"
+        "bytes": 320379,
+        "sha256": "c971127cf2bcf95b6dbe08e08169d760cc970411e13f013758896d59ba210a1a"
       },
       "json": {
         "path": "export/dictionary.json",
-        "bytes": 143871,
-        "sha256": "225096cc6eaa5683fc2d5fee3a179e219ba0b89635656240eee5ffebf26d0885"
+        "bytes": 141715,
+        "sha256": "46087a8d7aa463e043847b7117e996e22e5ffea5a904dd6b85b42a1b0ca8508c"
       },
       "notes": "核心交付；仅覆盖 GB2312 一级字，方向严格一级->生僻，Windows 默认字体可显示"
     },
@@ -43,21 +43,21 @@
       "name": "现代高频非一级字扩展词库",
       "direction": "1->1",
       "entries": 350,
-      "mappings": 1040,
+      "mappings": 1001,
       "tsv": {
         "path": "own_dictionary_ext.tsv",
-        "bytes": 5728,
-        "sha256": "0f270dbc9bf7299574845d4225d5c52248904078f96c100cf9e1f320e92670d1"
+        "bytes": 5572,
+        "sha256": "224e3a1bafa0c2f8914737af4aa992fd29d46ec8b308c224eb6f5cf4f920a2e9"
       },
       "sources": {
         "path": "own_dictionary_ext_sources.tsv",
-        "bytes": 41901,
-        "sha256": "08513b8f2e00b363334c8b277a406ab92f16daff1fbabe5f94859418985d6154"
+        "bytes": 40369,
+        "sha256": "a9e9ae1aca0912e247b0e938e97e2b9f9846a57858ab4e444c814124c270d7d6"
       },
       "json": {
         "path": "export/dictionary_ext.json",
-        "bytes": 16693,
-        "sha256": "41abde46c4c2f16059ad5ba56a90d6d3ccaac3bfe05cfec87f84d576e21c8408"
+        "bytes": 16264,
+        "sha256": "2f53d6f9c5b3ff7e5e3037cf9ac9d89128e1e424889364b16942c036a7c58574"
       },
       "notes": "补齐现代高频非一级简体字（如 嗯、囧、怼、喵、嗨、靓、飙 等）"
     },
@@ -204,14 +204,14 @@
       "name": "全词库分层反向索引（破译/还原专用）",
       "direction": "reverse_index",
       "stats": {
-        "single_keys": 11066,
+        "single_keys": 11059,
         "phrase_keys": 3855,
         "compound_keys": 38
       },
       "file": {
         "path": "export/reverse_index.json",
-        "bytes": 1122963,
-        "sha256": "2ece50d1e98dc773793ec88e6a6d2f9d9734f8deae75c1f83286e1ace4fae61e"
+        "bytes": 1111389,
+        "sha256": "fdbd7f2f2d549f1eb15173d85ac316f492410ab0963af599751f7a445be348e6"
       }
     },
     {
@@ -221,41 +221,41 @@
       "entries": 3749,
       "file": {
         "path": "export/opencc_dict.txt",
-        "bytes": 46860,
-        "sha256": "bb258609efc49257c2ba95a902a50276513a4207442c79d13ddc83390c719572"
+        "bytes": 46076,
+        "sha256": "7286d198c22a4960c96361eddef614b367940880271c9da34f537c5887003d7c"
       }
     },
     {
       "id": "rime",
       "name": "Rime 输入法词典",
       "direction": "ime",
-      "entries": 8153,
+      "entries": 7951,
       "file": {
         "path": "export/zang_ai_sans.dict.yaml",
-        "bytes": 90710,
-        "sha256": "d6b36594af2fb9ff28bc3dc3e450c6a75fe4da1609119efd983f3c808a348714"
+        "bytes": 88466,
+        "sha256": "2100fc9be38d6893499d9f382bb52fc2f8fed95f6dcc38b9440b3ec87911b0cf"
       }
     },
     {
       "id": "sogou",
       "name": "搜狗拼音自定义短语",
       "direction": "ime",
-      "entries": 7924,
+      "entries": 7759,
       "file": {
         "path": "export/sogou_phrases.ini",
-        "bytes": 80311,
-        "sha256": "4d0235cd9bea06ce36af5523568cb92251c147df00b32fe56f5024942dded5b3"
+        "bytes": 78644,
+        "sha256": "73167574b55fa0b02334acc22ed2b86ecfe67f6b7c65c60246772255af8598ed"
       }
     },
     {
       "id": "baidu",
       "name": "百度输入法自定义短语",
       "direction": "ime",
-      "entries": 7924,
+      "entries": 7759,
       "file": {
         "path": "export/baidu_phrases.txt",
-        "bytes": 80314,
-        "sha256": "61d4b72d50cbd84e18f1ea6a3541ba1f2a0e64a2fc234fdcd9a199eaf33a2c10"
+        "bytes": 78647,
+        "sha256": "7edf05c8b122ba4ca5bc169e961d502fe50cd5b1d3ad9c8b7ac2da94bd60c76c"
       }
     },
     {
@@ -264,8 +264,8 @@
       "direction": "tool",
       "file": {
         "path": "export/preview.html",
-        "bytes": 242255,
-        "sha256": "eee1d41474e1979e3254a07099a644d1bdd8de6a969cc7c3f4fa7311ef5c30e8"
+        "bytes": 241079,
+        "sha256": "b833d1008e9e97ff794b87494e11612eacf8c3f3243e5c12095354c8eef23bb4"
       }
     }
   ]
