@@ -90,7 +90,15 @@ class IdsIndex:
 
     def swap_radical(self, ch: str) -> dict[str, int]:
         """换偏旁：结构相同、恰有一位不同的合体字 -> 叶子数。"""
-        out: dict[str, int] = {}
+        return {y: n for y, (n, _core) in self.swap_radical_scored(ch).items()}
+
+    def swap_radical_scored(self, ch: str) -> dict[str, tuple[int, bool]]:
+        """换偏旁：返回 {合体字: (叶子数, 是否保留更稀有核心部件)}。
+
+        通过部件在 IDS 中的出现频次区分“换形旁保声旁/主体”（core_kept=True）
+        与“保大众偏旁换主体”（core_kept=False），优先把前者排在前面。
+        """
+        out: dict[str, tuple[int, bool]] = {}
         for ids in self.ids_of.get(ch, ()):
             leaves = _leaves(ids)
             n = len(leaves)
@@ -98,8 +106,18 @@ class IdsIndex:
                 continue
             op = ids[0]
             for i in range(n):
-                key = (op, n, i, tuple(leaves[j] for j in range(n) if j != i))
+                dropped = leaves[i]
+                kept = tuple(leaves[j] for j in range(n) if j != i)
+                dropped_freq = len(self.contains.get(dropped, ()))
+                kept_min_freq = min(len(self.contains.get(k, ())) for k in kept)
+                core_kept = kept_min_freq < dropped_freq
+                key = (op, n, i, kept)
                 for y in self.swap.get(key, ()):
-                    if y != ch and (y not in out or n < out[y]):
-                        out[y] = n
+                    if y == ch:
+                        continue
+                    prev = out.get(y)
+                    if prev is None or (core_kept and not prev[1]) or (
+                        core_kept == prev[1] and n < prev[0]
+                    ):
+                        out[y] = (n, core_kept)
         return out

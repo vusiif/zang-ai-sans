@@ -32,6 +32,7 @@ DIM_GENERATORS = {
     "homophone": dim_homophone.generate,
     "ids": dim_ids.generate,
     "visual": dim_visual.generate,
+    "symbols": dim_visual.generate_symbols,
     "hangul": dim_visual.generate_hangul,
 }
 DIM_FILES = {
@@ -39,6 +40,7 @@ DIM_FILES = {
     "homophone": "homophones.tsv",
     "ids": "ids.tsv",
     "visual": "visual.tsv",
+    "symbols": "visual_symbols.tsv",
     "hangul": "visual_hangul.tsv",
 }
 PROV_IDS = {
@@ -46,6 +48,7 @@ PROV_IDS = {
     "homophone": ("unihan",),
     "ids": ("ids",),
     "visual": ("noto-font",),
+    "symbols": ("noto-font",),
     "hangul": ("noto-font",),
 }
 
@@ -87,8 +90,8 @@ def _write_char_freq(readings: dict) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser(description="生成四维火星文候选池")
     ap.add_argument("--dims", default=",".join(DIM_GENERATORS),
-                    help="逗号分隔: variants,homophone,ids,visual,hangul")
-    ap.add_argument("--top", type=int, default=10, help="每字最多候选数")
+                    help="逗号分隔: variants,homophone,ids,visual,symbols,hangul")
+    ap.add_argument("--top", type=int, default=20, help="每字最多候选数")
     args = ap.parse_args()
     dims = [d.strip() for d in args.dims.split(",") if d.strip()]
     unknown = set(dims) - set(DIM_GENERATORS)
@@ -105,6 +108,7 @@ def main() -> None:
         unihan_ver=m.group(0) if m else "?",
         ids_ref=prov["ids"]["version"].split()[-1][:8],
         visual=None,
+        symbols=None,
         hangul=None,
     )
 
@@ -126,13 +130,18 @@ def main() -> None:
     if "ids" in dims:
         print("loading: chise IDS index …")
         ctx.ids = IdsIndex.load()
-    if "visual" in dims or "hangul" in dims:
+    if "visual" in dims or "symbols" in dims or "hangul" in dims:
         font_cmap = _font_cmap(render.find_font())
         if "visual" in dims:
             print("loading: font cmap + glyph pool（首次渲染较慢）…")
             pool = dim_visual.build_pool(font_cmap)
             print(f"    visual pool: {len(pool)} chars")
             ctx.visual = render.VisualEngine(pool)
+        if "symbols" in dims:
+            print("loading: symbol glyph pool …")
+            spool = dim_visual.build_symbol_pool(font_cmap)
+            print(f"    symbol pool: {len(spool)} chars")
+            ctx.symbols = render.VisualEngine(spool, soft=True)
         if "hangul" in dims:
             print("loading: hangul pool …")
             hpool = dim_visual.build_hangul_pool(font_cmap)

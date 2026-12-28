@@ -69,10 +69,27 @@ def glyph_bits(ch: str, font) -> np.ndarray | None:
     return np.packbits(binary.reshape(-1))
 
 
-class VisualEngine:
-    """候选池位图 + 暴力 IoU 检索。"""
+def _dilate_bits(bits: np.ndarray, radius: int = 2) -> np.ndarray:
+    """对打包位图 (..., 512) 做半径 radius 的方形膨胀，再打包回 (..., 512)。"""
+    single = bits.ndim == 1
+    arr = bits[None, :] if single else bits
+    grid = np.unpackbits(arr, axis=1).reshape(-1, TARGET, TARGET).astype(bool)
+    out = np.zeros_like(grid)
+    for dy in range(-radius, radius + 1):
+        y_src = slice(max(0, -dy), TARGET - max(0, dy))
+        y_dst = slice(max(0, dy), TARGET - max(0, -dy))
+        for dx in range(-radius, radius + 1):
+            x_src = slice(max(0, -dx), TARGET - max(0, dx))
+            x_dst = slice(max(0, dx), TARGET - max(0, -dx))
+            out[:, y_dst, x_dst] |= grid[:, y_src, x_src]
+    packed = np.packbits(out.reshape(arr.shape[0], -1), axis=1)
+    return packed[0] if single else packed
 
-    def __init__(self, pool_cps: list[str]) -> None:
+
+class VisualEngine:
+    """候选池位图 + 暴力 IoU / 软覆盖度检索。"""
+
+    def __init__(self, pool_cps: list[str], *, soft: bool = False) -> None:
         from PIL import ImageFont
 
         self.font_path = find_font()
@@ -80,7 +97,10 @@ class VisualEngine:
         self.pool_cps = pool_cps
         self.bits = _load_pool(pool_cps, self.font_path, self.font)  # (N,512) 打包位
         self.pops = _POP8[self.bits].sum(axis=1)                     # (N,) 墨迹位数
-        self.valid = self.pops > 0
+        fill_ratio = self.pops / float(TARGET * TARGET)
+        # 软匹配剔除实心块/实心圆点（放大后占空比 > 0.68）以免干扰结构匹配
+        self.valid = (self.pops > 0) & ((not soft) | (fill_ratio <= 0.68))
+        self.dilated = _dilate_bits(self.bits, radius=2) if soft else None
 
     def top(self, ch: str, k: int) -> list[tuple[str, float]]:
         q = glyph_bits(ch, self.font)
@@ -97,21 +117,56 @@ class VisualEngine:
         idx = idx[np.argsort(-iou[idx], kind="stable")]
         return [(self.pool_cps[i], float(iou[i])) for i in idx]
 
+    def top_soft(self, ch: str, k: int) -> list[tuple[str, float]]:
+        """对称膨胀覆盖度（容忍跨语种符号 2px 笔画偏移/粗细差异），完全确定性。"""
+        if self.dilated is None:
+            self.dilated = _dilate_bits(self.bits, radius=2)
+        q = glyph_bits(ch, self.font)
+        if q is None:
+            return []
+        q_pop = float(_POP8[q].sum())
+        if q_pop <= 0:
+            return []
+        q_dil = _dilate_bits(q, radius=2)
+        # 精确 IoU + 对称 2px 膨胀覆盖率（类 Chamfer / 软 F1）
+        exact_inter = _POP8[np.bitwise_and(self.bits, q)].sum(axis=1)
+        union = q_pop + self.pops - exact_inter
+        iou = np.where(union > 0, exact_inter / np.maximum(union, 1.0), 0.0)
+        cov_q = _POP8[np.bitwise_and(self.dilated, q)].sum(axis=1) / q_pop
+        cov_p = np.where(
+            self.valid,
+            _POP8[np.bitwise_and(self.bits, q_dil)].sum(axis=1) / np.maximum(self.pops, 1.0),
+            0.0,
+        )
+        soft_f1 = np.where(
+            (cov_q + cov_p) > 0,
+            2.0 * cov_q * cov_p / np.maximum(cov_q + cov_p, 1e-9),
+            0.0,
+        )
+        score = np.where(self.valid, 0.70 * soft_f1 + 0.30 * iou, 0.0)
+        k = min(k, len(self.pool_cps))
+        idx = np.argpartition(score, -k)[-k:]
+        idx = idx[np.argsort(-score[idx], kind="stable")]
+        return [(self.pool_cps[i], float(score[i])) for i in idx]
+
 
 def _load_pool(cps: list[str], font_path: Path, font) -> np.ndarray:
-    """批量渲染候选池（磁盘缓存，键含字体摘要与参数）。"""
+    """批量渲染候选池（磁盘缓存，键含字体摘要、参数与池内容摘要）。"""
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    key = f"{font_sha12(font_path)}_{SIZE}_{TARGET}_{THRESHOLD}"
-    cache = CACHE_DIR / f"glyphs_{key}.npz"
+    base_key = f"{font_sha12(font_path)}_{SIZE}_{TARGET}_{THRESHOLD}"
+    pool_hash = hashlib.sha256("".join(cps).encode("utf-8")).hexdigest()[:8]
+    cache = CACHE_DIR / f"glyphs_{base_key}_{len(cps)}_{pool_hash}.npz"
+    legacy_cache = CACHE_DIR / f"glyphs_{base_key}.npz"
     want = np.asarray(cps)
-    if cache.exists():
-        try:
-            data = np.load(cache, allow_pickle=False)
-            saved = data["cps"]
-            if saved.shape == want.shape and (saved == want).all():
-                return data["bits"]
-        except Exception:  # noqa: BLE001 - 缓存损坏则重渲染
-            pass
+    for cand_cache in (cache, legacy_cache):
+        if cand_cache.exists():
+            try:
+                data = np.load(cand_cache, allow_pickle=False)
+                saved = data["cps"]
+                if saved.shape == want.shape and (saved == want).all():
+                    return data["bits"]
+            except Exception:  # noqa: BLE001 - 缓存损坏则重渲染
+                pass
     rows: list[np.ndarray] = []
     for i, ch in enumerate(cps):
         bits = glyph_bits(ch, font)
