@@ -1,0 +1,272 @@
+{
+  "project": "zang-ai-sans",
+  "version": "1.4.0",
+  "license": "GPL-3.0-or-later",
+  "repository": "https://github.com/vusiif/zang-ai-sans",
+  "style_layer_isolation": true,
+  "provenance": {
+    "path": "data/provenance.json",
+    "bytes": 5360,
+    "sha256": "7af18f13575730f6cad58a6f5a1aa195471bd1d84b0dbccac3dda59003330bd3"
+  },
+  "notice": {
+    "path": "NOTICE.txt",
+    "bytes": 5245,
+    "sha256": "5b1b95b93c1ead41e2bb9bf70245f5084fe05c0bbed249eae0edc1827fd08b38"
+  },
+  "dictionaries": [
+    {
+      "id": "main",
+      "name": "主词库（GB2312 一级字一对一）",
+      "direction": "1->1",
+      "entries": 3749,
+      "mappings": 8064,
+      "tsv": {
+        "path": "own_dictionary.tsv",
+        "bytes": 47647,
+        "sha256": "9ab51c6e7f3d1f365da9eca30329f2ae82be7014a8a0e59a8ba5e9b7c1358cd2"
+      },
+      "sources": {
+        "path": "own_dictionary_sources.tsv",
+        "bytes": 331907,
+        "sha256": "f6114bbbf2e6dd2e2d2c608525da45345c381c82c4af6e80125045032dda4dba"
+      },
+      "json": {
+        "path": "export/dictionary.json",
+        "bytes": 144938,
+        "sha256": "3512d837a9b8a5276181d5e52edaec74af7fe0eb37917c882a5dbbd13b4d977c"
+      },
+      "notes": "核心交付；仅覆盖 GB2312 一级字，方向严格一级->生僻，Windows 默认字体可显示"
+    },
+    {
+      "id": "ext",
+      "name": "现代高频非一级字扩展词库",
+      "direction": "1->1",
+      "entries": 350,
+      "mappings": 1043,
+      "tsv": {
+        "path": "own_dictionary_ext.tsv",
+        "bytes": 5740,
+        "sha256": "8651b14e504673053a51fa14282ceb1fb54b85a1f11bc37c401dcff7aecbc59d"
+      },
+      "sources": {
+        "path": "own_dictionary_ext_sources.tsv",
+        "bytes": 42017,
+        "sha256": "75e1f3983ede562898409d802d24c32de76ebb95eba47345baac24e8f28f59cd"
+      },
+      "json": {
+        "path": "export/dictionary_ext.json",
+        "bytes": 13940,
+        "sha256": "90e9e4f6ea4e33887f331dc38d93f238556b6b841ec37fa5b25060cf9e8eca50"
+      },
+      "notes": "补齐现代高频非一级简体字（如 嗯、囧、怼、喵、嗨、靓、飙 等）"
+    },
+    {
+      "id": "wide_variants",
+      "name": "宽召回官方异体 / 部首 / 兼容字对照表",
+      "direction": "wide_recall",
+      "entries": 2286,
+      "tsv": {
+        "path": "wide_variants.tsv",
+        "bytes": 119046,
+        "sha256": "42f9e5dabac05de6982cabf042bafe174dc03c0d7406d307f59f75e8c52918be"
+      },
+      "json": {
+        "path": "export/wide_variants.json",
+        "bytes": 66648,
+        "sha256": "e3398ffe87a8c51611e46e134bb4ecf1e80f0d0956c034e714d5d8543e5dda30"
+      },
+      "notes": "专供下游破译还原提升召回；仅含 Unihan 变体、confusables 与 Unicode NFKC 部首/兼容等价"
+    },
+    {
+      "id": "hangul",
+      "name": "韩文谚文形近词库",
+      "direction": "1->1",
+      "entries": 1601,
+      "tsv": {
+        "path": "hangul_dictionary.tsv",
+        "bytes": 64719,
+        "sha256": "174ae8d840a535b59f3af01714f01b7b308f6cfb8a5718eaceefc78a30cea99c"
+      },
+      "json": {
+        "path": "export/hangul_dictionary.json",
+        "bytes": 51078,
+        "sha256": "1548be6d90a181ebd495b148e5f24fff609be7abab6f1b8c44dfce5fcf7c8085"
+      },
+      "notes": "Noto Sans CJK IoU>=0.40；需韩文字体回退环境（浏览器/移动端/Malgun Gothic）"
+    },
+    {
+      "id": "split",
+      "name": "分级拆字词库（CHISE IDS）",
+      "direction": "1->N",
+      "entries": 2562,
+      "tsv": {
+        "path": "split_dictionary.tsv",
+        "bytes": 122339,
+        "sha256": "c3ebc726715e818f750086dd9604d778318bf05c766fd45020244b7c417e87c6"
+      },
+      "json": {
+        "path": "export/split_dictionary.json",
+        "bytes": 53852,
+        "sha256": "41e508f0e0e44e118649681f9151cfc48d5aa51f1fb2f36184b919f9dc470792"
+      },
+      "notes": "pure（纯一级独立字，如 好->女子）与 radical（含可读偏旁，如 休->亻木）两级"
+    },
+    {
+      "id": "compound",
+      "name": "合字词库（CHISE IDS）",
+      "direction": "N->1",
+      "entries": 38,
+      "tsv": {
+        "path": "compound_dictionary.tsv",
+        "bytes": 2194,
+        "sha256": "dde5fb57cceea11ec8397cde401341b0a97a347f6f8ac156170a4064e8d336ea"
+      },
+      "json": {
+        "path": "export/compound_dictionary.json",
+        "bytes": 764,
+        "sha256": "79fb6feed1d8252874d74406e9c9c496d5f3a6d4780ef30332b8c00be3af75c3"
+      },
+      "notes": "2~3 字合并为单合体字（如 不好->孬、不要->嫑、不用->甭、火火火->焱）"
+    },
+    {
+      "id": "kana",
+      "name": "和风假名风格词库",
+      "direction": "1->1",
+      "entries": 66,
+      "tsv": {
+        "path": "kana_dictionary.tsv",
+        "bytes": 4842,
+        "sha256": "f068151a5e915fd370054debcd3c29911a2864e4ac40f5ad742c3c7be7047ebc"
+      },
+      "json": {
+        "path": "export/kana_dictionary.json",
+        "bytes": 2604,
+        "sha256": "e1f974a6dee2ab53689f063e89483a9831246e327240633664d10eac60f338c8"
+      },
+      "notes": "日语助词直通（的->の）、草书借形（好->ぬ）与万叶假名正统字源"
+    },
+    {
+      "id": "emoji",
+      "name": "象形 Emoji 词库（Unicode CLDR）",
+      "direction": "phrase+1->emoji",
+      "entries": 854,
+      "tsv": {
+        "path": "emoji_dictionary.tsv",
+        "bytes": 39530,
+        "sha256": "337387e0a6c2a9716f391f75a10905a467dda79c0d9e90e69002ff9d9fe89547"
+      },
+      "json": {
+        "path": "export/emoji_dictionary.json",
+        "bytes": 32051,
+        "sha256": "09c85052f167b1a0cf763a27d4cada84960add388e29cc4b5778de0b2fd12280"
+      },
+      "notes": "基于 Unicode CLDR zh.xml 官方中文标注，叠词如 星星->⭐⭐"
+    },
+    {
+      "id": "pun",
+      "name": "谐音梗 / 中英空耳 / 数字密码词库",
+      "direction": "phrase+1->pun",
+      "entries": 565,
+      "tsv": {
+        "path": "pun_dictionary.tsv",
+        "bytes": 38357,
+        "sha256": "60501a354cab30f433f9083152e20a529493bb84c4144f5785a17c5351294392"
+      },
+      "json": {
+        "path": "export/pun_dictionary.json",
+        "bytes": 20928,
+        "sha256": "4c0985b1096ed9a8fbee072b1fd90095845acc525e10e145ecffe2a4aeede107"
+      },
+      "notes": "含中英空耳（大步流星->W星、看看你的->cancanneed）、口语谐音、数字密码与 Unihan 单字音译"
+    },
+    {
+      "id": "abbrev",
+      "name": "拼音首字母黑话缩写词库",
+      "direction": "phrase+1->initial",
+      "entries": 80,
+      "tsv": {
+        "path": "abbrev_dictionary.tsv",
+        "bytes": 6171,
+        "sha256": "482a55e7fbd3856c72d9959f5e48d4cb7ce6f97818d72433c556745ce7b6bf33"
+      },
+      "json": {
+        "path": "export/abbrev_dictionary.json",
+        "bytes": 62088,
+        "sha256": "4ff7d666c2edb02a8eb08ab3b35c7e1167c43044169c977db15ea243012247f7"
+      },
+      "notes": "Unihan 核验词组缩写（笑死我了->xswl、永远的神->yyds）+ 全量 3755 一级字首字母表"
+    }
+  ],
+  "exports": [
+    {
+      "id": "reverse_index",
+      "name": "全词库分层反向索引（破译/还原专用）",
+      "direction": "reverse_index",
+      "stats": {
+        "single_keys": 11021,
+        "phrase_keys": 3855,
+        "compound_keys": 38
+      },
+      "file": {
+        "path": "export/reverse_index.json",
+        "bytes": 1127662,
+        "sha256": "60eb939ecc6d8b6bd3fd387309a65511132064f6f1449eabda678a4d311add97"
+      }
+    },
+    {
+      "id": "opencc",
+      "name": "OpenCC 文本词典",
+      "direction": "ime",
+      "entries": 3749,
+      "file": {
+        "path": "export/opencc_dict.txt",
+        "bytes": 47248,
+        "sha256": "205382258e423e0c14d83b46fc42ce4a65c5b33354a113064209fd33dca3d21c"
+      }
+    },
+    {
+      "id": "rime",
+      "name": "Rime 输入法词典",
+      "direction": "ime",
+      "entries": 8257,
+      "file": {
+        "path": "export/zang_ai_sans.dict.yaml",
+        "bytes": 91850,
+        "sha256": "f916262a635d5465010d5868efad475d119a4624a20e33502aba790fc5e4989b"
+      }
+    },
+    {
+      "id": "sogou",
+      "name": "搜狗拼音自定义短语",
+      "direction": "ime",
+      "entries": 8020,
+      "file": {
+        "path": "export/sogou_phrases.ini",
+        "bytes": 81264,
+        "sha256": "f5eda14a4a9fc2781452593cf87aab0e71cb648008d206e5728ba4edf2e7d946"
+      }
+    },
+    {
+      "id": "baidu",
+      "name": "百度输入法自定义短语",
+      "direction": "ime",
+      "entries": 8020,
+      "file": {
+        "path": "export/baidu_phrases.txt",
+        "bytes": 81267,
+        "sha256": "92d33090e02d8996580ab42f81267a94cac6196e0bf21966c1caf92e0777fbd0"
+      }
+    },
+    {
+      "id": "preview",
+      "name": "纯本地离线 HTML 交互工坊",
+      "direction": "tool",
+      "file": {
+        "path": "export/preview.html",
+        "bytes": 242837,
+        "sha256": "fb34a5d9cd4e562ea721e5ad3c8410b06ebd05b4e915b767c75a7cfcf9840c9d"
+      }
+    }
+  ]
+}
