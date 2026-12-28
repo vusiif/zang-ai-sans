@@ -31,3 +31,20 @@ jobs:
 
       - name: Check export consistency
         run: python scripts/check_exports.py
+
+      - name: Validate split dictionary
+        run: python scripts/validate_split.py
+
+      - name: Validate compound dictionary
+        run: python scripts/validate_compound.py
+
+      - name: Validate emoji dictionary
+        run: python scripts/validate_emoji.py
+
+      - name: Validate kana dictionary
+        run: python scripts/validate_kana.py
+
+      - name: Smoke test converter CLI
+        run: |
+          python scripts/convert.py "不要说不好，好想和你一起看星星，慢慢走也好啊" --preset zang_ai_full
+          python scripts/convert.py "世界这么大，我想和你天天看看月亮和樱花呢" --preset wafuu_kana

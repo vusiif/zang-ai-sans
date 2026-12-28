@@ -2,6 +2,24 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/) 与 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 规范。
 
+## [1.2.0] - 2026-12-28
+
+多样化火星文生态大版本：建立**风格层隔离、互不冲突**的多层扩展架构，新增拆字、合字、和风假名 & 叠字 `々`、Unicode CLDR 象形 Emoji、字符花纹装饰引擎与纯本地零外链 HTML 组合工坊，同时修复单字主词库中 `好 → 孬` 的语义反转问题并从管线源头加装护栏。
+
+### Added
+
+- **分级拆字词库（1 → 2~3 字）**：新增 `pipeline/build_split.py`、`scripts/validate_split.py`、`split_dictionary.tsv` 与 `export/split_dictionary.json`（基于 CHISE IDS，共 **2562 条**，含 **1175 条**纯一级独立成字如 `好→女子`、`明→日月`、`想→相心` 及 **1387 条**可读偏旁拆字如 `他→亻也`、`说→讠兑`）。
+- **合字词库（2~3 字 → 1 个合体字）**：新增 `pipeline/build_compound.py`、`scripts/validate_compound.py`、`compound_dictionary.tsv` 与 `export/compound_dictionary.json`（基于 CHISE IDS 结构核验，共 **38 条**，如 `不好→孬`、`不要→嫑`、`不用→甭`、`不大→奀`、`不正→歪`、`明白→㿢`、`火火火→焱`）。
+- **和风假名风格层 & 叠字 `々`**：新增 `pipeline/build_kana.py`、`scripts/validate_kana.py`、`kana_dictionary.tsv` 与 `export/kana_dictionary.json`（共 **66 条**：9 条日语助词直通如 `的→の`/`也→も`/`吗→か`/`呢→ね`、1 条草书视觉借形 `好→ぬ`、56 条万叶假名正统字源），并支持动态和风叠字 `々`（如 `慢慢→慢々`、`天天→天々`）。不同风格层彼此独立，允许跨层重叠而不构成冲突。
+- **象形 Emoji 词库（Unicode CLDR 官方标注）**：在 `scripts/download_data.py` 接入 `unicode-org/cldr` 官方 `zh.xml`（记录 SHA-256 至 `data/provenance.json` 与 `NOTICE.txt`），新增 `pipeline/build_emoji.py`、`scripts/validate_emoji.py`、`emoji_dictionary.tsv` 与 `export/emoji_dictionary.json`（共 **854 条**：**762 条**词组如 `星星→⭐⭐`、`月亮→🌙`、`樱花→🌸` 与 **92 条**具象单字）。
+- **Unicode 字符花纹装饰引擎与组合 CLI**：新增 `pipeline/decorations.py` 与 `scripts/convert.py`，提供 **15 种**经 Windows 系统字体实测的字符花纹（菊花 `U+0489`、光环、删线、斜杠、双线、波浪、顶星芒、泡泡、闪电、菱形/圆圈/方框套字、轻/中度可控故障）、**10 种**饰框、**6 种**字间点缀与 **8 套**一键组合预设；花纹自动跳过彩色 Emoji 防止渲染错位。
+- **纯本地离线 HTML 交互工坊**：新增 `scripts/build_preview.py` → `export/preview.html`（单文件零外链），支持全部风格层实时叠加、字体栈切换、逐字溯源查看与一键复制。
+
+### Fixed
+
+- **修复单字词库 `好 → 孬` 语义反转 Bug**：在 `pipeline/dim_ids.py` 新增否定部件（`不/无/無/非/勿/莫`）防反转过滤，避免“否定字 + 原字”合体字再进入单字加偏旁候选池；将 `own_dictionary.tsv` 中 `好` 修正为 `恏 䒵 㚥`（全部 100% 独占零歧义，`不好 → 孬` 归入合字词库），同步更新来源表与 OpenCC / JSON / Rime（`version: "1.2"`）导出。
+- **扩展 CI 自动化校验**：`.github/workflows/ci.yml` 新增拆字、合字、Emoji、和风假名词库校验及多预设 CLI 冒烟测试。
+
 ## [1.1.0] - 2026-12-28
 
 质量二审版本：优化换偏旁与符号视觉候选池，一级字覆盖率提升至 **99.84%**（3749 / 3755），大幅补齐单写法字并升级 Top200 高频字跨语种借形符号，同时保持唯一还原率稳中有升。

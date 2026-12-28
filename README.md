@@ -19,17 +19,18 @@
 
 ---
 
-## 词库指标（v1.1.0）
+## 词库指标（v1.2.0）
 
 | 指标 | 数值 |
 | :--- | :--- |
 | 覆盖原字 | **3749 / 3755**（GB2312 一级字，覆盖率 99.84%，跳过 6 字） |
-| 写法总数 / 去重种类 | **8064 / 7314** |
+| 写法总数 / 去重种类 | **8064 / 7315** |
 | 每字写法数 | 1 个：96 ｜ 2 个：2991 ｜ 3 个：662 |
-| 写法复用控制 | 独占：6623 ｜ 2 字共用：632 ｜ 3 字共用：59 ｜ **>3：0** |
+| 写法复用控制 | 独占：6624 ｜ 2 字共用：633 ｜ 3 字共用：58 ｜ **>3：0** |
 | 写法级唯一还原率 | **90.55%**（歧义率 9.45%；字频加权首选 94.18%） |
-| 来源类型（按写法） | 形近 2825 / 异体 2017 / 加偏旁 1678 / 换偏旁 800 / 谐音 744 |
-| 生僻分级（按种类） | GB2312 区外 6445 / 二级字 869 / **一级字 0** |
+| 来源类型（按写法） | 形近 2824 / 异体 2017 / 加偏旁 1679 / 换偏旁 800 / 谐音 744 |
+| 生僻分级（按种类） | GB2312 区外 6447 / 二级字 868 / **一级字 0** |
+| 独立风格扩展层（互不冲突） | 拆字 **2562** 条 ｜ 合字 **38** 条 ｜ 和风假名 **66** 条 + 叠字 `々` ｜ 象形 Emoji **854** 条 ｜ 实测花纹 **15** 种 |
 
 ---
 
@@ -42,6 +43,17 @@
 | [`export/opencc_dict.txt`](export/opencc_dict.txt) | **OpenCC 文本词典**（无注释，与主词库逐行一致） | 3749 行 |
 | [`export/dictionary.json`](export/dictionary.json) | **JSON 映射表**（`{"原字": ["写法1", ...]}`，UTF-8 原文） | 3749 键 |
 | [`export/zang_ai_sans.dict.yaml`](export/zang_ai_sans.dict.yaml) | **Rime 输入法词典**（原字无调拼音 + 推荐度权重，支持多音字） | 8257 条目 |
+| [`split_dictionary.tsv`](split_dictionary.tsv) | **分级拆字词库**（1 → 2~3 字，独立于单字主词库，基于 CHISE IDS） | 2562 条（1175 纯字 + 1387 偏旁） |
+| [`export/split_dictionary.json`](export/split_dictionary.json) | **拆字 JSON 映射**（`{"pure": ..., "radical": ...}`） | 2562 键 |
+| [`compound_dictionary.tsv`](compound_dictionary.tsv) | **合字词库**（2~3 字 → 1 个合体字，如 `不好→孬`、`不要→嫑`、`不用→甭`） | 38 条 |
+| [`export/compound_dictionary.json`](export/compound_dictionary.json) | **合字 JSON 映射**（`{"不好": "孬", ...}`） | 38 键 |
+| [`kana_dictionary.tsv`](kana_dictionary.tsv) | **和风假名风格词库**（日语助词如 `的→の`、草书借形如 `好→ぬ`、万叶假名字源） | 66 条（9 助词 + 1 草书 + 56 字源） |
+| [`export/kana_dictionary.json`](export/kana_dictionary.json) | **和风假名 JSON 映射**（`{"particle": ..., "cursive": ..., "etymology": ...}`） | 66 键 |
+| [`emoji_dictionary.tsv`](emoji_dictionary.tsv) | **象形 Emoji 词库**（基于 Unicode CLDR 官方中文标注，如 `星星→⭐⭐`、`月亮→🌙`） | 854 条（762 词组 + 92 单字） |
+| [`export/emoji_dictionary.json`](export/emoji_dictionary.json) | **象形 Emoji JSON 映射**（`{"phrase": ..., "char": ...}`） | 854 键 |
+| [`export/preview.html`](export/preview.html) | **本地单文件交互预览工坊**（零外链，支持六大风格层实时自由组合） | 单文件离线 HTML |
+
+> **风格层隔离原则**：单字主词库、拆字、合字、和风假名、象形 Emoji 与花纹各自属于独立风格层；不同风格层允许包含相同的目标字符或覆盖同一原字，互不构成冲突，按需自由组合开启。
 
 ### 快速使用示例
 
@@ -64,6 +76,21 @@ print(converted)  # 㧴咊伱說
 **Rime（中州韵 / 小狼毫 / 鼠须管）**
 
 将 `export/zang_ai_sans.dict.yaml` 放入 Rime 用户目录，在自定义方案或词库配置中通过 `import_tables` 引入 `zang_ai_sans`，重新部署即可。
+
+**多样化组合转换（单字 + 拆字/合字 + 和风假名 & 々 + 象形 Emoji + Unicode 花纹）**
+
+```bash
+# 查看全部花纹、饰框与 8 套一键组合预设
+python scripts/convert.py --list-presets
+
+# 纯正葬爱（合字 + Emoji 星星→⭐⭐ + 和风助词 + 拆字 + 单字 + 菊花花纹）
+python scripts/convert.py "不要说不好，好想和你一起看星星，慢慢走也好啊" --preset zang_ai_full
+
+# 和风假名（の / ぬ / 万叶假名字源 + 叠字々 + Emoji）
+python scripts/convert.py "世界这么大，我想和你天天看看月亮和樱花呢" --preset wafuu_kana
+```
+
+也可以直接用浏览器打开 [`export/preview.html`](export/preview.html)（纯本地离线单文件），实时调节全部风格层、15 种实测花纹与饰框并一键复制结果。
 
 ---
 
@@ -88,6 +115,10 @@ print(converted)  # 㧴咊伱說
 ```bash
 python scripts/validate_dictionary.py own_dictionary.tsv --sources own_dictionary_sources.tsv
 python scripts/check_exports.py
+python scripts/validate_split.py
+python scripts/validate_compound.py
+python scripts/validate_emoji.py
+python scripts/validate_kana.py
 python scripts/reversibility_report.py
 ```
 
