@@ -1,5 +1,7 @@
 # 火星文字库（zang-ai-sans）进度记录
 
+> **归档说明**：本文档记录 `v1.0.0` 初版精筛过程与历史统计；最新词库规模、还原率与版本变更请以 [`README.md`](README.md)、[`HANDOVER.md`](HANDOVER.md) 与 [`CHANGELOG.md`](CHANGELOG.md) 为准。
+
 ## ✅ 主词库已完成（2026-12-27）
 
 **`own_dictionary.tsv` 最终条数：3689 条**（3755 个一级字覆盖 3689，跳过 66），写法总数 7434。
