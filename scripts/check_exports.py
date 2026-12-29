@@ -27,6 +27,8 @@ def read_utf8_no_bom(path: Path, errors: list[str]) -> str | None:
     raw = path.read_bytes()
     if raw.startswith(b"\xef\xbb\xbf"):
         errors.append(f"文件带 UTF-8 BOM: {path.relative_to(ROOT)}")
+    if b"\r" in raw:
+        errors.append(f"文件含 CR/CRLF 换行（要求纯 LF）: {path.relative_to(ROOT)}")
     try:
         return raw.decode("utf-8")
     except UnicodeDecodeError as exc:

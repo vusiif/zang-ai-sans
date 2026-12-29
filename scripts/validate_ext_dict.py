@@ -20,7 +20,9 @@ from pipeline.rarity import (  # noqa: E402
     SEMANTIC_INVERSION_PAIRS,
     homoglyph_orig_collision,
     is_homoglyph,
+    is_l2_order_valid,
     is_nfc_stable,
+    is_noto_missing,
     is_vulgar,
     load_top_freq_origs,
     other_orig_trad_targets,
@@ -96,6 +98,8 @@ def main() -> int:
                 errors.append(f"L{n}: duplicate orig {orig}")
             if not 1 <= len(ws) <= 3 or len(set(ws)) != len(ws):
                 errors.append(f"L{n}: {orig}: need 1-3 unique writings")
+            if not is_l2_order_valid(ws):
+                errors.append(f"L{n}: {orig}: level-2 writing precedes GB2312-outside writing: {' '.join(ws)}")
             for w in ws:
                 if len(w) != 1:
                     errors.append(f"L{n}: {orig}: writing not single char: {w!r}")
@@ -104,6 +108,8 @@ def main() -> int:
                     errors.append(f"L{n}: {orig}: homoglyph or equals orig: {w}")
                 if is_vulgar(w):
                     errors.append(f"L{n}: {orig}: vulgar char blacklisted: {w}")
+                if is_noto_missing(w):
+                    errors.append(f"L{n}: {orig}: missing glyph in Noto Sans CJK: {w} (U+{ord(w):04X})")
                 if not is_nfc_stable(w):
                     errors.append(f"L{n}: {orig}: non-NFC writing: {w}")
                 if (orig, w) in SEMANTIC_INVERSION_PAIRS:

@@ -128,5 +128,11 @@ def build_symbol_pool(font_cmap: set[int]) -> list[str]:
 def generate_symbols(orig: str, ctx) -> list[tuple[str, str, float, str]]:
     if getattr(ctx, "symbols", None) is None:
         return []
-    return [(w, "形近(符号)", score, "Noto Sans CJK 符号软IoU")
-            for w, score in ctx.symbols.top_soft(orig, ctx.top)]
+    out: list[tuple[str, str, float, str]] = []
+    for w, score in ctx.symbols.top_soft(orig, ctx.top + 5):
+        if score >= 0.98 or rarity.check_writing(orig, w) is None:
+            continue
+        out.append((w, "形近(符号)", score, "Noto Sans CJK 符号软IoU"))
+        if len(out) >= ctx.top:
+            break
+    return out

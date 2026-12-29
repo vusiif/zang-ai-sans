@@ -25,8 +25,8 @@ LEVEL2: set[str] = _load_chars(ROOT / "chars_level2.txt")
 # 私用区（BMP + 第 15/16 平面）
 _PPA_RANGES = ((0xE000, 0xF8FF), (0xF0000, 0xFFFFD), (0x100000, 0x10FFFD))
 
-# Unicode NFKC 无法直接归一化为原字、但 Noto Sans CJK SC 渲染视觉几乎完全重合的同形对
-# （部首补充区 + 户⼾ + 胶㬵）
+# Unicode NFKC 无法直接归一化为原字、但 Noto Sans CJK SC / Windows 微软雅黑渲染视觉几乎完全重合的同形对
+# （部首补充区 + 户⼾ + 胶㬵 + 双字体像素实测 IoU>=0.90 同形对）
 HOMOGLYPH_EXTRA_PAIRS: frozenset[tuple[str, str]] = frozenset(
     {
         ("卤", "\u2ee7"),  # ⻧
@@ -57,6 +57,18 @@ HOMOGLYPH_EXTRA_PAIRS: frozenset[tuple[str, str]] = frozenset(
         ("齐", "\u2eec"),  # ⻬
         ("齿", "\u2eee"),  # ⻮
         ("龙", "\u2ef0"),  # ⻰
+        # 双字体像素渲染实测 IoU >= 0.90 同形（含跨字同形：由↔甴、奸↔㚥/奷）
+        ("一", "\u3127"),  # ㄧ (MSYH IoU 0.9955)
+        ("吕", "\u5442"),  # 呂 (Noto 0.955 / MSYH 0.904)
+        ("嬴", "\u41d4"),  # 䇔 (Noto 0.939)
+        ("珏", "\u73a8"),  # 玨 (Noto 0.930)
+        ("妹", "\u59ba"),  # 妺 (Noto 0.928)
+        ("熙", "\u7155"),  # 煕 (Noto 0.923)
+        ("污", "\u6c5a"),  # 汚 (MSYH 0.919)
+        ("苟", "\u830d"),  # 茍 (MSYH 0.918)
+        ("由", "\u7534"),  # 甴 (Noto 0.933, 拦截 山→甴)
+        ("奸", "\u36a5"),  # 㚥 (MSYH 0.936, 拦截 好→㚥)
+        ("奸", "\u5977"),  # 奷 (MSYH 0.936, 拦截 奸→奷 与 妊→奷)
     }
 )
 
@@ -71,8 +83,17 @@ SEMANTIC_INVERSION_PAIRS: frozenset[tuple[str, str]] = frozenset(
     }
 )
 
-# 明确粗俗或不雅的生僻字黑名单（正向生成禁用；合法异体如 奸→姦 不在其中）
-VULGAR_CHARS: frozenset[str] = frozenset({"肏", "屌", "膣"})
+# 明确粗俗/不雅/惊悚生僻字黑名单（正向生成禁用；原字本义异体如 奸→姦 不在其中）
+VULGAR_CHARS: frozenset[str] = frozenset(
+    {
+        "肏", "屌", "膣", "屄", "尻", "嫐", "嬲",
+        "㚻", "㞗", "㞓", "啫", "㞙", "㠮", "䏐", "㕭", "姅", "㥆",
+        "㱨", "㓤", "㱩", "㾽", "䅪", "䭁", "㱧", "㚣", "㚢",
+    }
+)
+
+# Unicode 13.0 新增汉字区段：Noto Sans CJK SC 缺失字形，Linux/Android 下会显示豆腐块
+_NOTO_MISSING_RANGES = ((0x4DB6, 0x4DBF), (0x9FF0, 0x9FFF))
 
 
 def _load_trad_to_simp(path: Path) -> dict[str, frozenset[str]]:
@@ -158,6 +179,23 @@ def is_vulgar(ch: str) -> bool:
     return ch in VULGAR_CHARS
 
 
+def is_noto_missing(ch: str) -> bool:
+    """判定字符是否落入 Noto Sans CJK SC 缺失字形的 Unicode 13.0 新增区段。"""
+    cp = ord(ch)
+    return any(lo <= cp <= hi for lo, hi in _NOTO_MISSING_RANGES)
+
+
+def is_l2_order_valid(writings: list[str]) -> bool:
+    """判定单行写法是否满足「GB2312 区外排在二级字前」。"""
+    seen_l2 = False
+    for w in writings:
+        if w in LEVEL2:
+            seen_l2 = True
+        elif seen_l2:
+            return False
+    return True
+
+
 def load_top_freq_origs(
     limit: int = 500,
     valid_origs: set[str] | frozenset[str] | None = None,
@@ -218,6 +256,8 @@ def check_writing(orig: str, ch: str) -> int | None:
     if other_orig_trad_targets(orig, ch):
         return None
     if is_vulgar(ch):
+        return None
+    if is_noto_missing(ch):
         return None
     if not is_nfc_stable(ch):
         return None

@@ -261,9 +261,30 @@ def main() -> None:
     freq = load_freq()
     order = sorted(targets, key=lambda o: (-freq.get(o, 0), ord(o)))
 
-    by_orig = {o: gather(o, ctx, target_set) for o in order}
+    # 同步主词库复用计数与前 500 高频字首写法独占守卫（保证重建后 100% 通过 validate_ext_dict.py）
+    main_used: Counter[str] = Counter()
+    main_first_reserved: set[str] = set()
+    main_path = ROOT / "own_dictionary.tsv"
+    if main_path.exists():
+        main_entries: dict[str, list[str]] = {}
+        for ln in main_path.read_text(encoding="utf-8").splitlines():
+            if ln and not ln.startswith("#"):
+                f = ln.split("\t")
+                if len(f) == 2:
+                    ws_m = [mw for mw in f[1].split(" ") if mw]
+                    main_entries[f[0]] = ws_m
+                    for mw in ws_m:
+                        main_used[mw] += 1
+        for top_o in rarity.load_top_freq_origs(500, set(main_entries)):
+            if main_entries.get(top_o):
+                main_first_reserved.add(main_entries[top_o][0])
+
+    by_orig = {
+        o: [p for p in gather(o, ctx, target_set) if p[2] not in main_first_reserved]
+        for o in order
+    }
     assigned: dict[str, list[Pair]] = {}
-    used: Counter[str] = Counter()
+    used: Counter[str] = Counter(main_used)
     for orig in order:
         cand = by_orig[orig]
         got: list[Pair] = []
@@ -272,6 +293,8 @@ def main() -> None:
                 select(cand, used, got, cap)
         # prefer reuse <= 2; HARD_REUSE only as last-resort fallback
         if got:
+            # 稳定重排：GB2312 区外写法一律排在二级字之前
+            got.sort(key=lambda p: 1 if p[2] in rarity.LEVEL2 else 0)
             assigned[orig] = got
 
     dict_lines = ["# own_dictionary_ext.tsv -- modern high-frequency non-Level-1"

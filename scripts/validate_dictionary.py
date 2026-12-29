@@ -29,7 +29,9 @@ from pipeline.rarity import (  # noqa: E402
     SEMANTIC_INVERSION_PAIRS,
     homoglyph_orig_collision,
     is_homoglyph,
+    is_l2_order_valid,
     is_nfc_stable,
+    is_noto_missing,
     is_vulgar,
     load_top_freq_origs,
     other_orig_trad_targets,
@@ -81,6 +83,8 @@ def main() -> int:
     errors: list[str] = []
     if raw.startswith(b"\xef\xbb\xbf"):
         errors.append("文件带 UTF-8 BOM")
+    if b"\r" in raw:
+        errors.append("文件含 CR/CRLF 换行（要求纯 LF）")
     try:
         text = raw.decode("utf-8")
     except UnicodeDecodeError as e:
@@ -130,6 +134,8 @@ def main() -> int:
             errors.append(f"L{lineno}: 写法数量应为 1–3，实际 {len(ws)}")
         if len(set(ws)) != len(ws):
             errors.append(f"L{lineno}: 行内写法重复: {ws}")
+        if level2 and not is_l2_order_valid(ws):
+            errors.append(f"L{lineno}: 二级字排在区外写法前（应区外优先）: {orig}-> {' '.join(ws)}")
         for w in ws:
             if len(w) != 1:
                 errors.append(f"L{lineno}: 写法不是单字符: {w!r}")
@@ -152,6 +158,8 @@ def main() -> int:
                 )
             if is_vulgar(w):
                 errors.append(f"L{lineno}: 写法命中粗俗/不雅字黑名单: {orig}->{w}")
+            if is_noto_missing(w):
+                errors.append(f"L{lineno}: 写法在 Noto Sans CJK 缺失字形（易豆腐块）: {orig}->{w} (U+{cp:04X})")
             if not is_nfc_stable(w):
                 errors.append(
                     f"L{lineno}: 写法非 NFC 规范形式: {orig}->{w} (U+{cp:04X} -> {unicodedata.normalize('NFC', w)})"
