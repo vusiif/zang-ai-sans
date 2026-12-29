@@ -228,7 +228,7 @@ def transform_text(
                     hit_len = length
                     break
                 if phrase_abbrev and sub in phrase_abbrev:
-                    if abbrev == "all" or _det_float(seed, i, sub[0], "abbrev") < abbrev_rate:
+                    if _det_float(seed, i, sub[0], "abbrev") < abbrev_rate:
                         hit_text = phrase_abbrev[sub]
                         hit_len = length
                         break
@@ -257,7 +257,8 @@ def transform_text(
 
         # 6) 单字 Emoji
         if char_emoji and ch in char_emoji and _det_float(seed, i, ch, "emoji_c") < emoji_rate:
-            stage1.append(char_emoji[ch][0])
+            cands = char_emoji[ch]
+            stage1.append(cands[0] if single != "random" else cands[_det_int(seed, i, ch, "ecpick") % len(cands)])
             i += 1
             continue
 
@@ -271,7 +272,7 @@ def transform_text(
         # 8) Unihan 单字字母/数字谐音
         if char_pun and ch in char_pun and _det_float(seed, i, ch, "pun_c") < pun_rate:
             cands = char_pun[ch]
-            stage1.append(cands[0])
+            stage1.append(cands[0] if single != "random" else cands[_det_int(seed, i, ch, "pcpick") % len(cands)])
             i += 1
             continue
 
@@ -298,11 +299,15 @@ def transform_text(
     # 11) Unicode 英数花体（如把 cancanneed / W星 / xswl / 520 变形为花体）
     if fancy and fancy != "none":
         mid = stylize_alnum(mid, fancy)
-    # 12) Unicode 字符花纹 + 行饰框 + 字间点缀
-    mid = apply_decorations(mid, deco=deco, deco_rate=deco_rate, frame=frame, sep=sep, seed=seed)
-    # 13) 宽间距 + 颜文字后缀 + 对称网名包装
-    if wide_space or kaomoji != "none" or wrap != "none":
-        mid = apply_packaging(mid, kaomoji=kaomoji, wrap=wrap, wide_space=wide_space)
+    # 12) Unicode 字符花纹 + 字间点缀（先于宽间距，防止饰框被宽间距拆散）
+    mid = apply_decorations(mid, deco=deco, deco_rate=deco_rate, frame="none", sep=sep, seed=seed)
+    # 13) 宽间距（仅作用于正文），再加行饰框、颜文字后缀与对称网名包装
+    if wide_space:
+        mid = apply_packaging(mid, kaomoji="none", wrap="none", wide_space=True)
+    if frame != "none":
+        mid = apply_decorations(mid, deco="none", deco_rate=0.0, frame=frame, sep="none", seed=seed)
+    if kaomoji != "none" or wrap != "none":
+        mid = apply_packaging(mid, kaomoji=kaomoji, wrap=wrap, wide_space=False)
     return mid
 
 

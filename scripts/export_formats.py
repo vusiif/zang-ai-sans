@@ -76,27 +76,50 @@ def export_json(mapping: dict[str, list[str]]) -> int:
     return len(mapping)
 
 
+def load_freq() -> dict[str, int]:
+    freq: dict[str, int] = {}
+    p = ROOT / "char_freq.tsv"
+    if p.exists():
+        for ln in p.read_text(encoding="utf-8").splitlines():
+            if ln and not ln.startswith("#"):
+                parts = ln.split("\t")
+                if len(parts) == 2:
+                    freq[parts[0]] = int(parts[1])
+    return freq
+
+
 def export_rime(mapping: dict[str, list[str]],
-                readings: dict[str, list[str]]) -> tuple[int, int]:
+                readings: dict[str, list[str]],
+                freq: dict[str, int]) -> tuple[int, int]:
     header = [
         "---",
         "name: zang_ai_sans",
-        'version: "1.2"',
+        'version: "1.5.0"',
         "sort: original",
         "use_preset_vocabulary: false",
         "...",
     ]
-    entries: list[str] = []
+    # 同一 (写法, 拼音) 去重保留最高权重；权重 = 首选分级固定基数 + 原字字频，避免 1–2 写法高频字被 3 写法生僻字反超
+    best: dict[tuple[str, str], int] = {}
+    order: list[tuple[str, str]] = []
     skipped = 0
     for o, ws in mapping.items():
         pinyins = readings.get(o)
         if not pinyins:
             skipped += 1
             continue
+        base_freq = freq.get(o, 0)
         for rank, w in enumerate(ws):
-            weight = (len(ws) - rank) * 10   # 首选最高
+            tier_bonus = max(3 - rank, 1) * 100_000
+            weight = tier_bonus + base_freq
             for py in pinyins:
-                entries.append(f"{w}\t{py}\t{weight}")
+                key = (w, py)
+                if key not in best:
+                    best[key] = weight
+                    order.append(key)
+                elif weight > best[key]:
+                    best[key] = weight
+    entries = [f"{w}\t{py}\t{best[(w, py)]}" for w, py in order]
     (OUT / "zang_ai_sans.dict.yaml").write_text(
         "\n".join(header + entries) + "\n", encoding="utf-8", newline="\n")
     return len(entries), skipped
@@ -106,10 +129,11 @@ def main() -> None:
     OUT.mkdir(exist_ok=True)
     mapping = load_dictionary()
     readings = load_readings()
+    freq = load_freq()
 
     n1 = export_opencc(mapping)
     n2 = export_json(mapping)
-    n3, skipped = export_rime(mapping, readings)
+    n3, skipped = export_rime(mapping, readings, freq)
 
     print(f"opencc_dict.txt        : {n1} 行（原字）")
     print(f"dictionary.json        : {n2} 键")

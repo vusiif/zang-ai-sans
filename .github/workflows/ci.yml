@@ -65,6 +65,9 @@ jobs:
       - name: Validate downstream manifest, reverse index, and IME exports
         run: python scripts/validate_downstream.py
 
+      - name: Check reversibility metrics report
+        run: python scripts/reversibility_report.py
+
       - name: Smoke test converter CLI
         run: |
           python scripts/convert.py "大步流星，看看你的，笑死我了，我爱你一生一世" --preset pun_meme

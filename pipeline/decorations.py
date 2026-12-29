@@ -430,7 +430,7 @@ COMBO_PRESETS: dict[str, dict] = {
         "cascade": True,
         "deco": "zalgo_medium",
         "deco_rate": 0.85,
-        "frame": "cross",
+        "frame": "none",
         "sep": "none",
         "kaomoji": "none",
         "wrap": "dagger_dot",
@@ -451,11 +451,47 @@ def is_emoji_char(ch: str) -> bool:
     if not ch:
         return False
     cp = ord(ch)
-    if ch in ("\ufe0f", "\u200d") or cp >= 0x1F000:
+    if ch in ("\ufe0f", "\u200d", "\u20e3") or cp >= 0x1F000:
         return True
-    if 0x2600 <= cp <= 0x27BF or 0x2B00 <= cp <= 0x2BFF:
+    if 0x2300 <= cp <= 0x23FF or 0x2600 <= cp <= 0x27BF or 0x2B00 <= cp <= 0x2BFF:
         return True
     return False
+
+
+def _iter_grapheme_clusters(line: str) -> list[str]:
+    """将单行切分为完整字素簇（保护国旗区域指示符、肤色修饰符、ZWJ、键帽与组合附标）。"""
+    clusters: list[str] = []
+    n = len(line)
+    i = 0
+    while i < n:
+        ch = line[i]
+        cp = ord(ch)
+        buf = [ch]
+        j = i + 1
+        # 国旗成对 Regional Indicator (U+1F1E6..U+1F1FF)
+        if 0x1F1E6 <= cp <= 0x1F1FF and j < n and 0x1F1E6 <= ord(line[j]) <= 0x1F1FF:
+            buf.append(line[j])
+            j += 1
+        while j < n:
+            nxt = line[j]
+            ncp = ord(nxt)
+            ncat = unicodedata.category(nxt)
+            if (
+                ncat[0] == "M"
+                or nxt in ("\ufe0e", "\ufe0f", "\u20e3")
+                or (0x1F3FB <= ncp <= 0x1F3FF)
+            ):
+                buf.append(nxt)
+                j += 1
+            elif nxt == "\u200d" and j + 1 < n:
+                buf.append(nxt)
+                buf.append(line[j + 1])
+                j += 2
+            else:
+                break
+        clusters.append("".join(buf))
+        i = j
+    return clusters
 
 
 def is_decoratable(ch: str) -> bool:
@@ -525,35 +561,46 @@ def apply_decorations(
 
     out_lines: list[str] = []
     global_idx = 0
-    for line in text.splitlines():
+    for line in text.split("\n"):
         if not line.strip():
             out_lines.append(line)
             continue
-        pieces: list[str] = []
-        for ch in line:
+        raw_clusters = _iter_grapheme_clusters(line)
+        styled_clusters: list[str] = []
+        cluster_meta: list[tuple[str, bool, bool]] = []
+        for cl in raw_clusters:
+            base = cl[0]
+            # 键帽序列（如 1️⃣）、国旗或任何含 Emoji 成分的字素簇不叠加花纹
+            cl_is_emoji = is_emoji_char(base) or "\u20e3" in cl or "\u200d" in cl or "\ufe0f" in cl
+            cl_decoratable = (not cl_is_emoji) and is_decoratable(base)
             global_idx += 1
-            if deco != "none" and is_decoratable(ch):
-                r = (_det_hash(seed, global_idx, ch, "rate") % 10000) / 10000.0
-                styled = decorate_char(ch, deco, seed=seed, index=global_idx) if r < deco_rate else ch
+            if deco != "none" and cl_decoratable:
+                r = (_det_hash(seed, global_idx, base, "rate") % 10000) / 10000.0
+                if r < deco_rate:
+                    styled = decorate_char(base, deco, seed=seed, index=global_idx) + cl[1:]
+                else:
+                    styled = cl
             else:
-                styled = ch
-            pieces.append(styled)
+                styled = cl
+            styled_clusters.append(styled)
+            cluster_meta.append((cl, cl_decoratable, cl_is_emoji))
+
         if sep_ch:
             joined_parts: list[str] = []
-            for i, piece in enumerate(pieces):
+            for i, piece in enumerate(styled_clusters):
                 joined_parts.append(piece)
-                if (
-                    i + 1 < len(pieces)
-                    and line[i] not in ("\ufe0f", "\u200d")
-                    and line[i + 1] not in ("\ufe0f", "\u200d")
-                    and (is_decoratable(line[i]) or is_emoji_char(line[i]))
-                    and (is_decoratable(line[i + 1]) or is_emoji_char(line[i + 1]))
-                    # 相邻两个相同 Emoji（如 ⭐⭐）保持紧贴，不在中间插分隔符
-                    and not (is_emoji_char(line[i]) and line[i] == line[i + 1])
-                ):
-                    joined_parts.append(sep_ch)
+                if i + 1 < len(styled_clusters):
+                    cl_cur, dec_cur, em_cur = cluster_meta[i]
+                    cl_nxt, dec_nxt, em_nxt = cluster_meta[i + 1]
+                    if (
+                        (dec_cur or em_cur)
+                        and (dec_nxt or em_nxt)
+                        # 相邻两个相同 Emoji（如 ⭐⭐）保持紧贴，不在中间插分隔符
+                        and not (em_cur and cl_cur == cl_nxt)
+                    ):
+                        joined_parts.append(sep_ch)
             body = "".join(joined_parts)
         else:
-            body = "".join(pieces)
+            body = "".join(styled_clusters)
         out_lines.append(f"{left_f}{body}{right_f}")
     return "\n".join(out_lines)

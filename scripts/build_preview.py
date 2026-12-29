@@ -1161,11 +1161,22 @@ function render() {
   if (state.scramble) labels.unshift("乱序开");
   traceSummary.textContent = (labels.length ? labels.join(" · ") + " · " : "") + `种子 #${state.seed}`;
 
-  traceBox.innerHTML = "";
+  traceBox.textContent = "";
   for (const t of traces.slice(0, 64)) {
     const el = document.createElement("span");
     el.className = "trace-pill";
-    el.innerHTML = `<span class="trace-orig">${t.orig}</span><span>→</span><span class="trace-out">${t.out}</span><span class="trace-tag ${t.kind}">${t.note}</span>`;
+    const sOrig = document.createElement("span");
+    sOrig.className = "trace-orig";
+    sOrig.textContent = t.orig;
+    const sArrow = document.createElement("span");
+    sArrow.textContent = "→";
+    const sOut = document.createElement("span");
+    sOut.className = "trace-out";
+    sOut.textContent = t.out;
+    const sTag = document.createElement("span");
+    sTag.className = `trace-tag ${t.kind}`;
+    sTag.textContent = t.note;
+    el.append(sOrig, sArrow, sOut, sTag);
     traceBox.appendChild(el);
   }
 }
@@ -1368,6 +1379,11 @@ init();
 
 def main() -> None:
     single = json.loads((ROOT / "export" / "dictionary.json").read_text(encoding="utf-8"))
+    ext_path = ROOT / "export" / "dictionary_ext.json"
+    if ext_path.exists():
+        ext_d = json.loads(ext_path.read_text(encoding="utf-8"))
+        for k, v in ext_d.items():
+            single.setdefault(k, v)
     split = json.loads((ROOT / "export" / "split_dictionary.json").read_text(encoding="utf-8"))
     compound = json.loads((ROOT / "export" / "compound_dictionary.json").read_text(encoding="utf-8"))
     kana = json.loads((ROOT / "export" / "kana_dictionary.json").read_text(encoding="utf-8"))

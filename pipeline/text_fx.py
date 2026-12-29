@@ -223,10 +223,19 @@ def _split_clusters(line: str) -> list[tuple[str, str, bool]]:
 
         buf = [ch]
         j = i + 1
+        # 国旗成对 Regional Indicator (U+1F1E6..U+1F1FF)
+        if 0x1F1E6 <= ord(ch) <= 0x1F1FF and j < n and 0x1F1E6 <= ord(line[j]) <= 0x1F1FF:
+            buf.append(line[j])
+            j += 1
         while j < n:
             nxt = line[j]
+            ncp = ord(nxt)
             ncat = unicodedata.category(nxt)
-            if ncat[0] == "M" or nxt in ("\ufe0e", "\ufe0f"):
+            if (
+                ncat[0] == "M"
+                or nxt in ("\ufe0e", "\ufe0f", "\u20e3")
+                or (0x1F3FB <= ncp <= 0x1F3FF)
+            ):
                 buf.append(nxt)
                 j += 1
             elif nxt == "\u200d" and j + 1 < n:
@@ -274,7 +283,7 @@ def apply_packaging(
     _, left_w, right_w = NICKNAME_WRAPS[wrap]
 
     out_lines: list[str] = []
-    for line in text.splitlines():
+    for line in text.split("\n"):
         if not line.strip():
             out_lines.append(line)
             continue

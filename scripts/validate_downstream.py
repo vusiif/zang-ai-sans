@@ -17,8 +17,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 EXPORT = ROOT / "export"
 
-SOGOU_RE = re.compile(r"^[a-z]+,[1-9]=.+$")
-BAIDU_RE = re.compile(r"^[1-9],[a-z]+=.+$")
+SOGOU_RE = re.compile(r"^([a-z]+),([1-9]\d*)=(.+)$")
+BAIDU_RE = re.compile(r"^([1-9]\d*),([a-z]+)=(.+)$")
 
 
 def sha256_file(path: Path) -> str:
@@ -36,6 +36,8 @@ def read_no_bom(path: Path, errors: list[str]) -> str | None:
     raw = path.read_bytes()
     if raw.startswith(b"\xef\xbb\xbf"):
         errors.append(f"文件带 UTF-8 BOM: {path.relative_to(ROOT)}")
+    if b"\r" in raw:
+        errors.append(f"文件含 CR/CRLF 换行（要求纯 LF）: {path.relative_to(ROOT)}")
     try:
         return raw.decode("utf-8")
     except UnicodeDecodeError as exc:
@@ -64,9 +66,15 @@ def main() -> int:
     n_dicts = n_exports = 0
     if mtxt is not None:
         m = json.loads(mtxt)
-        for key in ("provenance", "notice"):
+        for key in ("license_file", "provenance", "notice", "trad_to_simp"):
             if key in m:
                 verify_file_meta(m[key], errors)
+        # 校验 Rime 词典头版本号与 manifest 版本一致
+        rime_txt = read_no_bom(EXPORT / "zang_ai_sans.dict.yaml", errors)
+        if rime_txt is not None:
+            want_ver = f'version: "{m.get("version")}"'
+            if want_ver not in rime_txt.splitlines()[:10]:
+                errors.append(f"zang_ai_sans.dict.yaml 头部版本号与 manifest ({m.get('version')}) 不一致")
         for d in m.get("dictionaries", []):
             n_dicts += 1
             for fk in ("tsv", "sources", "json"):
@@ -90,14 +98,20 @@ def main() -> int:
         if rev_stats.get("compound_keys") != len(rev.get("compound", {})):
             errors.append("reverse_index.json stats.compound_keys 与实际不符")
 
-        # 关键解码烟雾断言
+        if not rev.get("decoding_profiles", {}).get("safe_default_layers"):
+            errors.append("reverse_index.json 缺失 decoding_profiles.safe_default_layers")
+
+        # 关键解码烟雾断言（含小写混合别名与单码点 Emoji 归桶校验）
         checks = [
             ("single", "㧴", "我"),
             ("single", "の", "的"),
             ("single", "ぬ", "好"),
+            ("single", "🌙", "月亮"),
             ("phrase", "女子", "好"),
             ("phrase", "cancanneed", "看看你的"),
             ("phrase", "W星", "大步流星"),
+            ("phrase", "w星", "大步流星"),
+            ("phrase", "栓q", "谢谢你"),
             ("phrase", "⭐⭐", "星星"),
             ("phrase", "xswl", "笑死我了"),
             ("compound", "孬", "不好"),
@@ -112,22 +126,36 @@ def main() -> int:
     stxt = read_no_bom(EXPORT / "sogou_phrases.ini", errors)
     btxt = read_no_bom(EXPORT / "baidu_phrases.txt", errors)
     n_sogou = n_baidu = 0
+    sogou_seen: set[tuple[str, str]] = set()
+    baidu_seen: set[tuple[str, str]] = set()
     if stxt is not None:
         for i, ln in enumerate(stxt.splitlines(), 1):
             if not ln or ln.startswith(";"):
                 continue
             n_sogou += 1
-            if not SOGOU_RE.match(ln):
+            m_s = SOGOU_RE.match(ln)
+            if not m_s:
                 errors.append(f"sogou_phrases.ini L{i} 格式非法: {ln!r}")
                 break
+            rk = (m_s.group(1), m_s.group(2))
+            if rk in sogou_seen:
+                errors.append(f"sogou_phrases.ini L{i} 拼音位次碰撞: {rk}")
+                break
+            sogou_seen.add(rk)
     if btxt is not None:
         for i, ln in enumerate(btxt.splitlines(), 1):
             if not ln or ln.startswith(";"):
                 continue
             n_baidu += 1
-            if not BAIDU_RE.match(ln):
+            m_b = BAIDU_RE.match(ln)
+            if not m_b:
                 errors.append(f"baidu_phrases.txt L{i} 格式非法: {ln!r}")
                 break
+            rk = (m_b.group(2), m_b.group(1))
+            if rk in baidu_seen:
+                errors.append(f"baidu_phrases.txt L{i} 拼音位次碰撞: {rk}")
+                break
+            baidu_seen.add(rk)
     if n_sogou != n_baidu or n_sogou == 0:
         errors.append(f"搜狗/百度短语条数不一致或为空: sogou={n_sogou}, baidu={n_baidu}")
 

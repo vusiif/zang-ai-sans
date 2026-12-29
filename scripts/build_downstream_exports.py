@@ -17,7 +17,30 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 EXPORT = ROOT / "export"
 
-MANIFEST_VERSION = "1.4.3"
+MANIFEST_VERSION = "1.5.0"
+
+# 默认低误伤破译层（零 GB2312 一级简体字与 ASCII 误替换，建议下游默认开启）
+SAFE_DEFAULT_LAYERS: tuple[str, ...] = (
+    "main",
+    "ext",
+    "wide_variants",
+    "kana",
+    "hangul",
+)
+
+# 显式启用破译层（含一级常用词/拆字/合字/英文/数字/Emoji，默认关闭或由用户按需勾选）
+OPT_IN_LAYERS: tuple[str, ...] = (
+    "compound",
+    "split_pure",
+    "split_radical",
+    "pun_chinglish",
+    "pun_num",
+    "pun_slang",
+    "pun_char",
+    "abbrev",
+    "emoji_phrase",
+    "emoji_char",
+)
 
 # 反向索引层级优先级（数字越小还原置信度越高）
 LAYER_PRIORITY = {
@@ -88,12 +111,11 @@ def build_ime_exports() -> tuple[int, int]:
 
     count = 0
     for py in sorted(by_py):
-        # 按原权重降序、出现顺序稳定排序；同拼音依次排位 1..N（上限 9 避免撑爆候选栏）
+        # 按原权重（首选等级 + 原字字频）降序、出现顺序稳定排序；同拼音分配唯一递增位次 1..N（消除 rank=9 堆叠碰撞）
         items = sorted(by_py[py], key=lambda x: -x[0])
         for rank, (_w, writing) in enumerate(items, 1):
-            pos = min(rank, 9)
-            sogou_lines.append(f"{py},{pos}={writing}")
-            baidu_lines.append(f"{pos},{py}={writing}")
+            sogou_lines.append(f"{py},{rank}={writing}")
+            baidu_lines.append(f"{rank},{py}={writing}")
             count += 1
 
     (EXPORT / "sogou_phrases.ini").write_text(
@@ -164,15 +186,16 @@ def build_reverse_index(freq: dict[str, int]) -> dict:
     for orig, sp in split_d.get("radical", {}).items():
         add_entry(phrase_rev, sp, orig, "split_radical", 1)
 
-    # 8. 谐音梗 / 空耳 / 数字 / 单字音译
+    # 8. 谐音梗 / 空耳 / 数字 / 单字音译（所有含大写字母的键统一补齐小写别名，含 W星/栓Q/OK吗）
     pun_d = json.loads((EXPORT / "pun_dictionary.json").read_text(encoding="utf-8"))
     for cat in ("chinglish", "num", "slang"):
         for orig, targets in pun_d.get(cat, {}).items():
             for r, t in enumerate(targets, 1):
                 bucket = single_rev if len(t) == 1 else phrase_rev
                 add_entry(bucket, t, orig, f"pun_{cat}", r)
-                if t.isascii() and t.lower() != t:
-                    add_entry(bucket, t.lower(), orig, f"pun_{cat}", r)
+                lowered = t.lower()
+                if lowered != t:
+                    add_entry(bucket, lowered, orig, f"pun_{cat}", r)
     for orig, targets in pun_d.get("char_phonetic", {}).items():
         for r, t in enumerate(targets, 1):
             add_entry(single_rev, t, orig, "pun_char", r)
@@ -182,43 +205,62 @@ def build_reverse_index(freq: dict[str, int]) -> dict:
     for orig, code in ab_d.get("phrase", {}).items():
         add_entry(phrase_rev, code, orig, "abbrev", 1)
 
-    # 10. 象形 Emoji
+    # 10. 象形 Emoji（按去 FE0F 后码点数严格分桶：单码点 Emoji 归 single，多码点/ZWJ/叠 Emoji 归 phrase）
     em_d = json.loads((EXPORT / "emoji_dictionary.json").read_text(encoding="utf-8"))
-    for orig, ems in em_d.get("phrase", {}).items():
-        for r, em in enumerate(ems, 1):
-            add_entry(phrase_rev, em, orig, "emoji_phrase", r)
-            bare = em.replace("\ufe0f", "")
-            if bare != em:
-                add_entry(phrase_rev, bare, orig, "emoji_phrase", r)
-    for orig, ems in em_d.get("char", {}).items():
-        for r, em in enumerate(ems, 1):
-            add_entry(single_rev, em, orig, "emoji_char", r)
-            bare = em.replace("\ufe0f", "")
-            if bare != em:
-                add_entry(single_rev, bare, orig, "emoji_char", r)
+    for cat in ("phrase", "char"):
+        layer = f"emoji_{cat}"
+        for orig, ems in em_d.get(cat, {}).items():
+            for r, em in enumerate(ems, 1):
+                bare = em.replace("\ufe0f", "")
+                bucket = single_rev if len(bare) == 1 else phrase_rev
+                add_entry(bucket, em, orig, layer, r)
+                if bare != em:
+                    add_entry(bucket, bare, orig, layer, r)
 
-    def sort_bucket(b: dict[str, list[dict]]) -> dict[str, list[dict]]:
-        out: dict[str, list[dict]] = {}
-        for k in sorted(b):
-            items = sorted(
-                b[k],
-                key=lambda x: (LAYER_PRIORITY.get(x["layer"], 99), x["rank"], -x["freq"], x["orig"]),
-            )
-            out[k] = items
-        return out
+    def _single_sort_key(x: dict) -> tuple:
+        layer = x["layer"]
+        freq_val = x["freq"]
+        rank_val = x["rank"]
+        # main + ext 归为第一梯队，按字频加权综合得分排序（避免低频 rank=1/2 反超超高频 rank=2/3）
+        if layer in ("main", "ext"):
+            mult = 1.0 if rank_val == 1 else (0.7 if rank_val == 2 else 0.5)
+            bonus = (15 if rank_val == 1 else (5 if rank_val == 2 else 0)) + (5 if layer == "main" else 0)
+            return (0, -(freq_val * mult + bonus), rank_val, x["orig"])
+        # wide_variants 列表顺序非首选权重，按频率降序优先
+        if layer == "wide_variants":
+            return (1, -freq_val, rank_val, x["orig"])
+        avg_freq = freq_val / max(len(x["orig"]), 1)
+        return (LAYER_PRIORITY.get(layer, 99), rank_val, -avg_freq, len(x["orig"]), x["orig"])
+
+    def _phrase_sort_key(x: dict) -> tuple:
+        # 词组使用平均字频，避免长词简单相加压过核心短词（如 红苹果 压过 苹果）
+        avg_freq = x["freq"] / max(len(x["orig"]), 1)
+        return (LAYER_PRIORITY.get(x["layer"], 99), x["rank"], -avg_freq, len(x["orig"]), x["orig"])
+
+    def sort_bucket(b: dict[str, list[dict]], key_fn) -> dict[str, list[dict]]:
+        return {k: sorted(b[k], key=key_fn) for k in sorted(b)}
 
     result = {
-        "schema_version": "1.0",
+        "schema_version": "1.1",
         "license": "GPL-3.0-or-later",
         "layer_priority": LAYER_PRIORITY,
+        "decoding_profiles": {
+            "safe_default_layers": list(SAFE_DEFAULT_LAYERS),
+            "opt_in_layers": list(OPT_IN_LAYERS),
+            "recommended_bucket_order": ["single", "phrase", "compound"],
+            "notes": (
+                "默认安全破译请仅启用 safe_default_layers（main/ext/wide_variants/kana/hangul），"
+                "避免误伤正常中文词组、数字与英文；当 single 与 compound 同键冲突（如 恏/㤫/㿢）时优先 single。"
+            ),
+        },
         "stats": {
             "single_keys": len(single_rev),
             "phrase_keys": len(phrase_rev),
             "compound_keys": len(compound_rev),
         },
-        "single": sort_bucket(single_rev),
-        "phrase": sort_bucket(phrase_rev),
-        "compound": sort_bucket(compound_rev),
+        "single": sort_bucket(single_rev, _single_sort_key),
+        "phrase": sort_bucket(phrase_rev, _phrase_sort_key),
+        "compound": sort_bucket(compound_rev, _phrase_sort_key),
     }
 
     (EXPORT / "reverse_index.json").write_text(
@@ -235,6 +277,23 @@ def _count_tsv_rows(path: Path) -> int:
         for ln in path.read_text(encoding="utf-8").splitlines()
         if ln and not ln.startswith("#")
     )
+
+
+def _count_tsv_mappings(path: Path) -> int:
+    total = 0
+    for ln in path.read_text(encoding="utf-8").splitlines():
+        if not ln or ln.startswith("#"):
+            continue
+        parts = ln.split("\t")
+        if len(parts) >= 2:
+            total += len([tok for tok in parts[1].split(" ") if tok])
+    return total
+
+
+def _count_rime_entries(path: Path) -> int:
+    lines = path.read_text(encoding="utf-8").splitlines()
+    start = lines.index("...") + 1
+    return sum(1 for ln in lines[start:] if ln and not ln.startswith("#"))
 
 
 def build_manifest(rev_stats: dict, ime_counts: tuple[int, int]) -> dict:
@@ -275,6 +334,7 @@ def build_manifest(rev_stats: dict, ime_counts: tuple[int, int]) -> dict:
             "name": "宽召回官方异体 / 部首 / 兼容字对照表",
             "direction": "wide_recall",
             "entries": _count_tsv_rows(ROOT / "wide_variants.tsv"),
+            "mappings": _count_tsv_mappings(ROOT / "wide_variants.tsv"),
             "tsv": file_meta("wide_variants.tsv"),
             "json": file_meta("export/wide_variants.json"),
             "notes": "专供下游破译还原提升召回；仅含 Unihan 变体、confusables 与 Unicode NFKC 部首/兼容等价",
@@ -284,6 +344,7 @@ def build_manifest(rev_stats: dict, ime_counts: tuple[int, int]) -> dict:
             "name": "韩文谚文形近词库",
             "direction": "1->1",
             "entries": _count_tsv_rows(ROOT / "hangul_dictionary.tsv"),
+            "mappings": _count_tsv_mappings(ROOT / "hangul_dictionary.tsv"),
             "tsv": file_meta("hangul_dictionary.tsv"),
             "json": file_meta("export/hangul_dictionary.json"),
             "notes": "Noto Sans CJK IoU>=0.40；需韩文字体回退环境（浏览器/移动端/Malgun Gothic）",
@@ -293,6 +354,7 @@ def build_manifest(rev_stats: dict, ime_counts: tuple[int, int]) -> dict:
             "name": "分级拆字词库（CHISE IDS）",
             "direction": "1->N",
             "entries": _count_tsv_rows(ROOT / "split_dictionary.tsv"),
+            "mappings": _count_tsv_rows(ROOT / "split_dictionary.tsv"),
             "tsv": file_meta("split_dictionary.tsv"),
             "json": file_meta("export/split_dictionary.json"),
             "notes": "pure（纯一级独立字，如 好->女子）与 radical（含可读偏旁，如 休->亻木）两级",
@@ -302,6 +364,7 @@ def build_manifest(rev_stats: dict, ime_counts: tuple[int, int]) -> dict:
             "name": "合字词库（CHISE IDS）",
             "direction": "N->1",
             "entries": _count_tsv_rows(ROOT / "compound_dictionary.tsv"),
+            "mappings": _count_tsv_rows(ROOT / "compound_dictionary.tsv"),
             "tsv": file_meta("compound_dictionary.tsv"),
             "json": file_meta("export/compound_dictionary.json"),
             "notes": "2~3 字合并为单合体字（如 不好->孬、不要->嫑、不用->甭、火火火->焱）",
@@ -311,6 +374,7 @@ def build_manifest(rev_stats: dict, ime_counts: tuple[int, int]) -> dict:
             "name": "和风假名风格词库",
             "direction": "1->1",
             "entries": _count_tsv_rows(ROOT / "kana_dictionary.tsv"),
+            "mappings": _count_tsv_mappings(ROOT / "kana_dictionary.tsv"),
             "tsv": file_meta("kana_dictionary.tsv"),
             "json": file_meta("export/kana_dictionary.json"),
             "notes": "日语助词直通（的->の）、草书借形（好->ぬ）与万叶假名正统字源",
@@ -320,6 +384,7 @@ def build_manifest(rev_stats: dict, ime_counts: tuple[int, int]) -> dict:
             "name": "象形 Emoji 词库（Unicode CLDR）",
             "direction": "phrase+1->emoji",
             "entries": _count_tsv_rows(ROOT / "emoji_dictionary.tsv"),
+            "mappings": _count_tsv_mappings(ROOT / "emoji_dictionary.tsv"),
             "tsv": file_meta("emoji_dictionary.tsv"),
             "json": file_meta("export/emoji_dictionary.json"),
             "notes": "基于 Unicode CLDR zh.xml 官方中文标注，叠词如 星星->⭐⭐",
@@ -329,6 +394,7 @@ def build_manifest(rev_stats: dict, ime_counts: tuple[int, int]) -> dict:
             "name": "谐音梗 / 中英空耳 / 数字密码词库",
             "direction": "phrase+1->pun",
             "entries": _count_tsv_rows(ROOT / "pun_dictionary.tsv"),
+            "mappings": _count_tsv_mappings(ROOT / "pun_dictionary.tsv"),
             "tsv": file_meta("pun_dictionary.tsv"),
             "json": file_meta("export/pun_dictionary.json"),
             "notes": "含中英空耳（大步流星->W星、看看你的->cancanneed）、口语谐音、数字密码与 Unihan 单字音译",
@@ -338,6 +404,7 @@ def build_manifest(rev_stats: dict, ime_counts: tuple[int, int]) -> dict:
             "name": "拼音首字母黑话缩写词库",
             "direction": "phrase+1->initial",
             "entries": _count_tsv_rows(ROOT / "abbrev_dictionary.tsv"),
+            "mappings": _count_tsv_rows(ROOT / "abbrev_dictionary.tsv"),
             "tsv": file_meta("abbrev_dictionary.tsv"),
             "json": file_meta("export/abbrev_dictionary.json"),
             "notes": "Unihan 核验词组缩写（笑死我了->xswl、永远的神->yyds）+ 全量 3755 一级字首字母表",
@@ -363,7 +430,7 @@ def build_manifest(rev_stats: dict, ime_counts: tuple[int, int]) -> dict:
             "id": "rime",
             "name": "Rime 输入法词典",
             "direction": "ime",
-            "entries": _count_tsv_rows(EXPORT / "zang_ai_sans.dict.yaml") - 6,
+            "entries": _count_rime_entries(EXPORT / "zang_ai_sans.dict.yaml"),
             "file": file_meta("export/zang_ai_sans.dict.yaml"),
         },
         {
@@ -389,13 +456,16 @@ def build_manifest(rev_stats: dict, ime_counts: tuple[int, int]) -> dict:
     ]
 
     manifest = {
+        "schema_version": "1.1",
         "project": "zang-ai-sans",
         "version": MANIFEST_VERSION,
         "license": "GPL-3.0-or-later",
         "repository": "https://github.com/vusiif/zang-ai-sans",
         "style_layer_isolation": True,
+        "license_file": file_meta("LICENSE"),
         "provenance": file_meta("data/provenance.json"),
         "notice": file_meta("NOTICE.txt"),
+        "trad_to_simp": file_meta("data/trad_to_simp.tsv"),
         "dictionaries": dictionaries,
         "exports": exports,
     }
