@@ -32,6 +32,9 @@ ENCLOSE_OPS = frozenset("⿴⿵⿶⿷⿸⿹⿺")
 # 直观可拆的独立成字外框（如 问->门口、床->广木、层->尸云、房->户方、超->走召、氛->气分）
 PURE_FRAME_CHARS = frozenset("门厂广尸户走气衣")
 
+# 排除不雅拆字（如 咬->口交）与视觉破碎的异形包围拆字
+EXCLUDE_ORIGS = frozenset("咬命章街衙威咸戌")
+
 # 单独不成日常独立字的偏旁/笔画（即使在 GB2312 二级字表里也不归入 pure）
 NON_STANDALONE_RADICALS = frozenset(
     "亻氵扌艹忄讠钅阝辶彳犭纟饣衤礻疒宀灬攵刂冫冖凵卩厶廴廾弋彐彡"
@@ -135,6 +138,8 @@ def main() -> None:
     radical_map: dict[str, str] = {}
 
     for ch in order:
+        if ch in EXCLUDE_ORIGS:
+            continue
         ids_list = idx.ids_of.get(ch)
         if not ids_list:
             continue

@@ -34,15 +34,29 @@ ROOT = Path(__file__).resolve().parents[1]
 CLDR_XML = ROOT / "data" / "raw" / "cldr_annotations_zh.xml"
 CJK_RE = re.compile(r"^[\u4e00-\u9fff]+$")
 
-# 需要补充 U+FE0F 以强制彩色 Emoji 呈现的常见 BMP Emoji 基础码点
+# 需要补充 U+FE0F 以强制彩色 Emoji 呈现的文本默认 Emoji 基础码点（BMP + SMP）
 TEXT_DEFAULT_EMOJI = frozenset(
+    "\u23f1\u23f2"
     "\u2600\u2601\u2602\u2603\u2604\u260e\u2611\u2614\u2615\u2618\u261d"
-    "\u2620\u2622\u2623\u2626\u262a\u262e\u262f\u2638\u2639\u263a\u2660"
-    "\u2663\u2665\u2666\u2668\u267b\u267f\u2692\u2693\u2694\u2695\u2696"
-    "\u2697\u2699\u269b\u269c\u26a0\u26b0\u26b1\u2702\u2708\u2709"
-    "\u270c\u270d\u270f\u2712\u2714\u2716\u271d\u2721\u2733\u2734\u2744"
-    "\u2747\u2763\u2764\u27a1\u2b05\u2b06\u2b07\u3030\u303d\u3297\u3299"
-    "\U0001f327\U0001f32c\U0001f3dd\U0001f6e1"
+    "\u2620\u2622\u2623\u2626\u262a\u262e\u262f\u2638\u2639\u263a\u2640\u2642"
+    "\u2660\u2663\u2665\u2666\u2668\u267b\u267e\u267f\u2692\u2693\u2694\u2695"
+    "\u2696\u2697\u2699\u269b\u269c\u26a0\u26b0\u26b1\u26c8\u26cf\u26d1\u26d3"
+    "\u26e9\u26f0\u26f1\u26f4\u26f7\u26f8\u26f9\u2702\u2708\u2709\u270c\u270d"
+    "\u270f\u2712\u2714\u2716\u271d\u2721\u2733\u2734\u2744\u2747\u2763\u2764"
+    "\u27a1\u2b05\u2b06\u2b07\u3030\u303d\u3297\u3299"
+    "\U0001f321\U0001f324\U0001f325\U0001f326\U0001f327\U0001f328\U0001f329"
+    "\U0001f32a\U0001f32b\U0001f32c\U0001f336\U0001f37d\U0001f396\U0001f397"
+    "\U0001f399\U0001f39a\U0001f39b\U0001f39e\U0001f39f\U0001f3cb\U0001f3cc"
+    "\U0001f3cd\U0001f3ce\U0001f3d4\U0001f3d5\U0001f3d6\U0001f3d7\U0001f3d8"
+    "\U0001f3d9\U0001f3da\U0001f3db\U0001f3dc\U0001f3dd\U0001f3de\U0001f3df"
+    "\U0001f3f3\U0001f3f5\U0001f3f7\U0001f43f\U0001f441\U0001f4fd\U0001f549"
+    "\U0001f54a\U0001f56f\U0001f570\U0001f573\U0001f574\U0001f575\U0001f576"
+    "\U0001f577\U0001f578\U0001f579\U0001f587\U0001f58a\U0001f58b\U0001f58c"
+    "\U0001f58d\U0001f590\U0001f5a5\U0001f5a8\U0001f5b1\U0001f5b2\U0001f5bc"
+    "\U0001f5c2\U0001f5c3\U0001f5c4\U0001f5d1\U0001f5d2\U0001f5d3\U0001f5dc"
+    "\U0001f5dd\U0001f5de\U0001f5e1\U0001f5e3\U0001f5e8\U0001f5ef\U0001f5f3"
+    "\U0001f5fa\U0001f6cb\U0001f6cd\U0001f6ce\U0001f6cf\U0001f6e0\U0001f6e1"
+    "\U0001f6e2\U0001f6e3\U0001f6e4\U0001f6e5\U0001f6e9\U0001f6f0\U0001f6f3"
 )
 
 # 排除不适合做趣味象形替换的泛化/抽象/类别/国旗/键帽词
@@ -61,6 +75,10 @@ STOP_PHRASES = frozenset(
         "热饮", "冷饮", "快餐", "甜点", "餐具", "衣物", "服装", "鞋子", "帽子",
         "眼镜", "包包", "货币", "银行", "医院", "学校", "酒店", "商店", "教堂",
         "白星", "黑星", "实心", "空心", "正面", "反面", "左侧", "右侧",
+        # 误伤高频日常短语/敏感/不雅/无意义符号词
+        "一点", "两点", "三点", "四点", "五点", "六点", "七点", "八点", "九点", "十点",
+        "十一点", "十二点", "不说", "宝宝", "法轮", "竖中指", "骨灰缸", "庵点",
+        "卷发", "白发", "秃顶", "红发",
     }
 )
 
@@ -144,7 +162,7 @@ PRIORITY_PHRASES: dict[str, tuple[str, ...]] = {
     "棒棒糖": ("🍭",),
     "啤酒": ("🍺",),
     "红酒": ("🍷",),
-    "太阳镜": ("😎",),
+    "太阳镜": ("🕶️",),
     "口红": ("💄",),
     "戒指": ("💍",),
     "书本": ("📖",),
@@ -283,20 +301,26 @@ def _emoji_cmap() -> set[int] | None:
 
 
 def normalize_emoji(raw: str) -> str:
-    """补齐彩色呈现变体选择符 U+FE0F（如 ❤ -> ❤️、☀ -> ☀️、🌧 -> 🌧️）。"""
+    """为单码点与 ZWJ 序列中的文本默认 Emoji 补齐彩色呈现选择符 U+FE0F。"""
     base = raw.replace("\ufe0f", "")
+    if "\u200d" in base:
+        parts = [
+            (p + "\ufe0f" if len(p) == 1 and p in TEXT_DEFAULT_EMOJI else p)
+            for p in base.split("\u200d")
+        ]
+        return "\u200d".join(parts)
     if len(base) == 1 and base in TEXT_DEFAULT_EMOJI:
         return base + "\ufe0f"
     return base
 
 
 def is_clean_emoji(raw: str, cmap: set[int] | None) -> bool:
-    """过滤非图形 Emoji（ASCII、纯标点、区域指示国旗、带肤色/复合过长序列）。"""
+    """过滤非图形 Emoji（ASCII、纯标点、区域指示国旗、独立发色组件、过长复合序列）。"""
     if not raw or len(raw) > 3:
         return False
     first = ord(raw[0])
-    # 排除 ASCII、拉丁、方块键帽、国旗区域指示符
-    if first < 0x2300 or (0x1F1E6 <= first <= 0x1F1FF):
+    # 排除 ASCII、拉丁、方块键帽、国旗区域指示符、独立 Emoji_Component（发色/秃顶）
+    if first < 0x2300 or (0x1F1E6 <= first <= 0x1F1FF) or (0x1F9B0 <= first <= 0x1F9B3):
         return False
     # 排除纯方向箭头与数学杂项几何块（除常见天气/星/心/雪等）
     if 0x25A0 <= first <= 0x25FF:

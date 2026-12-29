@@ -33,7 +33,7 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 
-from . import dim_variants, unihan_io
+from . import dim_variants, rarity, unihan_io
 
 ROOT = Path(__file__).resolve().parents[1]
 LEVEL1_PATH = ROOT / "chars_level1.txt"
@@ -59,6 +59,18 @@ _PUA_RANGES = (
     (0xF0000, 0xFFFFD),
     (0x100000, 0x10FFFD),
 )
+
+# 排除非 CJK 假名/注音/笔画（防止破译时误伤日文片假名、注音文本）
+_NON_CJK_SCRIPT_RANGES = (
+    (0x3040, 0x30FF),   # 平假名 / 片假名
+    (0x3100, 0x312F),   # 注音符号
+    (0x31A0, 0x31EF),   # 注音扩展 / CJK 笔画
+    (0x31F0, 0x31FF),   # 片假名音标扩展
+    (0xFF65, 0xFF9F),   # 半角片假名
+)
+
+# 固定 NFKC 标签版本，避免不同 Python 版本 unicodedata.unidata_version 造成跨环境文本漂移
+NFKC_LABEL = "Unicode NFKC"
 
 # 来源类别固定输出顺序
 CATEGORY_ORDER: tuple[str, ...] = (
@@ -90,15 +102,31 @@ def _unihan_version() -> str:
     return "18.0.0"
 
 
-def _is_valid_variant(orig: str, ch: str, l1_set: set[str]) -> bool:
-    if len(ch) != 1 or ch == orig or ch in l1_set:
+def _is_valid_variant(
+    orig: str,
+    ch: str,
+    l1_set: set[str],
+    ext_origs: set[str],
+    all_core_origs: set[str],
+) -> bool:
+    if len(ch) != 1 or ch == orig or ch in l1_set or ch in ext_origs:
         return False
     cp = ord(ch)
     if 0xD800 <= cp <= 0xDFFF:
         return False
     if any(lo <= cp <= hi for lo, hi in _PUA_RANGES):
         return False
-    if unicodedata.category(ch)[0] in ("C", "Z"):
+    if any(lo <= cp <= hi for lo, hi in _NON_CJK_SCRIPT_RANGES):
+        return False
+    cat = unicodedata.category(ch)
+    if cat in ("Cc", "Cf", "Cs", "Co") or cat[0] == "Z":
+        return False
+    # 拒绝 NFKC 归一化落入「另一核心原字」的康熙部首/兼容字（如 日→⽈[曰]、土→⼠[士]）
+    nfkc = unicodedata.normalize("NFKC", ch)
+    if len(nfkc) == 1 and nfkc != ch and nfkc in all_core_origs and nfkc != orig:
+        return False
+    # 拒绝落入「另一核心原字标准繁体」的宽口径误映射（如 完→煙、硬→應、揭→結、翔→詳）
+    if rarity.other_orig_trad_targets(orig, ch, all_core_origs):
         return False
     return True
 
@@ -198,13 +226,15 @@ def _format_sources(cats: list[str], unihan_ver: str) -> str:
     if "confusable" in cats:
         sources.append("Unicode confusables.txt")
     if any(c.startswith("nfkc_") for c in cats):
-        sources.append(f"Unicode {unicodedata.unidata_version} NFKC")
+        sources.append(NFKC_LABEL)
     return "; ".join(sources)
 
 
 def main() -> None:
     l1_list = _load_level1()
     l1_set = set(l1_list)
+    ext_origs = {c for c in rarity.ALL_CORE_ORIGS if c not in l1_set}
+    all_core_origs = l1_set | ext_origs
     freq = _load_freq()
     unihan_ver = _unihan_version()
 
@@ -231,26 +261,36 @@ def main() -> None:
             ("z", "unihan_z"),
             ("semantic", "unihan_semantic"),
         ):
-            vals = [v for v in u_rec.get(key, []) if _is_valid_variant(orig, v, l1_set)]
+            vals = [
+                v for v in u_rec.get(key, [])
+                if _is_valid_variant(orig, v, l1_set, ext_origs, all_core_origs)
+            ]
             if vals:
                 per_cat[cat] = vals
 
         # 2) Unihan extra fields
         for cat, vals in extra_unihan.get(orig, {}).items():
-            valid = [v for v in vals if _is_valid_variant(orig, v, l1_set)]
+            valid = [
+                v for v in vals
+                if _is_valid_variant(orig, v, l1_set, ext_origs, all_core_origs)
+            ]
             if valid:
                 per_cat[cat] = valid
 
         # 3) Unicode confusables.txt
         c_vals = [
-            v for v in confusables.get(orig, []) if _is_valid_variant(orig, v, l1_set)
+            v for v in confusables.get(orig, [])
+            if _is_valid_variant(orig, v, l1_set, ext_origs, all_core_origs)
         ]
         if c_vals:
             per_cat["confusable"] = c_vals
 
         # 4) Unicode NFKC
         for cat, vals in nfkc_map.get(orig, {}).items():
-            valid = [v for v in vals if _is_valid_variant(orig, v, l1_set)]
+            valid = [
+                v for v in vals
+                if _is_valid_variant(orig, v, l1_set, ext_origs, all_core_origs)
+            ]
             if valid:
                 per_cat[cat] = valid
 
@@ -285,7 +325,7 @@ def main() -> None:
     header = [
         "# wide_variants.tsv —— 宽召回官方异体字/部首/兼容等价表（GPL-3.0-or-later）",
         "# 用途：面向下游解码与文本归一化的高召回对照表（方向严格为 GB2312 一级字 -> 非一级字官方变体）",
-        f"# 官方数据源：Unihan {unihan_ver} (Unihan_Variants.txt)、Unicode confusables.txt、Unicode {unicodedata.unidata_version} NFKC",
+        f"# 官方数据源：Unihan {unihan_ver} (Unihan_Variants.txt)、Unicode confusables.txt、{NFKC_LABEL}",
         "# columns: 原字<TAB>变体集合(空格分隔)<TAB>来源类别集合(逗号分隔)<TAB>数据来源",
     ]
     OUT_TSV.write_text(
